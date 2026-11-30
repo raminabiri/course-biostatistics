@@ -430,3 +430,14 @@
 | مخاطرهٔ علت‌ویژه | Cause-specific hazard | M59 |
 | نسبت زیرمخاطره | Subdistribution hazard ratio | M59 |
 | آزمون گری | Gray’s test | M59 |
+
+## واژه‌های ماژول M60
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| ارزش پیش‌بینی مثبت | Positive predictive value (PPV) | M60 |
+| ارزش پیش‌بینی منفی | Negative predictive value (NPV) | M60 |
+| نسبت درست‌نمایی | Likelihood ratio (LR) | M60 |
+| منحنی مشخصهٔ عملکرد گیرنده | Receiver operating characteristic (ROC) curve | M60 |
+| بهبود خالص بازطبقه‌بندی | Net reclassification improvement (NRI) | M60 |
+| بهبود یکپارچهٔ جداسازی | Integrated discrimination improvement (IDI) | M60 |

@@ -546,3 +546,13 @@
 | هموارسازی بیزی تجربی | Empirical Bayes smoothing | M71 |
 | آمارهٔ موران | Moran’s I | M71 |
 | آمارهٔ پویش مکانی | Spatial scan statistic | M71 |
+
+## واژه‌های ماژول M72
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| وقفهٔ فضایی | Spatial lag | M72 |
+| مدل خودرگرسیو فضایی | Spatial autoregressive model (SAR) | M72 |
+| خودرگرسیونی شرطی | Conditional autoregression (CAR) | M72 |
+| رگرسیون وزن‌دار جغرافیایی | Geographically weighted regression (GWR) | M72 |
+| میانگین متحرک نمایی | Exponentially weighted moving average (EWMA) | M72 |

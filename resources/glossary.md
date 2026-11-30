@@ -410,3 +410,13 @@
 | مجموعهٔ در معرض خطر | Risk set | M57 |
 | برآورد کاپلان–مایر | Kaplan–Meier estimator | M57 |
 | آزمون لگ‌رنک | Log-rank test | M57 |
+
+## واژه‌های ماژول M58
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| نسبت مخاطره | Hazard ratio (HR) | M58 |
+| باقیماندهٔ شونفلد | Schoenfeld residual | M58 |
+| میانگین زمان بقای محدود | Restricted mean survival time (RMST) | M58 |
+| مدل زمان شکست شتاب‌یافته | Accelerated failure time model (AFT) | M58 |
+| حالت جذب‌کننده | Absorbing state | M58 |

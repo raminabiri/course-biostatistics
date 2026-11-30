@@ -565,3 +565,11 @@
 | حد کمّی‌سازی | Limit of quantification (LOQ) | M73 |
 | تحلیل غیرمحفظه‌ای | Noncompartmental analysis (NCA) | M73 |
 | مساحت زیر منحنی غلظت–زمان | Area under the concentration–time curve (AUC) | M73 |
+
+## واژه‌های ماژول M74
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| سانسور از چپ | Left censoring | M74 |
+| سانسور بازه‌ای | Interval censoring | M74 |
+| میانگین هندسی | Geometric mean | M74 |

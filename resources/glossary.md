@@ -518,3 +518,12 @@
 | ناهمگنی | Heterogeneity | M68 |
 | نمودار جنگلی | Forest plot | M68 |
 | نمودار قیفی | Funnel plot | M68 |
+
+## واژه‌های ماژول M69
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| وزن پیمایش | Survey weight | M69 |
+| واحد نمونه‌گیری اولیه | Primary sampling unit (PSU) | M69 |
+| خطی‌سازی تیلور | Taylor linearization | M69 |
+| برآورد زیرجمعیت | Domain estimation | M69 |

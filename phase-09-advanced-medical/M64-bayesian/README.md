@@ -6,4 +6,6 @@
 
 [64.2 فاکتور بیز، آزمون t و رگرسیون بیزی](lessons/README.md#lesson-2)
 
+[اعتبارسنجی](VALIDATION.md)
+
 </div>

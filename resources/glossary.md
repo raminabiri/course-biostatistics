@@ -469,3 +469,13 @@
 | بازنمونه‌گیری با جایگذاری | Sampling with replacement | M63 |
 | آزمون جایگشتی | Permutation test | M63 |
 | مبادله‌پذیری | Exchangeability | M63 |
+
+## واژه‌های ماژول M64
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| توزیع پیشین | Prior distribution | M64 |
+| توزیع پسین | Posterior distribution | M64 |
+| بازهٔ معتبر | Credible interval | M64 |
+| فاکتور بیز | Bayes factor | M64 |
+| احتمال حاشیه‌ای داده | Marginal likelihood | M64 |

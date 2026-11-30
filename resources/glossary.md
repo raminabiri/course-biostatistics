@@ -341,3 +341,13 @@
 | مجموعهٔ همسان‌شده | Matched set | M50 |
 | نسبت شانس زوجی | Matched-pair odds ratio | M50 |
 | درست‌نمایی شرطی | Conditional likelihood | M50 |
+
+## واژه‌های ماژول M51
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| رگرسیون لجستیک چندجمله‌ای | Multinomial logistic regression | M51 |
+| رگرسیون لجستیک ترتیبی | Ordinal logistic regression | M51 |
+| ردهٔ مرجع | Reference category | M51 |
+| شانس‌های متناسب | Proportional odds | M51 |
+| احتمال تجمعی | Cumulative probability | M51 |

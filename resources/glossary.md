@@ -556,3 +556,12 @@
 | خودرگرسیونی شرطی | Conditional autoregression (CAR) | M72 |
 | رگرسیون وزن‌دار جغرافیایی | Geographically weighted regression (GWR) | M72 |
 | میانگین متحرک نمایی | Exponentially weighted moving average (EWMA) | M72 |
+
+## واژه‌های ماژول M73
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| حد تشخیص | Limit of detection (LOD) | M73 |
+| حد کمّی‌سازی | Limit of quantification (LOQ) | M73 |
+| تحلیل غیرمحفظه‌ای | Noncompartmental analysis (NCA) | M73 |
+| مساحت زیر منحنی غلظت–زمان | Area under the concentration–time curve (AUC) | M73 |

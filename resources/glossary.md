@@ -441,3 +441,11 @@
 | منحنی مشخصهٔ عملکرد گیرنده | Receiver operating characteristic (ROC) curve | M60 |
 | بهبود خالص بازطبقه‌بندی | Net reclassification improvement (NRI) | M60 |
 | بهبود یکپارچهٔ جداسازی | Integrated discrimination improvement (IDI) | M60 |
+
+## واژه‌های ماژول M61
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| اثر طرح | Design effect | M61 |
+| شمار رخداد هدف | Target event count | M61 |
+| حاشیهٔ هم‌ارزی | Equivalence margin | M61 |

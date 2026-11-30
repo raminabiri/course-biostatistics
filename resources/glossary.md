@@ -508,3 +508,13 @@
 | عدم‌کم‌اثری | Non-inferiority | M67 |
 | حاشیهٔ عدم‌کم‌اثری | Non-inferiority margin | M67 |
 | تحلیل میانی | Interim analysis | M67 |
+
+## واژه‌های ماژول M68
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| فراتحلیل | Meta-analysis | M68 |
+| مدل اثر مشترک | Common-effect model | M68 |
+| ناهمگنی | Heterogeneity | M68 |
+| نمودار جنگلی | Forest plot | M68 |
+| نمودار قیفی | Funnel plot | M68 |

@@ -6,4 +6,6 @@
 
 [75.2 تحلیل عاملی اکتشافی و بار عاملی](lessons/README.md#lesson-2)
 
+[اعتبارسنجی](VALIDATION.md)
+
 </div>

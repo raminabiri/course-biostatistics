@@ -573,3 +573,13 @@
 | سانسور از چپ | Left censoring | M74 |
 | سانسور بازه‌ای | Interval censoring | M74 |
 | میانگین هندسی | Geometric mean | M74 |
+
+## واژه‌های ماژول M75
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| تحلیل مؤلفه‌های اصلی | Principal component analysis (PCA) | M75 |
+| تحلیل عاملی اکتشافی | Exploratory factor analysis (EFA) | M75 |
+| بار عاملی | Factor loading | M75 |
+| واریانس مشترک گویه | Communality | M75 |
+| واریانس ویژه | Uniqueness | M75 |

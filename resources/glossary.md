@@ -459,3 +459,13 @@
 | گمشدگی غیرتصادفی | Missing not at random (MNAR) | M62 |
 | جایگذاری چندگانه | Multiple imputation | M62 |
 | قاعده‌های روبین | Rubin’s rules | M62 |
+
+## واژه‌های ماژول M63
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| بازنمونه‌گیری | Resampling | M63 |
+| بوت‌استرپ | Bootstrap | M63 |
+| بازنمونه‌گیری با جایگذاری | Sampling with replacement | M63 |
+| آزمون جایگشتی | Permutation test | M63 |
+| مبادله‌پذیری | Exchangeability | M63 |

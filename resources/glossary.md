@@ -537,3 +537,12 @@
 | تغییر شیب | Slope change | M70 |
 | تفاضل فصلی | Seasonal differencing | M70 |
 | رانش | Drift | M70 |
+
+## واژه‌های ماژول M71
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| نسبت بروز استانداردشده | Standardized incidence ratio (SIR) | M71 |
+| هموارسازی بیزی تجربی | Empirical Bayes smoothing | M71 |
+| آمارهٔ موران | Moran’s I | M71 |
+| آمارهٔ پویش مکانی | Spatial scan statistic | M71 |

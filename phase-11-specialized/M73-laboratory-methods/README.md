@@ -8,4 +8,6 @@
 
 [73.3 خواندن دادهٔ بیان نسبی با روش ΔΔCt](lessons/README.md#lesson-3)
 
+[اعتبارسنجی](VALIDATION.md)
+
 </div>

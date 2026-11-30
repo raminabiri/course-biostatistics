@@ -499,3 +499,12 @@
 | وزن‌دهی وارون احتمال | Inverse probability weighting | M66 |
 | متغیر ابزاری | Instrumental variable | M66 |
 | تفاضل در تفاضل | Difference-in-differences | M66 |
+
+## واژه‌های ماژول M67
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| تحلیل بر پایهٔ تخصیص اولیه | Intention-to-treat analysis (ITT) | M67 |
+| عدم‌کم‌اثری | Non-inferiority | M67 |
+| حاشیهٔ عدم‌کم‌اثری | Non-inferiority margin | M67 |
+| تحلیل میانی | Interim analysis | M67 |

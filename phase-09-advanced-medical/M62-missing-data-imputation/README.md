@@ -10,4 +10,6 @@
 
 محاسبه‌ها در R و Python اجرا شدند. اجرای مستقیم Excel، SPSS و Prism تأیید نشده است.
 
+[اعتبارسنجی](VALIDATION.md)
+
 </div>

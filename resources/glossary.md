@@ -449,3 +449,13 @@
 | اثر طرح | Design effect | M61 |
 | شمار رخداد هدف | Target event count | M61 |
 | حاشیهٔ هم‌ارزی | Equivalence margin | M61 |
+
+## واژه‌های ماژول M62
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| گمشدگی کاملاً تصادفی | Missing completely at random (MCAR) | M62 |
+| گمشدگی تصادفی | Missing at random (MAR) | M62 |
+| گمشدگی غیرتصادفی | Missing not at random (MNAR) | M62 |
+| جایگذاری چندگانه | Multiple imputation | M62 |
+| قاعده‌های روبین | Rubin’s rules | M62 |

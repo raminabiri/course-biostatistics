@@ -382,3 +382,12 @@
 | اعتبارسنجی متقاطع | Cross-validation | M54 |
 | اعتبارسنجی متقاطع تودرتو | Nested cross-validation | M54 |
 | کوچک‌سازی ضریب | Coefficient shrinkage | M54 |
+
+## واژه‌های ماژول M55
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| مدل خطی آمیخته | Linear mixed model | M55 |
+| عرض از مبدأ تصادفی | Random intercept | M55 |
+| شیب تصادفی | Random slope | M55 |
+| درست‌نمایی بیشینهٔ محدود | Restricted maximum likelihood (REML) | M55 |

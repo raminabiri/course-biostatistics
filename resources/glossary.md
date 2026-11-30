@@ -488,3 +488,14 @@
 | تعدیل‌گری | Moderation | M65 |
 | اثر غیرمستقیم | Indirect effect | M65 |
 | برهم‌کنش افزایشی | Additive interaction | M65 |
+
+## واژه‌های ماژول M66
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| مسیر پشت‌در | Backdoor path | M66 |
+| گره برخوردی | Collider | M66 |
+| نمرهٔ تمایل | Propensity score | M66 |
+| وزن‌دهی وارون احتمال | Inverse probability weighting | M66 |
+| متغیر ابزاری | Instrumental variable | M66 |
+| تفاضل در تفاضل | Difference-in-differences | M66 |

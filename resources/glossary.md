@@ -583,3 +583,11 @@
 | بار عاملی | Factor loading | M75 |
 | واریانس مشترک گویه | Communality | M75 |
 | واریانس ویژه | Uniqueness | M75 |
+
+## واژه‌های ماژول M76
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| تحلیل عاملی تأییدی | Confirmatory factor analysis (CFA) | M76 |
+| مدل معادلات ساختاری | Structural equation model (SEM) | M76 |
+| مدل اندازه‌گیری | Measurement model | M76 |

@@ -2,9 +2,9 @@
 
 # M55 — مدل‌های خطی آمیخته
 
-- [درس ۵۵٫۱](lessons/L1.md)
-- [درس ۵۵٫۲](lessons/L2.md)
-- [درس ۵۵٫۳](lessons/L3.md)
+- [درس ۵۵٫۱](lessons/README.md#lesson-1)
+- [درس ۵۵٫۲](lessons/README.md#lesson-2)
+- [درس ۵۵٫۳](lessons/README.md#lesson-3)
 
 برازش R و بازسازی Python تطبیق داشتند. مسیرهای منویی در خود برنامه‌ها اجرا نشده‌اند.
 

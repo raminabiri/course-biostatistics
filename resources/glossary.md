@@ -420,3 +420,13 @@
 | میانگین زمان بقای محدود | Restricted mean survival time (RMST) | M58 |
 | مدل زمان شکست شتاب‌یافته | Accelerated failure time model (AFT) | M58 |
 | حالت جذب‌کننده | Absorbing state | M58 |
+
+## واژه‌های ماژول M59
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| رخداد رقیب | Competing event | M59 |
+| تابع بروز تجمعی | Cumulative incidence function (CIF) | M59 |
+| مخاطرهٔ علت‌ویژه | Cause-specific hazard | M59 |
+| نسبت زیرمخاطره | Subdistribution hazard ratio | M59 |
+| آزمون گری | Gray’s test | M59 |

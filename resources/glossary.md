@@ -371,3 +371,14 @@
 | نقطهٔ نیمه‌پاسخ | Half-response point | M53 |
 | زمان عطف | Inflection time | M53 |
 | آزمون F مجموع مربعات اضافی | Extra sum-of-squares F test | M53 |
+
+## واژه‌های ماژول M54
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| معیار اطلاعات آکائیک | Akaike information criterion (AIC) | M54 |
+| معیار اطلاعات بیزی | Bayesian information criterion (BIC) | M54 |
+| بیش‌برازش | Overfitting | M54 |
+| اعتبارسنجی متقاطع | Cross-validation | M54 |
+| اعتبارسنجی متقاطع تودرتو | Nested cross-validation | M54 |
+| کوچک‌سازی ضریب | Coefficient shrinkage | M54 |

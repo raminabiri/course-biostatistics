@@ -332,3 +332,12 @@
 | آزمون هاسمر–لمشو | Hosmer–Lemeshow test | M49 |
 | جداسازی کامل | Complete separation | M49 |
 | رگرسیون لجستیک فیرث | Firth logistic regression | M49 |
+
+## واژه‌های ماژول M50
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| رگرسیون لجستیک شرطی | Conditional logistic regression | M50 |
+| مجموعهٔ همسان‌شده | Matched set | M50 |
+| نسبت شانس زوجی | Matched-pair odds ratio | M50 |
+| درست‌نمایی شرطی | Conditional likelihood | M50 |

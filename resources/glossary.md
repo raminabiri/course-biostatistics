@@ -401,3 +401,12 @@
 | همبستگی کاری | Working correlation | M56 |
 | ساختار تبادلی | Exchangeable structure | M56 |
 | ساختار خودرگرسیو مرتبهٔ یک | First-order autoregressive structure (AR(1)) | M56 |
+
+## واژه‌های ماژول M57
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| سانسور از راست | Right censoring | M57 |
+| مجموعهٔ در معرض خطر | Risk set | M57 |
+| برآورد کاپلان–مایر | Kaplan–Meier estimator | M57 |
+| آزمون لگ‌رنک | Log-rank test | M57 |

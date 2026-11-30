@@ -351,3 +351,13 @@
 | ردهٔ مرجع | Reference category | M51 |
 | شانس‌های متناسب | Proportional odds | M51 |
 | احتمال تجمعی | Cumulative probability | M51 |
+
+## واژه‌های ماژول M52
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| آفست | Offset | M52 |
+| بیش‌پراکندگی | Overdispersion | M52 |
+| مدل صفرافزوده | Zero-inflated model | M52 |
+| مدل مانع | Hurdle model | M52 |
+| مدل لگ‌خطی | Log-linear model | M52 |

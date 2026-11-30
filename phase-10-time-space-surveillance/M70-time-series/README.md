@@ -6,4 +6,6 @@
 
 [70.2 روند، فصل و پیش‌بینی سری زمانی](lessons/README.md#lesson-2)
 
+[اعتبارسنجی](VALIDATION.md)
+
 </div>

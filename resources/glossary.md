@@ -527,3 +527,13 @@
 | واحد نمونه‌گیری اولیه | Primary sampling unit (PSU) | M69 |
 | خطی‌سازی تیلور | Taylor linearization | M69 |
 | برآورد زیرجمعیت | Domain estimation | M69 |
+
+## واژه‌های ماژول M70
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| سری زمانی منقطع | Interrupted time series | M70 |
+| تغییر سطح | Level change | M70 |
+| تغییر شیب | Slope change | M70 |
+| تفاضل فصلی | Seasonal differencing | M70 |
+| رانش | Drift | M70 |

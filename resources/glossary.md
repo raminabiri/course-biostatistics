@@ -479,3 +479,12 @@
 | بازهٔ معتبر | Credible interval | M64 |
 | فاکتور بیز | Bayes factor | M64 |
 | احتمال حاشیه‌ای داده | Marginal likelihood | M64 |
+
+## واژه‌های ماژول M65
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| میانجی‌گری | Mediation | M65 |
+| تعدیل‌گری | Moderation | M65 |
+| اثر غیرمستقیم | Indirect effect | M65 |
+| برهم‌کنش افزایشی | Additive interaction | M65 |

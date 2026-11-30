@@ -2,9 +2,9 @@
 
 # M49 — رگرسیون لجستیک دودویی
 
-- [۴۹٫۱ احتمال و نسبت شانس](lessons/L1.md)
-- [۴۹٫۲ کالیبراسیون](lessons/L2.md)
-- [۴۹٫۳ جداسازی و فیرث](lessons/L3.md)
+- [۴۹٫۱ احتمال و نسبت شانس](lessons/README.md#lesson-1)
+- [۴۹٫۲ کالیبراسیون](lessons/README.md#lesson-2)
+- [۴۹٫۳ جداسازی و فیرث](lessons/README.md#lesson-3)
 
 [اعتبارسنجی](VALIDATION.md) · [منابع](references.md)
 

@@ -153,3 +153,182 @@
 | تجمیع | Aggregate | M04 |
 | کلید | Key | M04 |
 | ناشناس‌سازی | De-identification | M04 |
+
+## واژه‌های ماژول M05
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| میانگین | Mean | M05 |
+| میانه | Median | M05 |
+| نما | Mode | M05 |
+| دامنه | Range | M05 |
+| واریانس | Variance | M05 |
+| انحراف معیار | Standard deviation (SD) | M05 |
+| دامنهٔ میان‌چارکی | Interquartile range (IQR) | M05 |
+| ضریب تغییرات | Coefficient of variation (CV) | M05 |
+| خطای استاندارد میانگین | Standard error of the mean (SEM) | M05 |
+
+## واژه‌های ماژول M33
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| هم‌تراز کردن و رتبه‌بندی | Aligned rank transform (ART) | M33 |
+| آزمون شایرر–ری–هِر | Scheirer–Ray–Hare test | M33 |
+| تحلیل کوواریانس رتبه‌ای کواید | Quade rank analysis of covariance | M33 |
+
+## واژه‌های ماژول M34
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| آزمون دقیق دوجمله‌ای | Exact binomial test | M34 |
+| تصحیح پیوستگی | Continuity correction | M34 |
+| نیکویی برازش | Goodness of fit | M34 |
+
+## واژه‌های ماژول M35
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| آزمون استقلال کای‌دو پیرسون | Pearson chi-square test of independence | M35 |
+| آزمون دقیق فیشر | Fisher exact test | M35 |
+| آزمون دقیق بارنارد | Barnard exact test | M35 |
+| تصحیح پیوستگی ییتس | Yates continuity correction | M35 |
+| ماندهٔ تعدیل‌شده | Adjusted residual | M35 |
+| ویِ کرامر | Cramér’s V | M35 |
+
+## واژه‌های ماژول M36
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| آزمون روند کاکران–آرمیتاژ | Cochran–Armitage trend test | M36 |
+| ارتباط خطی با خطی | Linear-by-linear association | M36 |
+| جفت همسو | Concordant pair | M36 |
+| جفت ناهمسو | Discordant pair | M36 |
+| گامای گودمن–کروسکال | Goodman–Kruskal gamma | M36 |
+
+## واژه‌های ماژول M37
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| زوج ناسازگار | Discordant matched pair | M37 |
+| آزمون مک‌نمار | McNemar’s test | M37 |
+| آزمون تقارن بوکر | Bowker’s test of symmetry | M37 |
+| همگنی حاشیه‌ای | Marginal homogeneity | M37 |
+| آزمون استوارت–مکسول | Stuart–Maxwell test | M37 |
+| آزمون Q کوکران | Cochran’s Q test | M37 |
+
+## واژه‌های ماژول M38
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| پارادوکس سیمپسون | Simpson’s paradox | M38 |
+| استانداردسازی مستقیم | Direct standardization | M38 |
+| آزمون کاکران–منتل–هنزل | Cochran–Mantel–Haenszel test | M38 |
+| نسبت شانس مشترک منتل–هنزل | Mantel–Haenszel common odds ratio | M38 |
+| آزمون برسلو–دی | Breslow–Day test | M38 |
+
+## واژه‌های ماژول M39
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| اختلاف خطر | Risk difference (RD) | M39 |
+| تعداد لازم برای درمان | Number needed to treat (NNT) | M39 |
+| بروز تجمعی | Cumulative incidence | M39 |
+| نرخ بروز | Incidence rate | M39 |
+| استانداردسازی غیرمستقیم | Indirect standardization | M39 |
+| نسبت مرگ‌ومیر استانداردشده | Standardized mortality ratio (SMR) | M39 |
+
+## واژه‌های ماژول M40
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| ضریب همبستگی پیرسون | Pearson correlation coefficient | M40 |
+| همبستگی رتبه‌ای اسپیرمن | Spearman rank correlation | M40 |
+| تاو-بی کندال | Kendall’s tau-b | M40 |
+| ماتریس همبستگی | Correlation matrix | M40 |
+| تبدیل فیشر | Fisher z transformation | M40 |
+
+## واژه‌های ماژول M41
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| همبستگی جزئی | Partial correlation | M41 |
+| همبستگی نیمه‌جزئی | Semipartial correlation | M41 |
+| همبستگی دورشته‌ای نقطه‌ای | Point-biserial correlation | M41 |
+| ضریب فی | Phi coefficient | M41 |
+| همبستگی تتراکوریک | Tetrachoric correlation | M41 |
+| همبستگی پلی‌کوریک | Polychoric correlation | M41 |
+
+## واژه‌های ماژول M42
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| توافق مشاهده‌شده | Observed agreement | M42 |
+| توافق مورد انتظار | Expected agreement | M42 |
+| کاپای کوهن | Cohen’s kappa | M42 |
+| کاپای وزنی | Weighted kappa | M42 |
+| کاپای فلایس | Fleiss’ kappa | M42 |
+| ضریب AC1 گوِت | Gwet’s AC1 | M42 |
+
+## واژه‌های ماژول M43
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| ضریب همبستگی درون‌رده‌ای | Intraclass correlation coefficient (ICC) | M43 |
+| حدود توافق | Limits of agreement | M43 |
+| ضریب هم‌خوانی لین | Lin’s concordance correlation coefficient (CCC) | M43 |
+| رگرسیون دمینگ | Deming regression | M43 |
+| رگرسیون پاسینگ–بابلوک | Passing–Bablok regression | M43 |
+
+## واژه‌های ماژول M44
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| آلفای کرونباخ | Cronbach’s alpha | M44 |
+| امگای کل | Omega total | M44 |
+| پایایی آزمون–بازآزمون | Test–retest reliability | M44 |
+| نظریهٔ پاسخ به گویه | Item response theory (IRT) | M44 |
+| مدل راش | Rasch model | M44 |
+| استقلال موضعی | Local independence | M44 |
+
+## واژه‌های ماژول M45
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| نرخ خطای خانواده | Family-wise error rate (FWER) | M45 |
+| نرخ کشف کاذب | False discovery rate (FDR) | M45 |
+| مقدار P تعدیل‌شده | Adjusted P value | M45 |
+
+## واژه‌های ماژول M46
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| ضریب تعیین | Coefficient of determination (R²) | M46 |
+| فاصلهٔ پیش‌بینی | Prediction interval | M46 |
+| باقیمانده | Residual | M46 |
+
+## واژه‌های ماژول M47
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| عامل تورم واریانس | Variance inflation factor (VIF) | M47 |
+| اهرم | Leverage | M47 |
+| فاصلهٔ کوک | Cook’s distance | M47 |
+
+## واژه‌های ماژول M48
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| اسپلاین مکعبی محدود | Restricted cubic spline | M48 |
+| زیان هوبر | Huber loss | M48 |
+| رگرسیون چندکی | Quantile regression | M48 |
+
+## واژه‌های ماژول M49
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| رگرسیون لجستیک دودویی | Binary logistic regression | M49 |
+| لجیت | Logit | M49 |
+| واسنجی | Calibration | M49 |
+| آزمون هاسمر–لمشو | Hosmer–Lemeshow test | M49 |
+| جداسازی کامل | Complete separation | M49 |
+| رگرسیون لجستیک فیرث | Firth logistic regression | M49 |

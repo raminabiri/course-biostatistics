@@ -361,3 +361,13 @@
 | مدل صفرافزوده | Zero-inflated model | M52 |
 | مدل مانع | Hurdle model | M52 |
 | مدل لگ‌خطی | Log-linear model | M52 |
+
+## واژه‌های ماژول M53
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| منحنی دوز–پاسخ | Dose–response curve | M53 |
+| پیوند پروبیت | Probit link | M53 |
+| نقطهٔ نیمه‌پاسخ | Half-response point | M53 |
+| زمان عطف | Inflection time | M53 |
+| آزمون F مجموع مربعات اضافی | Extra sum-of-squares F test | M53 |

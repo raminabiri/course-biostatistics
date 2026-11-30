@@ -391,3 +391,13 @@
 | عرض از مبدأ تصادفی | Random intercept | M55 |
 | شیب تصادفی | Random slope | M55 |
 | درست‌نمایی بیشینهٔ محدود | Restricted maximum likelihood (REML) | M55 |
+
+## واژه‌های ماژول M56
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| مدل خطی آمیختهٔ تعمیم‌یافته | Generalized linear mixed model (GLMM) | M56 |
+| معادلات برآورد تعمیم‌یافته | Generalized estimating equations (GEE) | M56 |
+| همبستگی کاری | Working correlation | M56 |
+| ساختار تبادلی | Exchangeable structure | M56 |
+| ساختار خودرگرسیو مرتبهٔ یک | First-order autoregressive structure (AR(1)) | M56 |

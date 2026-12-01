@@ -6,4 +6,6 @@
 
 [80.2 آزمون جایگشتی فاصله‌ها و پراکندگی گروه‌ها](lessons/README.md#lesson-2)
 
+[اعتبارسنجی](VALIDATION.md)
+
 </div>

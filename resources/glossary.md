@@ -591,3 +591,48 @@
 | تحلیل عاملی تأییدی | Confirmatory factor analysis (CFA) | M76 |
 | مدل معادلات ساختاری | Structural equation model (SEM) | M76 |
 | مدل اندازه‌گیری | Measurement model | M76 |
+
+## واژه‌های ماژول M77
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| خوشه‌بندی سلسله‌مراتبی | Hierarchical clustering | M77 |
+| پیوند کامل | Complete linkage | M77 |
+| نقشهٔ حرارتی | Heatmap | M77 |
+| مجموع مربعات درون خوشه | Within-cluster sum of squares | M77 |
+
+## واژه‌های ماژول M78
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| تحلیل تشخیصی خطی | Linear discriminant analysis (LDA) | M78 |
+| تحلیل همبستگی کانونی | Canonical correlation analysis (CCA) | M78 |
+| تحلیل تناظر | Correspondence analysis | M78 |
+| اینرسی کل | Total inertia | M78 |
+
+## واژه‌های ماژول M79
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| بیان تفاضلی | Differential expression | M79 |
+| لگاریتم نسبت بیان | Log fold change (logFC) | M79 |
+| تعادل هاردی–واینبرگ | Hardy–Weinberg equilibrium | M79 |
+| مطالعهٔ ارتباط سراسر ژنوم | Genome-wide association study (GWAS) | M79 |
+
+## واژه‌های ماژول M80
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| تنوع درون نمونه | Alpha diversity | M80 |
+| تنوع میان نمونه‌ها | Beta diversity | M80 |
+| تبدیل نسبت لگاریتمی مرکز‌شده | Centered log-ratio transformation (CLR) | M80 |
+| تحلیل مختصات اصلی | Principal coordinates analysis (PCoA) | M80 |
+
+## واژه‌های ماژول M81
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| امتیاز بریر | Brier score | M81 |
+| نشت داده | Data leakage | M81 |
+| واسنجی مدل | Model calibration | M81 |
+| اعتبارسنجی بیرونی | External validation | M81 |

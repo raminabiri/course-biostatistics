@@ -6,4 +6,6 @@
 
 [81.2 آموزش مدل و آزمون در مرکز دیگر](lessons/README.md#lesson-2)
 
+[اعتبارسنجی](VALIDATION.md)
+
 </div>

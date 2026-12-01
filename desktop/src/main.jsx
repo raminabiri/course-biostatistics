@@ -85,8 +85,8 @@ function Reader() {
     event.preventDefault();
     openUrl(url).catch(() => setError('باز کردن پیوند بیرونی ممکن نشد.'));
   };
-  function markdownLink({ href: value, children }) {
-    if (!value) return <span>{children}</span>;
+  function markdownLink({ href: value, id, name, children }) {
+    if (!value) return <span id={id || name}>{children}</span>;
     if (/^(https?:|mailto:)/i.test(value)) return <a href={value} target="_blank" rel="noreferrer" onClick={e => goExternal(e, value)}>{children}</a>;
     const url = new URL(value, fileUrl(route.path));
     if (!url.href.startsWith(base.href)) return <span>{children}</span>;

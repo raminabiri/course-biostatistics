@@ -1,0 +1,32 @@
+:root{font-family:Vazirmatn,"Noto Sans Arabic",Tahoma,sans-serif;color:#142c32;background:#faf9f4;font-size:16px;line-height:1.9}
+*{box-sizing:border-box}
+body{margin:0}
+a{color:#075e56;text-underline-offset:.21em}
+button,input{font:inherit}
+.shell{height:100dvh;display:grid;grid-template:62px minmax(0,1fr)/minmax(230px,300px) minmax(0,1fr)}
+.shell.collapsed{grid-template-columns:0 minmax(0,1fr)}
+header{grid-column:1/-1;background:#113d43;color:#f4f8ef;display:flex;align-items:center;gap:14px;padding:0 20px}
+header img{width:37px;height:37px}
+header a{color:#d9f3e9;text-decoration:none}
+header a:first-of-type{margin-inline-start:auto}
+header button{border:1px solid #679091;background:none;color:inherit;border-radius:8px;cursor:pointer;padding:2px 9px}
+aside{overflow:auto;background:#edf2eb;border-inline-end:1px solid #d5dfd9;padding:17px}
+input{width:100%;border:1px solid #9bb9ad;background:#fbfcf8;color:#142c32;border-radius:8px;padding:5px 10px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:700;color:#244b48;padding:5px 0}
+.chapter a{display:block;padding:4px 8px;text-decoration:none;border-radius:6px;line-height:1.65}
+.chapter a.section{padding-inline-start:24px;font-size:.88rem}
+.chapter a.current{background:#c9e6d9;color:#0b3735;font-weight:700}
+main{grid-column:2;overflow:auto;scrollbar-gutter:stable}
+article{max-width:920px;margin:auto;padding:28px clamp(20px,5vw,66px) 65px}
+.breadcrumb{font-size:.87rem;color:#406762}
+article h1,article h2,article h3{line-height:1.55;scroll-margin-top:12px}
+article h1{font-size:clamp(1.55rem,4vw,2.4rem)}
+article h2{color:#145c53;border-bottom:1px solid #cbd9d0;padding-bottom:7px}
+article img{max-width:100%;height:auto}
+table{display:block;overflow:auto;border-collapse:collapse;max-width:100%}
+th,td{border:1px solid #cbd9d0;padding:.3em .65em}
+th{background:#e8f0e9}
+pre,code{font-family:monospace;direction:ltr;unicode-bidi:isolate}
+pre{overflow:auto;text-align:left;background:#eaf0eb;padding:14px;border-radius:8px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #138478;outline-offset:3px}
+@media(max-width:650px){.shell{grid-template-columns:minmax(160px,35vw) minmax(0,1fr)}aside{padding:9px}header{gap:7px;padding:0 8px;font-size:.82rem}header img{width:25px;height:25px}header button span{display:none}article{padding:16px}}

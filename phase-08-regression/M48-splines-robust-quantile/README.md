@@ -2,9 +2,9 @@
 
 # M48 — رگرسیون انعطاف‌پذیر
 
-- [درس 1 — چندجمله‌ای و اسپلاین مکعبی محدود](lessons/L1.md)
-- [درس 2 — رگرسیون مقاوم با زیان هوبر](lessons/L2.md)
-- [درس 3 — رگرسیون چندکی](lessons/L3.md)
+- [درس 1 — چندجمله‌ای و اسپلاین مکعبی محدود](lessons/README.md#lesson-1)
+- [درس 2 — رگرسیون مقاوم با زیان هوبر](lessons/README.md#lesson-2)
+- [درس 3 — رگرسیون چندکی](lessons/README.md#lesson-3)
 
 [کدبوک](data/README.md) · [منابع](references.md) · [اعتبارسنجی](VALIDATION.md)
 

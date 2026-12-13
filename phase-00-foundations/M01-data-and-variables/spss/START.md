@@ -52,6 +52,14 @@ File > Save As با نام my_first_table.sav، داده و ویژگی ستون�
 
 اگر دما بدون اعشار دیده شود، نخست Decimals را نگاه می‌کنیم. شکل نمایش عدد با خود مقدار یکی نیست؛ تغییر نمایش به‌تنهایی دلیل از دست رفتن اعشار نیست.
 
+## نخستین محاسبه را با جواب دستی بسنجید
+
+۱. پس از ساخت جدول، در **Variable View** بررسی کنید که `temperature` از نوع **Numeric** باشد. در **Data View** هر فرد یک سطر دارد. سه دما را با جدول درس مقایسه کنید.
+
+۲. در **Analyze → Descriptive Statistics → Descriptives**، ستون `temperature` را به کادر **Variable(s)** ببرید. اگر ستون دیگری آنجاست، آن را بیرون بیاورید. سپس **OK** را بزنید.
+
+۳. در پنجرهٔ **Output**، از سطر `temperature` مقدار **N** و **Mean** را بخوانید. انتظار داریم **N = 3** و میانگین حدود ۳۷٫۳۷ باشد. اگر **N** کمتر است، ستون دما را برای خانهٔ خالی یا کد گمشده بررسی کنید.
+
 ## فیلم همین گام
 
 [Entering Data in SPSS: Variable View and Data View Explained](https://www.youtube.com/watch?v=1f8b9TjRS7g)

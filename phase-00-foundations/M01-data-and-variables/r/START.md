@@ -137,6 +137,18 @@ downloaded <- read.csv(file.choose())  # گزینش و خواندن CSV
 
 نخستین دستاورد همین است: سه نفر را با نام ستون‌ها به R معرفی کرده‌ایم و می‌توانیم عدد دلخواه را در جدول پیدا کنیم.
 
+## نخستین محاسبه را با جواب دستی بسنجید
+
+پس از ساخت جدول نخست، می‌توانید محاسبه را مستقل از نام جدول هم امتحان کنید. این سه خط را در **Console** وارد کنید و بعد از هر خط Enter بزنید.
+
+```r
+temperature <- c(36.8, 37.2, 38.1)
+length(temperature)
+mean(temperature)
+```
+
+خط اول سه عدد را در `temperature` نگه می‌دارد. `length` شمار مقدارها را می‌دهد و `mean` میانگین را. انتظار داریم **۳** و حدود **۳۷٫۳۷** ببینیم. اگر مقدار میانی را با `NA` عوض کردید، `mean(temperature, na.rm = TRUE)` میانگین دو مقدار موجود و `sum(!is.na(temperature))` شمار آن‌ها را می‌دهد.
+
 ## فیلم همین گام
 
 [MarinStatsLectures — Import Data from Excel to R: CSV and TXT](https://www.youtube.com/watch?v=qPk0YEKhqB8)

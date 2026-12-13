@@ -6,6 +6,21 @@
 
 خروجی ۰٫۲۷۵، ۰٫۴ و ۱۲٫۵ و جدول چهارنفرهٔ کارآزمایی است.
 
+## سه خروجی را جداگانه بسازید
+
+از پوشهٔ ماژول، در **Console** این خط‌ها را به‌ترتیب اجرا کنید:
+
+```r
+frame <- read.csv("data/M03_frame.csv")
+ordered <- frame[order(frame$u, frame$id), ]
+sample10 <- head(ordered, 10)
+head(sample10$id, 1)
+c(realized = sum(sample10$htn), n = nrow(sample10))
+mean(sample10$htn)
+```
+
+خروجی نخست ۵۵۲ است. خط بعدی ۴ و ۱۰ را کنار هم می‌گذارد و خط آخر ۰٫۴ است. اگر خط نخست پیام نبود فایل می‌دهد، `getwd()` را اجرا کنید. باید پوشهٔ ماژول را ببینید، یعنی همان پوشه‌ای که زیرپوشهٔ `data` در آن است.
+
 <details>
 <summary>فیلم و مرجع نوشتاری</summary>
 

@@ -13,4 +13,8 @@
 
 [بازگشت به درس](../lessons/README.md) · [پاسخ‌ها](../solutions/module.md)
 
+## یک شمار، سه مخرج
+
+از پوشهٔ ماژول در Console بنویسید `d <- read.csv("data/M07_module.csv")` و سپس `t <- xtabs(count ~ center + status, data = d)`. جدول `t` را چاپ کنید و خانهٔ `t["A", "positive"]` را پیدا کنید. مخرج‌ها را با `sum(t["A", ])`، `sum(t["A", c("positive", "negative")])` و `sum(t[, "positive"])` بسازید. باید ۵۰، ۴۰ و ۲۰ به دست آیند. ۱۲ را جداگانه بر هر کدام تقسیم کنید.
+
 </div>

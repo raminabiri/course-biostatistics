@@ -10,4 +10,6 @@
 
 [چگالی، نرمال و نمرهٔ استاندارد](lessons/L1-normal.md) · [سنجهٔ مثبت و توزیع نمایی](lessons/L2-positive.md) · [توزیع مرجع و نمودار Q–Q](lessons/L3-reference.md)
 
+[داده‌ها و خروجی کارگاه‌ها](RUNS.md)
+
 </div>

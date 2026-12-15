@@ -61,4 +61,10 @@
 
 دو مجموعهٔ ۱۵ تمرینی همراه پاسخ از بخش کارگاه هر درس در دسترس‌اند. خروجی‌های مرجع هر دو درس در R و Python بازتولید شدند. [اعتبارسنجی](../VALIDATION.md)
 
+[تمرین L1](../exercises/L1.md) · [تمرین L2](../exercises/L2.md)
+
+[فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
+
+[درس پیش](../../../phase-08-regression/M49-binary-logistic/lessons/README.md) · [درس بعد](../../../phase-08-regression/M51-multinomial-ordinal-logistic/lessons/README.md)
+
 </div>

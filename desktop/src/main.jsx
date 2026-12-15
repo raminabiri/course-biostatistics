@@ -68,7 +68,7 @@ function Reader() {
       target?.scrollIntoView();
     }
   }, [page, route]);
-  const headingsFor = (path, markdown) => [...markdown.matchAll(/<a\s+(?:name|id)="(lesson-\d+)"[^>]*><\/a>\s*\n+#{1,3}\s+([^\n]+)/g)]
+  const headingsFor = (path, markdown) => [...markdown.matchAll(/<a\s+(?:name|id)="([a-zA-Z0-9_-]+)"[^>]*><\/a>\s*\n+#{1,3}\s+([^\n]+)/g)]
     .map(([, anchor, title]) => ({ path, anchor, title }));
   const [outlines, setOutlines] = useState({});
   useEffect(() => {

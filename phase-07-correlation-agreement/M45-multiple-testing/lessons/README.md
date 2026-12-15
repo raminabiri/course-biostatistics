@@ -84,4 +84,10 @@ FDR=۵٪ تضمین نمی‌کند در یک اجرای خاص دقیقاً ۵�
 
 جدول مقدارهای تعدیل‌شده و شمار ردها در R و Python بازتولید شد. [اعتبارسنجی](../VALIDATION.md)
 
+[۳۰ تمرین](../exercises/module.md) · [پاسخ‌های تشریحی](../solutions/module.md)
+
+[فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
+
+[درس پیش](../../../phase-07-correlation-agreement/M44-reliability-irt/lessons/README.md) · [درس بعد](../../../phase-08-regression/M46-simple-linear-regression/lessons/README.md)
+
 </div>

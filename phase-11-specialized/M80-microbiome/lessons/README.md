@@ -59,4 +59,10 @@ PCoA از ماتریس فاصله آغاز می‌کند و نمونه‌ها ر
 
 [مستندات adonis2 در vegan](https://vegandevs.github.io/vegan/reference/adonis.html) · [ویدیوهای رسمی QIIME 2 دربارهٔ تنوع بتا](https://www.youtube.com/channel/UCgjZXjHOjV-KbkXsnuMKoUA)
 
+[تمرین L1](../exercises/L1.md) · [تمرین L2](../exercises/L2.md)
+
+[فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
+
+[درس پیش](../../../phase-11-specialized/M79-gene-expression-genetics/lessons/README.md) · [درس بعد](../../../phase-11-specialized/M81-prediction-ml/lessons/README.md)
+
 </div>

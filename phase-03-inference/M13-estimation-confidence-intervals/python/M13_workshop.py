@@ -1,16 +1,31 @@
+import csv
+from pathlib import Path
+from statistics import mean, stdev, variance
 from math import sqrt
-from scipy.stats import binomtest, t
+from scipy.stats import binomtest, nct, t
 
-def interval(center, critical, se):
-    return center - critical * se, center + critical * se
 
-mean_ci = interval(50, t.ppf(.975, 24), 2)
-data = binomtest(2, 20)
-exact = data.proportion_ci(method="exact")
-wilson = data.proportion_ci(method="wilson")
-v1, v2 = 4, 3.2
-df = (v1 + v2)**2 / (v1**2/24 + v2**2/19)
-diff_ci = interval(4, t.ppf(.975, df), sqrt(v1 + v2))
+def groups(name, column):
+    # Keep both the group label and the original numerical values.
+    data = {}
+    with (Path(__file__).resolve().parents[1] / "data" / name).open() as stream:
+        for row in csv.DictReader(stream):
+            data.setdefault(row["group"], []).append(int(row[column]))
+    return data
+
+
+values = groups("measurements.csv", "value")
+a = values["A"]
+b = values["B"]
+events = groups("events.csv", "event")["A"]
+n1, n2 = len(a), len(b)
+v1, v2 = variance(a)/n1, variance(b)/n2
+mean_ci = t.interval(.95, n1-1, loc=mean(a), scale=sqrt(v1))
+test = binomtest(sum(events), len(events))
+exact = test.proportion_ci(method="exact")
+wilson = test.proportion_ci(method="wilson")
+df = (v1 + v2)**2 / (v1**2/(n1-1) + v2**2/(n2-1))
+diff_ci = t.interval(.95, df, loc=mean(a)-mean(b), scale=sqrt(v1+v2))
 assert abs(mean_ci[0] - 45.87) < .01
 assert abs(exact.high - .317) < .001
 assert abs(diff_ci[1] - 9.41) < .02

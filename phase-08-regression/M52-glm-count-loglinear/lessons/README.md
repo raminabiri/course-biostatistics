@@ -92,4 +92,10 @@
 
 خروجی‌های مرجع هر سه درس در R و Python بازتولید شدند. [اعتبارسنجی](../VALIDATION.md)
 
+[تمرین L1](../exercises/L1.md) · [تمرین L2](../exercises/L2.md) · [تمرین L3](../exercises/L3.md)
+
+[فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
+
+[درس پیش](../../../phase-08-regression/M51-multinomial-ordinal-logistic/lessons/README.md) · [درس بعد](../../../phase-08-regression/M53-nonlinear-dose-response-growth/lessons/README.md)
+
 </div>

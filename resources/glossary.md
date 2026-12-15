@@ -636,3 +636,12 @@
 | نشت داده | Data leakage | M81 |
 | واسنجی مدل | Model calibration | M81 |
 | اعتبارسنجی بیرونی | External validation | M81 |
+
+## واژه‌های ماژول M82
+
+| فارسی | انگلیسی | ماژول |
+|---|---|---|
+| ثبت پیشاپیش | Preregistration | M82 |
+| برنامهٔ تحلیل آماری | Statistical analysis plan | M82 |
+| بازتولیدپذیری | Reproducibility | M82 |
+| تحلیل اکتشافی | Exploratory analysis | M82 |

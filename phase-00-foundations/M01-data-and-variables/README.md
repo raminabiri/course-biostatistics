@@ -12,4 +12,6 @@
 
 [تمرین با بانک ۱۰۰۰ نفری](exercises/bank-audit.md) · [داده و معنی جدول‌ها](data/bank-codebook.md)
 
+[داده‌ها و خروجی کارگاه‌ها](RUNS.md)
+
 </div>

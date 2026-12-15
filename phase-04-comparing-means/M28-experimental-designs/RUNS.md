@@ -1,0 +1,85 @@
+<div dir="rtl">
+
+# M28 | از فایل تمرین تا خروجی
+
+[درس‌نامه](lessons/README.md) · [گزارش وارسی](VALIDATION.md)
+
+## کدام فایل را باز کنیم؟
+
+نام فایل را با راهنمای همان بخش بسنجید. شمار سطرهای زیر، عنوان ستون‌ها را در بر نمی‌گیرد. اگر فایل چند ستون دارد و فقط یک ستون می‌بینید، هنگام ورود جداکننده را ویرگول بگذارید.
+
+| فایل | سطر داده | نام ستون‌ها |
+|---|---:|---|
+| [practice.csv](data/practice.csv) | 75 | `design`، `u`، `v`، `w`، `period`، `value` |
+
+## چگونه از همان داده در پنج برنامه شروع کنیم؟
+
+**[Excel](../../phase-00-foundations/M01-data-and-variables/excel/START.md)** — کارپوشهٔ خالی را باز کنید. از Data → From Text/CSV پیش‌نمایش ستون‌ها را ببینید. پیش از Load، نوع شناسه‌های دارای صفر آغازین را Text بگذارید. اگر میانگین با درس نمی‌خواند، با COUNT شمار عددها را بررسی کنید. سلول خالی و صفر اثر یکسان ندارند.
+
+**[SPSS](../../phase-00-foundations/M01-data-and-variables/spss/START.md)** — از File → Import Data → CSV نام ستون‌ها را از سطر اول بخوانید. در Variable View نوع عددها و کدهای گمشده را ببینید. پیش از تحلیل تازه، وضعیت Filter، Weight و Split File را بازبینی کنید. شمار موارد معتبر را در Output با گروه مورد بررسی بسنجید.
+
+**[Prism](../../phase-00-foundations/M01-data-and-variables/prism/START.md)** — از File → New Project چیدمان معرفی‌شده در راهنمای همان بخش را انتخاب کنید. اگر جدول Column است، عنوان گروه را بالای ستون بگذارید. برای XY ترتیب هر جفت را نگه دارید. اگر جدول شمارهاست، درصدها را جای شمار نگذارید. در Results نام روش و شمار داده‌های واردشده را بخوانید.
+
+**[R](../../phase-00-foundations/M01-data-and-variables/r/START.md)** — در RStudio از File → Open File کد را باز کنید. از Session → Set Working Directory پوشهٔ اجرای نوشته‌شده کنار کد را انتخاب کنید و Source را بزنید. خطای باز نشدن فایل را با دیدن مسیر جاری در getwd() پیگیری کنید.
+
+**[Python](../../phase-00-foundations/M01-data-and-variables/python/START.md)** — فایل py را در ویرایشگر باز کنید. در Terminal از پوشهٔ نوشته‌شده کنار کد فرمان را اجرا کنید. در خطای ModuleNotFoundError نام بسته و محیط اجرا را بررسی کنید. اگر فایل پیدا نشد، مسیر پوشهٔ data را نسبت به محل اجرا بسنجید.
+
+| بخش | Excel | SPSS | Prism | R | Python |
+|---|---|---|---|---|---|
+| L01 | [Excel](excel/L01.md) | [SPSS](spss/L01.md) | [Prism](prism/L01.md) | [R](r/L01.md) | [Python](python/L01.md) |
+| L02 | [Excel](excel/L02.md) | [SPSS](spss/L02.md) | [Prism](prism/L02.md) | [R](r/L02.md) | [Python](python/L02.md) |
+| L03 | [Excel](excel/L03.md) | [SPSS](spss/L03.md) | [Prism](prism/L03.md) | [R](r/L03.md) | [Python](python/L03.md) |
+
+## در اجرا چه دیدیم؟
+
+در این نوبت کدهای زیر اجرا شدند. خروجی عددی هر برنامه زیر فرمان آن آمده است. عددها را با برچسب و ترتیب همان کد بخوانید. اجرای مستقیم Excel، SPSS و Prism تأیید نشده است.
+
+### [M28_workshop.R](r/M28_workshop.R)
+
+از پوشهٔ ماژول فرمان `Rscript --vanilla r/M28_workshop.R` را اجرا کنید.
+
+```text
+L1 block:
+Analysis of Variance Table
+
+Response: value
+          Df Sum Sq Mean Sq F value    Pr(>F)
+factor(u)  4 519.07 129.767 29.7176 7.506e-05 ***
+factor(w)  2  78.40  39.200  8.9771  0.009027 **
+Residuals  8  34.93   4.367
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+L1 Latin:
+Analysis of Variance Table
+
+Response: value
+          Df  Sum Sq Mean Sq F value    Pr(>F)
+factor(u)  3  66.687  22.229  7.9037 0.0165908 *
+factor(v)  3  33.688  11.229  3.9926 0.0703467 .
+factor(w)  3 243.187  81.062 28.8222 0.0005829 ***
+Residuals  6  16.875   2.812
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+L2: 9.618182 0.03617481 1.222222
+L3: 2.6 0.0007341631
+L3: period effect and treatment interval
+period
+   1.3
+   2.5 %   97.5 %
+1.467355 3.732645
+```
+
+### [M28_workshop.py](python/M28_workshop.py)
+
+از پوشهٔ ماژول فرمان `python3 python/M28_workshop.py` را اجرا کنید.
+
+```text
+L1 block: (np.float64(8.97709923664121), np.float64(0.009026709423498314))
+L1 Latin: (np.float64(28.82222222222216), np.float64(0.0005829123474364778))
+L2: 9.61818181818183 0.03617480843166761 1.222222222222222
+L3: 2.5999999999999988 0.0007341631270918828
+L3: period effect 1.2999999999999985
+L3: treatment 95% CI 1.4673551809952197 3.732644819004778
+```
+
+</div>

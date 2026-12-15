@@ -14,7 +14,7 @@
 
 در جدول Multiple Variables، برای B0، ستون‌های y، z، a و x را با مقادیر همان ردیف وارد کنید. در Multiple linear regression یک بار y و بار دوم z را پاسخ و a و x را پیش‌بین بگذارید. پیش‌بینی A0 در x=0 همان Intercept و برای A1 جمع Intercept و ضریب a است. برای نمودار دو عاملی، شکل‌های B0 و B1 را با واحدهای محوری یکسان مقایسه کنید.
 
-Prism در این مسیر پیش‌بینی تک‌پاسخی و نمودار می‌دهد. آزمون مشترک و درجات آزادی را از [کاربرگ](../excel/M27_module.xlsx) یا [R](../r/MODULE.md) بگیرید. [دامنهٔ تحلیل‌های Prism](https://www.graphpad.com/support/faq/do-any-graphpad-programs-perform-multivariate-statistical-tests/)
+Prism در این مسیر پیش‌بینی تک‌پاسخی و نمودار می‌دهد. آزمون مشترک و درجات آزادی را از [کاربرگ](../excel/M27_module.xlsx) یا [R](../r/MODULE.md) بگیرید. [چیدمان جدول چندمتغیره در Prism](https://www.graphpad.com/guides/prism/latest/user-guide/multiple-variable-tables.htm)
 
 ## کنترل خروجی
 

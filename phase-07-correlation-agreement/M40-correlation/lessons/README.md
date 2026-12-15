@@ -84,4 +84,10 @@ r بالا رابطهٔ علّی، توافق دو روش یا خطی بودن �
 
 خروجی‌های مرجع هر سه درس با اجرای اسکریپت‌های R و Python بازتولید شدند. [اعتبارسنجی](../VALIDATION.md)
 
+[۳۰ تمرین](../exercises/module.md) · [پاسخ‌های تشریحی](../solutions/module.md)
+
+[فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
+
+[درس پیش](../../../phase-06-categorical/M39-epidemiologic-measures/lessons/README.md) · [درس بعد](../../../phase-07-correlation-agreement/M41-partial-other-coefficients/lessons/README.md)
+
 </div>

@@ -63,4 +63,6 @@
 
 [درس پیش](../../M24-ancova/lessons/README.md) · [درس بعد](../../M26-manova/lessons/README.md)
 
+[فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
+
 </div>

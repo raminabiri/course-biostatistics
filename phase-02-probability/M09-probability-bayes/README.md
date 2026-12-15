@@ -12,4 +12,6 @@
 
 [رخداد و مجموعهٔ پرونده‌ها](lessons/L1-events.md) · [احتمال شرطی و انتخاب مخرج](lessons/L2-conditional.md) · [به‌روزرسانی احتمال با بیز](lessons/L3-bayes.md)
 
+[داده‌ها و خروجی کارگاه‌ها](RUNS.md)
+
 </div>

@@ -105,4 +105,6 @@
 
 [درس پیش، M33](../../../phase-05-nonparametric/M33-factorial-nonparametric/lessons/README.md) · [درس بعد، M35](../../M35-chi-square-fisher/lessons/L1.md)
 
+[فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
+
 </div>

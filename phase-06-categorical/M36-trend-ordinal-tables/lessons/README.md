@@ -84,4 +84,10 @@ P خروجی آزمون معمول Pearson correlation به توزیع t مرب�
 
 هر سه مثال با اجرای اسکریپت‌های R و Python بازتولید شدند. [اعتبارسنجی](../VALIDATION.md)
 
+[۳۰ تمرین](../exercises/module.md) · [پاسخ‌های تشریحی](../solutions/module.md)
+
+[فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
+
+[درس پیش](../../../phase-06-categorical/M35-chi-square-fisher/lessons/README.md) · [درس بعد](../../../phase-06-categorical/M37-mcnemar-cochran-q/lessons/README.md)
+
 </div>

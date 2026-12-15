@@ -24,7 +24,7 @@
 <summary>فیلم و مرجع نوشتاری</summary>
 
 - [فیلم آموزشی](https://www.graphpad.com/series/popular-prism-graphs). مقدماتی. در مجموعهٔ ناشر فیلم Learn About Scatter Plots in Prism را برای دیدن دو سنجه در هر نقطه باز کنید. مقدارهای MANOVA را با فایل کارگاه کنار شکل گزارش کنید.
-- [مرجع نوشتاری](https://www.graphpad.com/support/faq/do-any-graphpad-programs-perform-multivariate-statistical-tests/).
+- [مرجع نوشتاری](https://www.graphpad.com/guides/prism/latest/user-guide/multiple-variable-tables.htm).
 
 </details>
 

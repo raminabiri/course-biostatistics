@@ -96,4 +96,6 @@
 
 [واژه‌نامه](../../../resources/glossary.md) · [تمرین‌های بیشتر و خواندنی‌ها](../references.md) · [ماژول بعد](../../M02-math-prerequisites/README.md)
 
+[فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
+
 </div>

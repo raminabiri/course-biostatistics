@@ -123,4 +123,10 @@
 
 خروجی‌های مرجع هر سه درس در R و Python بازتولید شدند. [اعتبارسنجی](../VALIDATION.md)
 
+[۳۰ تمرین](../exercises/module.md) · [پاسخ‌های تشریحی](../solutions/module.md)
+
+[فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
+
+[درس پیش](../../../phase-07-correlation-agreement/M45-multiple-testing/lessons/README.md) · [درس بعد](../../../phase-08-regression/M47-multiple-linear-regression/lessons/README.md)
+
 </div>

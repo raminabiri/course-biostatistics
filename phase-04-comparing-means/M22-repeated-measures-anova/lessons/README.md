@@ -76,4 +76,6 @@
 
 [درس پیش](../../M21-two-way-factorial-anova/lessons/README.md) · [درس بعد](../../M23-two-way-rm-mixed-anova/lessons/README.md)
 
+[فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
+
 </div>

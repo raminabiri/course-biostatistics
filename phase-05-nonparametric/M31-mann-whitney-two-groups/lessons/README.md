@@ -65,4 +65,6 @@ D می‌تواند از جابه‌جایی مکان، تفاوت گستره ی
 
 [درس پیش](../../M30-sign-wilcoxon-runs/lessons/README.md) · [درس بعد](../../M32-kruskal-friedman-k-groups/lessons/README.md)
 
+[فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
+
 </div>

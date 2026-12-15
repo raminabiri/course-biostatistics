@@ -1,0 +1,65 @@
+<div dir="rtl">
+
+# M46 | از فایل تمرین تا خروجی
+
+[درس‌نامه](lessons/README.md) · [گزارش وارسی](VALIDATION.md)
+
+## کدام فایل را باز کنیم؟
+
+نام فایل را با راهنمای همان بخش بسنجید. شمار سطرهای زیر، عنوان ستون‌ها را در بر نمی‌گیرد. اگر فایل چند ستون دارد و فقط یک ستون می‌بینید، هنگام ورود جداکننده را ویرگول بگذارید.
+
+| فایل | سطر داده | نام ستون‌ها |
+|---|---:|---|
+| [M46_practice.csv](data/M46_practice.csv) | 24 | `id`، `group`، `minutes`، `score` |
+
+## چگونه از همان داده در پنج برنامه شروع کنیم؟
+
+**[Excel](../../phase-00-foundations/M01-data-and-variables/excel/START.md)** — کارپوشهٔ خالی را باز کنید. از Data → From Text/CSV پیش‌نمایش ستون‌ها را ببینید. پیش از Load، نوع شناسه‌های دارای صفر آغازین را Text بگذارید. اگر میانگین با درس نمی‌خواند، با COUNT شمار عددها را بررسی کنید. سلول خالی و صفر اثر یکسان ندارند.
+
+**[SPSS](../../phase-00-foundations/M01-data-and-variables/spss/START.md)** — از File → Import Data → CSV نام ستون‌ها را از سطر اول بخوانید. در Variable View نوع عددها و کدهای گمشده را ببینید. پیش از تحلیل تازه، وضعیت Filter، Weight و Split File را بازبینی کنید. شمار موارد معتبر را در Output با گروه مورد بررسی بسنجید.
+
+**[Prism](../../phase-00-foundations/M01-data-and-variables/prism/START.md)** — از File → New Project چیدمان معرفی‌شده در راهنمای همان بخش را انتخاب کنید. اگر جدول Column است، عنوان گروه را بالای ستون بگذارید. برای XY ترتیب هر جفت را نگه دارید. اگر جدول شمارهاست، درصدها را جای شمار نگذارید. در Results نام روش و شمار داده‌های واردشده را بخوانید.
+
+**[R](../../phase-00-foundations/M01-data-and-variables/r/START.md)** — در RStudio از File → Open File کد را باز کنید. از Session → Set Working Directory پوشهٔ اجرای نوشته‌شده کنار کد را انتخاب کنید و Source را بزنید. خطای باز نشدن فایل را با دیدن مسیر جاری در getwd() پیگیری کنید.
+
+**[Python](../../phase-00-foundations/M01-data-and-variables/python/START.md)** — فایل py را در ویرایشگر باز کنید. در Terminal از پوشهٔ نوشته‌شده کنار کد فرمان را اجرا کنید. در خطای ModuleNotFoundError نام بسته و محیط اجرا را بررسی کنید. اگر فایل پیدا نشد، مسیر پوشهٔ data را نسبت به محل اجرا بسنجید.
+
+| بخش | Excel | SPSS | Prism | R | Python |
+|---|---|---|---|---|---|
+| L01 | [Excel](excel/L01.md) | [SPSS](spss/L01.md) | [Prism](prism/L01.md) | [R](r/L01.md) | [Python](python/L01.md) |
+| L02 | [Excel](excel/L02.md) | [SPSS](spss/L02.md) | [Prism](prism/L02.md) | [R](r/L02.md) | [Python](python/L02.md) |
+| L03 | [Excel](excel/L03.md) | [SPSS](spss/L03.md) | [Prism](prism/L03.md) | [R](r/L03.md) | [Python](python/L03.md) |
+
+## در اجرا چه دیدیم؟
+
+در این نوبت کدهای زیر اجرا شدند. خروجی عددی هر برنامه زیر فرمان آن آمده است. عددها را با برچسب و ترتیب همان کد بخوانید. اجرای مستقیم Excel، SPSS و Prism تأیید نشده است.
+
+### [M46_workshop.R](r/M46_workshop.R)
+
+از پوشهٔ ماژول فرمان `Rscript --vanilla r/M46_workshop.R` را اجرا کنید.
+
+```text
+Estimate Std. Error  t value     Pr(>|t|)
+(Intercept) 24.887529 1.57676610 15.78391 2.140922e-08
+minutes      1.212238 0.09048336 13.39736 1.030279e-07
+L1: 0.05128205 0.9472265
+      fit      lwr      upr
+1 43.0711 41.66464 44.47755
+      fit      lwr      upr
+1 43.0711 38.04836 48.09383
+    Estimate   Std. Error      t value     Pr(>|t|)
+0.4737762238 0.1187928165 3.9882565098 0.0007231078
+```
+
+### [M46_workshop.py](python/M46_workshop.py)
+
+از پوشهٔ ماژول فرمان `python3 python/M46_workshop.py` را اجرا کنید.
+
+```text
+L1: [24.88752914  1.21223776] 0.05128205128206176 0.9472265289130352 1.0302786251638706e-07
+L2: mean 43.07109557109557 41.66463758240587 44.47755355978527
+L2: new 43.07109557109557 38.048361620310956 48.09382952188018
+L3: 0.47377622377622464 0.11879281651299416 0.0007231077984989363
+```
+
+</div>

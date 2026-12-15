@@ -17,9 +17,17 @@ p=model.predict_proba(features(test))[:,1]
 base=mean(y)
 def brier(probabilities):
     return mean((a-b)**2 for a,b in zip(probabilities,yt))
-assert len(p)==60 and mean(p)<mean(yt)
+# Compare by patient ID so a different row order cannot hide a mismatch.
+with open("data/M81_reference_predictions.csv") as f:
+    reference = {r["id"]: (int(r["event"]), float(r["predicted"])) for r in csv.DictReader(f)}
+assert len({r["id"] for r in rows}) == 120
+assert len(reference) == len(p) == 60 and sum(yt) == 27 and sum(y) == 17
+for row, probability in zip(test, p):
+    event, expected = reference[row["id"]]
+    assert event == int(row["event"]) and abs(probability - expected) < 1e-6
+assert abs(brier(p) - .24764537) < 1e-7
 print(base,mean(yt),mean(p),brier([base]*len(yt)),brier(p))
 with open("predictions_Python.csv","w",newline="") as f:
-    writer=csv.writer(f)
+    writer=csv.writer(f, lineterminator="\n")
     writer.writerow(["id","event","predicted"])
     writer.writerows(zip((r["id"] for r in test),yt,p))

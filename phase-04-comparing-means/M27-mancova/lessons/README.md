@@ -65,4 +65,6 @@ x=baseline−۲۵ را تعریف کنید. در x=0 هر دو گروه خط پ�
 
 [درس پیش](../../M26-manova/lessons/README.md) · [درس بعد](../../M28-experimental-designs/lessons/README.md)
 
+[فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
+
 </div>

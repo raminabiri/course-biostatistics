@@ -7,7 +7,7 @@
 <details>
 <summary>فیلم و مرجع نوشتاری</summary>
 
-**مقدماتی.** بخش قرار دادن دسته‌ها در ردیف و ستون را ببینید. فیلم درصد از کل را هم نشان می‌دهد. در تمرین، برای درصد معتبر مخرج سطرِ بدون نامعلوم‌هاست. [فیلم PivotTable لیلا غرانی](https://www.youtube.com/watch?v=UsdedFoTA68) · [مستندات رسمی PivotTable](https://support.microsoft.com/en-us/excel/create-a-pivottable-to-analyze-worksheet-data)
+**مقدماتی.** بخش قرار دادن دسته‌ها در ردیف و ستون را ببینید. فیلم درصد از کل را هم نشان می‌دهد. در تمرین، برای درصد معتبر مخرج سطرِ بدون نامعلوم‌هاست. [فیلم PivotTable لیلا غرانی](https://www.youtube.com/watch?v=UsdedFoTA68) · [مستندات رسمی PivotTable](https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data)
 
 </details>
 

@@ -12,4 +12,6 @@
 
 [توزیع فشار آغازین](lessons/L1-distributions.md) · [مقایسهٔ دو گروه و نمایش رابطه](lessons/L2-groups-and-relationships.md) · [فشار در پیگیری و جدول آغاز مطالعه](lessons/L3-followup-and-table-one.md)
 
+[داده‌ها و خروجی کارگاه‌ها](RUNS.md)
+
 </div>

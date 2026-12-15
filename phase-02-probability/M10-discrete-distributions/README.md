@@ -12,4 +12,6 @@
 
 [برنولی و دوجمله‌ای](lessons/L1-binomial.md) · [پواسون و دوجمله‌ای منفی](lessons/L2-counts.md) · [فوق‌هندسی و انتخاب مدل](lessons/L3-hypergeometric.md)
 
+[داده‌ها و خروجی کارگاه‌ها](RUNS.md)
+
 </div>

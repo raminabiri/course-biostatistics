@@ -84,4 +84,10 @@
 
 خروجی‌های مرجع هر سه درس با اجرای اسکریپت‌های R و Python بازتولید شدند. [اعتبارسنجی](../VALIDATION.md)
 
+[۳۰ تمرین](../exercises/module.md) · [پاسخ‌های تشریحی](../solutions/module.md)
+
+[فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
+
+[درس پیش](../../../phase-06-categorical/M38-cochran-mantel-haenszel/lessons/README.md) · [درس بعد](../../../phase-07-correlation-agreement/M40-correlation/lessons/README.md)
+
 </div>

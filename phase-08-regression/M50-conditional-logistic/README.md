@@ -7,4 +7,6 @@
 
 [مستندات clogit](https://stat.ethz.ch/R-manual/R-devel/library/survival/html/clogit.html) · [اعتبارسنجی](VALIDATION.md)
 
+[داده‌ها و خروجی کارگاه‌ها](RUNS.md)
+
 </div>

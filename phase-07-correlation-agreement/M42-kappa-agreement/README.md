@@ -8,4 +8,8 @@
 
 [کدبوک](data/README.md) · [منابع](references.md) · [اعتبارسنجی](VALIDATION.md)
 
+[۳۰ تمرین](exercises/module.md) · [پاسخ‌های تشریحی](solutions/module.md)
+
+[داده‌ها و خروجی کارگاه‌ها](RUNS.md)
+
 </div>

@@ -8,4 +8,6 @@
 
 [اعتبارسنجی](VALIDATION.md) · [منابع](references.md)
 
+[داده‌ها و خروجی کارگاه‌ها](RUNS.md)
+
 </div>

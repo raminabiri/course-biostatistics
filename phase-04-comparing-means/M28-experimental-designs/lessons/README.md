@@ -77,4 +77,6 @@ F بازو برابر ۸۸٫۱۶۷÷۹٫۱۶۷≈۹٫۶۱۸ با درجه‌ها
 
 [درس پیش](../../M27-mancova/lessons/README.md) · [درس بعد](../../M29-equivalence-noninferiority/lessons/README.md)
 
+[فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
+
 </div>

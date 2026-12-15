@@ -69,4 +69,6 @@
 
 [درس پیش](../../M25-hotelling-t2/lessons/README.md) · [درس بعد](../../M27-mancova/lessons/README.md)
 
+[فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
+
 </div>

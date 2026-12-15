@@ -7,7 +7,7 @@
 <details>
 <summary>فیلم و مرجع نوشتاری</summary>
 
-**مقدماتی.** بخش ویدیویی درصدهای سطر و ستون را ببینید. فیلم از tbl_cross بهره می‌گیرد. اسکریپت تمرین با R پایه است. [فیلم و نوشتهٔ دانشگاه ایالتی کلرادو](https://psy652.colostate.edu/pre-study/m05-ps1-descriptive-stats.html) · [مرجع prop.table](https://stat.ethz.ch/R-manual/R-devel/library/base/html/prop.table.html)
+**مقدماتی.** بخش ویدیویی درصدهای سطر و ستون را ببینید. فیلم از tbl_cross بهره می‌گیرد. اسکریپت تمرین با R پایه است. [فیلم و نوشتهٔ دانشگاه ایالتی کلرادو](https://psy652.colostate.edu/pre-study/m05-ps1-descriptive-stats.html) · [مرجع prop.table](https://stat.ethz.ch/R-manual/R-devel/library/base/html/proportions.html)
 
 </details>
 

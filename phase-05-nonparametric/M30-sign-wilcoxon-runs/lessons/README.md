@@ -56,4 +56,6 @@
 
 [درس پیش](../../../phase-04-comparing-means/M29-equivalence-noninferiority/lessons/README.md) · [درس بعد](../../M31-mann-whitney-two-groups/lessons/README.md)
 
+[فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
+
 </div>

@@ -123,4 +123,10 @@ VIF اثر هم‌خطی را بر واریانس برآورد نشان می‌�
 
 خروجی‌های مرجع هر سه درس در R و Python بازتولید شدند. [اعتبارسنجی](../VALIDATION.md)
 
+[۳۰ تمرین](../exercises/module.md) · [پاسخ‌های تشریحی](../solutions/module.md)
+
+[فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
+
+[درس پیش](../../../phase-08-regression/M46-simple-linear-regression/lessons/README.md) · [درس بعد](../../../phase-08-regression/M48-splines-robust-quantile/lessons/README.md)
+
 </div>

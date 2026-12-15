@@ -61,4 +61,10 @@
 
 اعداد مرجع هر دو کارگاه در R و Python بازتولید شدند. [اعتبارسنجی](../VALIDATION.md)
 
+[تمرین L1](../exercises/L1.md) · [تمرین L2](../exercises/L2.md)
+
+[فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
+
+[درس پیش](../../../phase-11-specialized/M74-censored-dilution-lab-data/lessons/README.md) · [درس بعد](../../../phase-11-specialized/M76-cfa-sem/lessons/README.md)
+
 </div>

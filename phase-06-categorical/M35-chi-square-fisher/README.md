@@ -10,4 +10,8 @@
 
 [داده و کدبوک](data/README.md) · [منابع](references.md) · [اعتبارسنجی](VALIDATION.md)
 
+[کاربرگ](excel/M35_module.xlsx) · [فرمان‌های SPSS](spss/M35_module.sps) · [۳۰ تمرین](exercises/module.md) · [پاسخ‌های تشریحی](solutions/module.md)
+
+[داده‌ها و خروجی کارگاه‌ها](RUNS.md)
+
 </div>

@@ -39,7 +39,7 @@
 
 - [فیلم آموزشی](https://www.graphpad.com/series/popular-prism-graphs). مقدماتی. بخش Learn About Scatter Plots in Prism را ببینید. نمودار به بازبینی جفت‌ها و هم‌حرکتی دو سنجه کمک می‌کند.
 - [مرجع نوشتاری](https://graphpad.com/guides/prism/latest/user-guide/using_which_table_should_i_use_to_cr.htm).
-- [قابلیت‌های تحلیل چندمتغیرهٔ Prism](https://www.graphpad.com/support/faq/do-any-graphpad-programs-perform-multivariate-statistical-tests/). برای آزمون هتلینگ از مسیر محاسباتی کارگاه کمک بگیرید.
+- [چیدمان جدول چندمتغیره در Prism](https://www.graphpad.com/guides/prism/latest/user-guide/multiple-variable-tables.htm). برای آزمون هتلینگ از مسیر محاسباتی کارگاه کمک بگیرید.
 
 ### R
 

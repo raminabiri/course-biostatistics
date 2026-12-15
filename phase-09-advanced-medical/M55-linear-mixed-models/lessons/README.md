@@ -96,4 +96,10 @@
 
 هر سه اسکریپت R و Python اجرا شدند. در درس شیب تصادفی، برازش REML در R و مقایسهٔ گشتاوری در Python انجام شد. [اعتبارسنجی](../VALIDATION.md)
 
+[تمرین L1](../exercises/L1.md) · [تمرین L2](../exercises/L2.md) · [تمرین L3](../exercises/L3.md)
+
+[فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
+
+[درس پیش](../../../phase-08-regression/M54-model-selection-validation/lessons/README.md) · [درس بعد](../../../phase-09-advanced-medical/M56-glmm-gee/lessons/README.md)
+
 </div>

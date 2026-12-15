@@ -86,4 +86,10 @@
 
 [اعتبارسنجی](../VALIDATION.md)
 
+[۳۰ تمرین](../exercises/module.md) · [پاسخ‌های تشریحی](../solutions/module.md)
+
+[فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
+
+[درس پیش](../../../phase-06-categorical/M34-one-proportion-goodness-of-fit/lessons/README.md) · [درس بعد](../../../phase-06-categorical/M36-trend-ordinal-tables/lessons/README.md)
+
 </div>

@@ -61,4 +61,10 @@
 
 دو مجموعهٔ تمرین و پاسخ از بخش کارگاه درس‌ها در دسترس‌اند. خروجی هر دو درس در R و Python بازتولید شد. [اعتبارسنجی](../VALIDATION.md)
 
+[تمرین L1](../exercises/L1.md) · [تمرین L2](../exercises/L2.md)
+
+[فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
+
+[درس پیش](../../../phase-08-regression/M50-conditional-logistic/lessons/README.md) · [درس بعد](../../../phase-08-regression/M52-glm-count-loglinear/lessons/README.md)
+
 </div>

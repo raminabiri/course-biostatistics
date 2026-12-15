@@ -1,9 +1,29 @@
+import csv
+from pathlib import Path
+from statistics import mean, stdev, variance
 from math import sqrt
-from scipy.stats import nct, t
+from scipy.stats import binomtest, nct, t
 
-d = (54 - 50) / 8
-g = d * (1 - 3/(4*38 - 1))
-rd, rr, odds_ratio = .30-.20, .30/.20, (30/70)/(20/80)
+
+def groups(name, column):
+    # Keep both the group label and the original numerical values.
+    data = {}
+    with (Path(__file__).resolve().parents[1] / "data" / name).open() as stream:
+        for row in csv.DictReader(stream):
+            data.setdefault(row["group"], []).append(int(row[column]))
+    return data
+
+
+values = groups("measurements.csv", "value")
+a = values["A"]
+b = values["B"]
+df = len(a)+len(b)-2
+pooled = sqrt(((len(a)-1)*variance(a)+(len(b)-1)*variance(b))/df)
+d = (mean(a)-mean(b))/pooled
+g = d*(1-3/(4*df-1))
+events = groups("events.csv", "event")
+pa, pb = mean(events["A"]), mean(events["B"])
+rd, rr, odds_ratio = pa-pb, pa/pb, (pa/(1-pa))/(pb/(1-pb))
 
 def power(n, effect):
     df = 2*n - 2

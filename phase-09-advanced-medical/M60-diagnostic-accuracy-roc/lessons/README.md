@@ -96,4 +96,10 @@ NRI وابسته به قرارداد آستانه است. عدد ۰٫۴ به م�
 
 خروجی‌های مرجع هر سه درس در R و Python بازتولید شدند. [اعتبارسنجی](../VALIDATION.md)
 
+[تمرین L1](../exercises/L1.md) · [تمرین L2](../exercises/L2.md) · [تمرین L3](../exercises/L3.md)
+
+[فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
+
+[درس پیش](../../../phase-09-advanced-medical/M59-competing-risks/lessons/README.md) · [درس بعد](../../../phase-09-advanced-medical/M61-sample-size-power/lessons/README.md)
+
 </div>

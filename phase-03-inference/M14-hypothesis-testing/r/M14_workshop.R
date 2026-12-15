@@ -1,7 +1,9 @@
-mean_value <- 54
+values <- read.csv("data/measurements.csv")
+a <- values$value[values$group == "A"]
+mean_value <- mean(a)
 target <- 50
-se <- 10 / sqrt(25)
-df <- 24
+se <- sd(a) / sqrt(length(a))
+df <- length(a)-1
 tval <- (mean_value - target) / se
 right <- pt(tval, df, lower.tail = FALSE)
 two <- 2 * pt(abs(tval), df, lower.tail = FALSE)

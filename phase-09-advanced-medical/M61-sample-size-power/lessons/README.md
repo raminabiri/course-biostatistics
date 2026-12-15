@@ -90,4 +90,10 @@
 
 اسکریپت‌های هر سه درس در R و Python اجرا شدند. محاسبهٔ توان t و ANOVA در R انجام شد. [اعتبارسنجی](../VALIDATION.md)
 
+[تمرین L1](../exercises/L1.md) · [تمرین L2](../exercises/L2.md) · [تمرین L3](../exercises/L3.md)
+
+[فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
+
+[درس پیش](../../../phase-09-advanced-medical/M60-diagnostic-accuracy-roc/lessons/README.md) · [درس بعد](../../../phase-09-advanced-medical/M62-missing-data-imputation/lessons/README.md)
+
 </div>

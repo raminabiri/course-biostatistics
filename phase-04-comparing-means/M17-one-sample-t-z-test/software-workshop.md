@@ -42,6 +42,8 @@
 
 ۳. در **One-Sample Statistics** تعداد، میانگین و Std. Error Mean را بررسی کنید. در **One-Sample Test**، t، df، مقدار P دوطرفه و Mean Difference را بخوانید. نام P در برخی نسخه‌ها **Sig. (2-tailed)** است. داده را از پنجرهٔ Data Editor با پسوند sav و خروجی را از پنجرهٔ Output با پسوند spv ذخیره کنید.
 
+<a id="prism"></a>
+
 ### GraphPad Prism
 
 ۱. **New Table & Graph → Column** را انتخاب کنید. نوع ورود **replicate values stacked into columns** را بزنید. عنوان ستون را Waiting time بگذارید و فقط هشت عدد را در ردیف‌های ستون A وارد کنید. ردیف عنوان CSV را با عددها نچسبانید.

@@ -77,3 +77,14 @@ L4: TtestResult(statistic=np.float64(1.2675382257313712), pvalue=np.float64(0.21
 ```
 
 </div>
+
+## بازسازی شکل کارگاه
+
+اجرای دوبارهٔ اسکریپت‌های R و Python از پوشهٔ ماژول انجام شد. خروجی شکل با `python3 figures/workshop.py` به دست آمد. هیچ نمونه‌گیری تصادفی در رسم انجام نمی‌شود.
+
+~~~text
+A    5.099020
+B    6.126816
+dtype: float64
+source rows 12
+~~~

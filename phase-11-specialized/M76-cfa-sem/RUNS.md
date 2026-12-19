@@ -87,3 +87,22 @@ activity   0.35   1.00
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M76_L1.csv 3 rows
+ i  j  loading_i  loading_j  observed
+ 1  2        0.8        0.7       0.6
+~~~
+
+## محاسبهٔ دستی با دادهٔ M76_L1.csv
+
+~~~text
+python3 python/hand_check.py
+left 0.8
+right 0.7
+result 0.5599999999999999
+~~~

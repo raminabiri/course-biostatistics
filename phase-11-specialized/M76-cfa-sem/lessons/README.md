@@ -65,4 +65,54 @@
 
 [درس پیش](../../../phase-11-specialized/M75-pca-efa/lessons/README.md) · [درس بعد](../../../phase-11-specialized/M77-cluster-heatmap/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+مدل تک‌عاملی استاندارد با خطاهای نامرتبط برای نخستین جفت چه همبستگی پیش‌بینی می‌کند؟
+
+[جدول کارگاه](../data/M76_L1.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | بار گویهٔ نخست | 0.8 |
+| right | بار گویهٔ دوم | 0.7 |
+
+عدد اول را در عدد دوم ضرب کنید. در سطر result، همبستگی ضمنی مدل را می‌خوانید.
+
+`0.8 × (0.7) ≈ 0.56`
+
+از همبستگی ثبت‌شده همین مقدار را کم کنید. اگر باقیمانده بزرگ باشد بررسی کنید آیا بخشی از ارتباط دو گویه در مدل جا افتاده است.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+چه موقع حاصل‌ضرب بارها همان همبستگی مورد انتظار است؟
+
+![همبستگی مدل و داده](../figures/read_data.png)
+
+**شکل ۱. همبستگی مدل و داده.** در مدل تک‌عاملی استاندارد با خطاهای نامرتبط، حاصل‌ضرب بارهای دو گویه سهم عامل مشترک را می‌دهد. فاصلهٔ عمودی هر نقطه تا قطر باقیماندهٔ آن جفت است. برای مدل با خطای همبسته این محاسبه کافی نیست.
+
+[دادهٔ ساختگی](../data/M76_L1.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [How to run a Confirmatory Factor Analysis in SEM (Structural Equation Modeling)](https://www.youtube.com/watch?v=xyMuaVvosjc) — پیشرفته
+
+- [SEM Series Part 5a: Confirmatory Factor Analysis](https://www.youtube.com/watch?v=MCYmyzRZnIY) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 505 · 6  Multivariate Conditional Distribution and Partial Correlation](https://online.stat.psu.edu/stat505/Lesson06)
+- [STAT 505 · 4  Multivariate Normal Distribution](https://online.stat.psu.edu/stat505/Lesson04)
+- [STAT 505 · 5  Sample Mean Vector and Sample Correlation and Related Inference Problems](https://online.stat.psu.edu/stat505/Lesson05)
+
+راهنمای تکمیلی [A CFA example – lavaan.org](https://www.lavaan.ugent.be/tutorial/cfa.html)
+
 </div>

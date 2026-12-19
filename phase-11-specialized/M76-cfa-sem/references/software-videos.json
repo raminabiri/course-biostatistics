@@ -1,0 +1,24 @@
+{
+  "module": "M76",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M76",
+      "software": null,
+      "title": "How to run a Confirmatory Factor Analysis in SEM (Structural Equation Modeling)",
+      "url": "https://www.youtube.com/watch?v=xyMuaVvosjc",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M76",
+      "software": null,
+      "title": "SEM Series Part 5a: Confirmatory Factor Analysis",
+      "url": "https://www.youtube.com/watch?v=MCYmyzRZnIY",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

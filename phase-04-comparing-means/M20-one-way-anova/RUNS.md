@@ -88,3 +88,27 @@ Comparison  Statistic  p-value  Lower CI  Upper CI
 ```
 
 </div>
+
+## بازسازی شکل کارگاه
+
+اجرای دوبارهٔ اسکریپت‌های R و Python از پوشهٔ ماژول انجام شد. خروجی شکل با `python3 figures/workshop.py` به دست آمد. هیچ نمونه‌گیری تصادفی در رسم انجام نمی‌شود.
+
+~~~text
+       mean       sem
+group
+A      50.8  0.860233
+B      54.2  1.157584
+C      59.6  1.860108
+source rows 15
+~~~
+## دادهٔ واقعی زنبق، اجرای کد مشترک
+~~~text
+python3 ../M18-independent-t-test/python/iris.py
+                 count   mean       std
+species
+Iris-setosa         50  5.006  0.352490
+Iris-versicolor     50  5.936  0.516171
+Iris-virginica      50  6.588  0.635880
+setosa - versicolor -0.9299999999999997 TtestResult(statistic=np.float64(-10.52098626754911), pvalue=np.float64(3.7467426139838634e-17), df=np.float64(86.53800179765497)) ConfidenceInterval(low=np.float64(-1.1057073727210804), high=np.float64(-0.7542926272789189))
+all species F_onewayResult(statistic=np.float64(119.26450218450468), pvalue=np.float64(1.6696691907693826e-31))
+~~~

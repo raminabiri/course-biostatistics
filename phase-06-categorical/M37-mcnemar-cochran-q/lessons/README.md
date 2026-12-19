@@ -90,4 +90,52 @@
 
 [درس پیش](../../../phase-06-categorical/M36-trend-ordinal-tables/lessons/README.md) · [درس بعد](../../../phase-06-categorical/M38-cochran-mantel-haenszel/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+شمار افرادی که از وضعیت صفر به یک رفته‌اند چقدر از جهت وارون بیشتر است؟
+
+[جدول کارگاه](../data/M37_repeated.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | شمار تغییر صفر به یک | 11 |
+| right | شمار تغییر یک به صفر | 5 |
+
+عدد دوم را از عدد اول کم کنید. در سطر result، تغییر خالص شمار موارد مثبت را می‌خوانید.
+
+`11 − (5) ≈ 6`
+
+اگر نتیجه صفر باشد هنوز احتمال جابه‌جایی فراوان در هر دو جهت هست. هر دو شمار را نگه دارید.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+کدام افراد جهت تغییر را مشخص می‌کنند؟
+
+![تغییر وضعیت در دو نوبت](../figures/read_data.png)
+
+**شکل ۱. تغییر وضعیت در دو نوبت.** در هر دسته، ستون مربوط به وضعیت متفاوت در نوبت بعد را پیدا کنید. دو شمار ناسازگار نشان می‌دهند چه کسانی در یک جهت و چه کسانی در جهت دیگر تغییر کرده‌اند. برای نوبت بعدی باز هم شناسه لازم است.
+
+[دادهٔ ساختگی](../data/M37_repeated.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [McNemar's Test in SPSS](https://www.youtube.com/watch?v=987nPUvJQ0M) — پیشرفته
+
+- [McNemar's Test: Comparing Paired Proportions](https://www.youtube.com/watch?v=B1vsVeVsnQI) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 504 · 4  Tests for Ordinal Data and Small Samples](https://online.stat.psu.edu/stat504/Lesson04)
+- [STAT 504 · 3  Two-Way Tables: Independence and Association](https://online.stat.psu.edu/stat504/Lesson03)
+- [STAT 502 · 11  Introduction to Repeated Measures](https://online.stat.psu.edu/stat502/Lesson11)
+
 </div>

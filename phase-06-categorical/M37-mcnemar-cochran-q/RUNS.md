@@ -56,3 +56,22 @@ L3: [23 29 32] 4.666666666666667 0.09697196786440507
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M37_repeated.csv 50 rows
+ id  t0  t1  t2
+  1   0   0   0
+~~~
+
+## محاسبهٔ دستی با دادهٔ M37_repeated.csv
+
+~~~text
+python3 python/hand_check.py
+left 11
+right 5
+result 6
+~~~

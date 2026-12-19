@@ -74,3 +74,31 @@ L3: -0.12779712325604908 8.127797123256048
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+measurements.csv 25 rows
+  id group  value
+A001     A     73
+~~~
+
+## محاسبهٔ دستی با دادهٔ measurements.csv
+
+~~~text
+python3 python/hand_check.py
+left 54.0
+right 50
+result 4.0
+~~~
+## بازاجرای احتمال دوطرفهٔ کارگاه با مرجع ۵۰
+~~~text
+python3 figures/read_data.py
+mean, SE, t, df, p 54.0 2.0 2.0 24 0.05693984993659173
+95% CI ConfidenceInterval(low=np.float64(49.87220287674395), high=np.float64(58.12779712325605))
+measurements.csv 25 rows
+  id group  value
+A001     A     73
+~~~

@@ -50,3 +50,22 @@ ITT      adherent design_effect
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M67_L1.csv 2 rows
+    arm   n  success  adherent_n  adherent_success
+program 100       60          80                55
+~~~
+
+## محاسبهٔ دستی با دادهٔ M67_L1.csv
+
+~~~text
+python3 python/hand_check.py
+left 60
+right 100
+result 0.6
+~~~

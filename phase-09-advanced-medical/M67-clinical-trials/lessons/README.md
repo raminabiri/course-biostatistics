@@ -50,4 +50,52 @@
 
 [درس پیش](../../../phase-09-advanced-medical/M66-causal-inference/lessons/README.md) · [درس بعد](../../../phase-09-advanced-medical/M68-meta-analysis/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+در نخستین بازو با مخرج تخصیص اولیه چه سهمی موفق شدند؟
+
+[جدول کارگاه](../data/M67_L1.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | موفقیت‌های بازو | 60 |
+| right | شمار افراد تخصیص‌یافته به آن بازو | 100 |
+
+عدد اول را بر عدد دوم تقسیم کنید. در سطر result، سهم موفقیت با مخرج اولیه را می‌خوانید.
+
+`60 ÷ (100) ≈ 0.6`
+
+با تغییر به جمعیت پایبند باید صورت نیز محدود شود. نگه داشتن تمام موفقیت‌ها و کوچک کردن فقط مخرج ناسازگار است.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+چرا با محدود کردن تحلیل به پایبندان نتیجه تغییر می‌کند؟
+
+![تغییر مخرج با محدود کردن به پایبندان](../figures/read_data.png)
+
+**شکل ۱. تغییر مخرج با محدود کردن به پایبندان.** در ستون نخست همهٔ افراد تخصیص‌یافته در مخرج هستند و در ستون دیگر تنها افراد پایبند. پایبندی بعد از تخصیص رخ می‌دهد. این انتخاب می‌تواند توازن اولیهٔ گروه‌ها را بر هم بزند.
+
+[دادهٔ ساختگی](../data/M67_L1.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Good Intentions to Treat | NEJM Evidence](https://www.youtube.com/watch?v=YN07CtWvEPQ) — پیشرفته
+
+- [Intention to Treat Analysis](https://www.youtube.com/watch?v=t1QKVn6IuBU) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 509 · 2  Overview of Clinical Trials](https://online.stat.psu.edu/stat509/Lesson02)
+- [STAT 509 · 4  Bias, Allocation, and Randomization](https://online.stat.psu.edu/stat509/Lesson04)
+- [STAT 509 · 5  Missing Data and Intent-to-Treat](https://online.stat.psu.edu/stat509/Lesson05)
+
 </div>

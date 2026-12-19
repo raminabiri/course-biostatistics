@@ -296,4 +296,44 @@ SE نظری ثابت است. شکل تجربی و برآورد SE معمولاً
 
 [فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
 
+[به دیگری توضیح بده](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Central limit theorem | Inferential statistics | Probability and Statistics | Khan Academy](https://www.youtube.com/watch?v=JNm3M9cqWyc) — مقدماتی
+
+- [The Central Limit Theorem, Clearly Explained!!!](https://www.youtube.com/watch?v=YAlJCEDH2uY) — متوسط
+
+</details>
+
+## محاسبه با دادهٔ کارگاه
+
+پراکندگی میانگین‌ها در نمونه‌های کوچک چند برابر نمونه‌های بزرگ است؟
+
+[جدول کارگاه](../data/M12_sample_means.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | انحراف معیار ستون n1 | 8.5229402 |
+| right | انحراف معیار ستون n30 | 1.8006665 |
+
+عدد اول را بر عدد دوم تقسیم کنید. در سطر result، نسبت پراکندگی دو توزیع نمونه‌گیری را می‌خوانید.
+
+`8.5229402 ÷ (1.8006665) ≈ 4.7332143`
+
+در هر ستون ابتدا میانگین‌های تکرارها را می‌خوانیم. این نسبت به تغییر دقت میانگین با حجم نمونه مربوط است.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 414 · 27  The Central Limit Theorem](https://online.stat.psu.edu/stat414/Lesson27)
+- [STAT 500 · 4  Sampling Distributions](https://online.stat.psu.edu/stat500/Lesson04)
+- [STAT 414 · 24  Several Independent Random Variables](https://online.stat.psu.edu/stat414/Lesson24)
+
 </div>

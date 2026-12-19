@@ -93,3 +93,12 @@ mean  9.017645  9.964406  9.994727
 std   8.522940  4.458792  1.800666
 source rows 500
 ~~~
+
+## محاسبهٔ دستی با دادهٔ M12_sample_means.csv
+
+~~~text
+python3 python/hand_check.py
+left 8.52294023318605
+right 1.8006664659054739
+result 4.733214281802182
+~~~

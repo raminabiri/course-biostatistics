@@ -1,0 +1,24 @@
+{
+  "module": "M12",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M12",
+      "software": null,
+      "title": "Central limit theorem | Inferential statistics | Probability and Statistics | Khan Academy",
+      "url": "https://www.youtube.com/watch?v=JNm3M9cqWyc",
+      "level": "مقدماتی",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M12",
+      "software": null,
+      "title": "The Central Limit Theorem, Clearly Explained!!!",
+      "url": "https://www.youtube.com/watch?v=YAlJCEDH2uY",
+      "level": "متوسط",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

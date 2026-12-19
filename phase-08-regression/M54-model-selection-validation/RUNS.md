@@ -95,3 +95,22 @@ lambda     ridge lasso
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M54_cv.csv 9 rows
+ id  fold  x  y
+  1     1  1  3
+~~~
+
+## محاسبهٔ دستی با دادهٔ M54_cv.csv
+
+~~~text
+python3 python/hand_check.py
+left 9
+right 3
+result 6
+~~~

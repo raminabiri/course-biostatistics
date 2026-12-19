@@ -1,0 +1,24 @@
+{
+  "module": "M54",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M54",
+      "software": "scikit-learn",
+      "title": "Selecting the best model in scikit-learn using cross-validation",
+      "url": "https://www.youtube.com/watch?v=6dbrR-WymjI",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M54",
+      "software": null,
+      "title": "Model selection: Cross validation",
+      "url": "https://www.youtube.com/watch?v=NoQV1lc7OlU",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

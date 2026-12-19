@@ -1,0 +1,24 @@
+{
+  "module": "M66",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M66",
+      "software": null,
+      "title": "Causal Inference - A Painless Introduction (#SoME5)",
+      "url": "https://www.youtube.com/watch?v=3sp08Zmry6g",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M66",
+      "software": null,
+      "title": "Principles of Epidemiology 05. Causal Inferences, Bias, Confounding, and Interaction",
+      "url": "https://www.youtube.com/watch?v=J1o77mx6yfg",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

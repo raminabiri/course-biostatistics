@@ -54,4 +54,54 @@
 
 [درس پیش](../../../phase-09-advanced-medical/M65-mediation-moderation/lessons/README.md) · [درس بعد](../../../phase-09-advanced-medical/M67-clinical-trials/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+اگر ترکیب جمعیت را با محدود کردن به لایهٔ نخست ثابت بگیریم چه اختلافی دیده می‌شود؟
+
+[جدول کارگاه](../data/M66_L1.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | میانگین تیمار در لایهٔ نخست | 8 |
+| right | میانگین مقایسه در همان لایه | 4 |
+
+عدد دوم را از عدد اول کم کنید. در سطر result، اختلاف درون لایه را می‌خوانید.
+
+`8 − (4) ≈ 4`
+
+برای تعبیر علّی هنوز باید مخدوش‌گری باقی‌مانده و فراهم بودن هر دو گزینهٔ درمان در لایه‌ها را بررسی کنید.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+آیا می‌توان میانگین ستون‌های یک رنگ را بدون توجه به اندازهٔ لایه‌ها گزارش کرد؟
+
+![مقایسه درون لایه‌های جمعیت](../figures/read_data.png)
+
+**شکل ۱. مقایسه درون لایه‌های جمعیت.** وزن برابر به لایه‌ها جمعیتی با سهم برابر تعریف می‌کند. اگر هدف جمعیت دیگری باشد، برای هر دو گروه وزن همان جمعیت هدف را به کار ببرید. مقایسهٔ خام از وزن‌های متفاوت گروه‌ها اثر می‌پذیرد.
+
+[دادهٔ ساختگی](../data/M66_L1.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Causal Inference - A Painless Introduction (#SoME5)](https://www.youtube.com/watch?v=3sp08Zmry6g) — پیشرفته
+
+- [Principles of Epidemiology 05. Causal Inferences, Bias, Confounding, and Interaction](https://www.youtube.com/watch?v=J1o77mx6yfg) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 507 · 8  Bias, Confounding, Random Error, & Effect Modification](https://online.stat.psu.edu/stat507/Lesson08)
+- [STAT 509 · 4  Bias, Allocation, and Randomization](https://online.stat.psu.edu/stat509/Lesson04)
+- [STAT 507 · 6  Cohort Studies](https://online.stat.psu.edu/stat507/Lesson06)
+
+راهنمای تکمیلی [Introduction | The Effect](https://www.theeffectbook.net/introduction.html)
+
 </div>

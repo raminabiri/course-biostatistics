@@ -50,3 +50,22 @@ raw adjusted       iv      did
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M66_L1.csv 2 rows
+ stratum  treated_n  control_n  treated_mean  control_mean
+       0          8          2             8             4
+~~~
+
+## محاسبهٔ دستی با دادهٔ M66_L1.csv
+
+~~~text
+python3 python/hand_check.py
+left 8
+right 4
+result 4
+~~~

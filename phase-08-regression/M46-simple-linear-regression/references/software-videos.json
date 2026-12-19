@@ -1,0 +1,24 @@
+{
+  "module": "M46",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M46",
+      "software": null,
+      "title": "How To... Perform Simple Linear Regression by Hand",
+      "url": "https://www.youtube.com/watch?v=GhrxgbQnEEU",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M46",
+      "software": null,
+      "title": "Simple Linear Regression: An Easy and Clear Beginner’s Guide",
+      "url": "https://www.youtube.com/watch?v=gPfgB4ew3RY",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

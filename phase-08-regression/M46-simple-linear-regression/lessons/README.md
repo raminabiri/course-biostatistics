@@ -135,4 +135,44 @@
 
 [درس پیش](../../../phase-07-correlation-agreement/M45-multiple-testing/lessons/README.md) · [درس بعد](../../../phase-08-regression/M47-multiple-linear-regression/lessons/README.md)
 
+[به دیگری توضیح بده](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [How To... Perform Simple Linear Regression by Hand](https://www.youtube.com/watch?v=GhrxgbQnEEU) — پیشرفته
+
+- [Simple Linear Regression: An Easy and Clear Beginner’s Guide](https://www.youtube.com/watch?v=gPfgB4ew3RY) — پیشرفته
+
+</details>
+
+## محاسبه با دادهٔ کارگاه
+
+اختلاف امتیاز دو فرد نخست چه اطلاعاتی دربارهٔ شیب دارد؟
+
+[جدول کارگاه](../data/M46_practice.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | امتیاز نفر دوم | 31.4 |
+| right | امتیاز نفر نخست | 31 |
+
+عدد دوم را از عدد اول کم کنید. در سطر result، فاصلهٔ عمودی دو نقطه را می‌خوانید.
+
+`31.4 − (31) ≈ 0.4`
+
+حتی پس از تقسیم بر اختلاف زمان، شیب این دو نقطه شیب کمترین مربع‌های کل داده نیست. برای برازش از تمام سطرها کمک بگیرید.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 501 · 1  Simple Linear Regression](https://online.stat.psu.edu/stat501/Lesson01)
+- [STAT 501 · 4  SLR Model Assumptions](https://online.stat.psu.edu/stat501/Lesson04)
+- [STAT 500 · 9  Linear Regression Foundations](https://online.stat.psu.edu/stat500/Lesson09)
+
 </div>

@@ -83,3 +83,22 @@ L3: treatment 95% CI 1.4673551809952197 3.732644819004778
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+practice.csv 75 rows
+design  u  v  w  period  value
+ block  0  0  0       0   52.0
+~~~
+
+## محاسبهٔ دستی با دادهٔ practice.csv
+
+~~~text
+python3 python/hand_check.py
+left 972.0
+right 15
+result 64.8
+~~~

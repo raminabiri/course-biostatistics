@@ -1,0 +1,24 @@
+{
+  "module": "M28",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M28",
+      "software": null,
+      "title": "Experimental Design Statistics | Randomized Block Design",
+      "url": "https://www.youtube.com/watch?v=95ZMKW75zvg",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M28",
+      "software": null,
+      "title": "Experimental Design: Randomised Complete Block Design (RCBD)",
+      "url": "https://www.youtube.com/watch?v=LMMkiqajPxc",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

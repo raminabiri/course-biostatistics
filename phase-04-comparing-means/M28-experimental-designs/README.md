@@ -2,6 +2,8 @@
 
 # M28 — بلوک، مربع لاتین، آشیانه و طرح متقاطع
 
+اگر هنوز با «ANOVA دوطرفه و عاملی» آشنا نیستید، نخست [M21](../M21-two-way-factorial-anova/lessons/README.md) را بخوانید.
+
 **[درس یکپارچه ←](lessons/README.md)**
 
 [۳۰ تمرین و مسئله](exercises/module.md) · [۳۰ پاسخ تشریحی](solutions/module.md) · [منابع و فیلم‌ها](references.md)
@@ -18,5 +20,7 @@
 </details>
 
 [داده‌ها و خروجی کارگاه‌ها](RUNS.md)
+
+[منشأ داده‌های کارگاه](data/SOURCES.md) · [درس یکپارچه](lessons/README.md)
 
 </div>

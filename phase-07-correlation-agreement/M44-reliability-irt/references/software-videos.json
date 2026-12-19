@@ -1,0 +1,24 @@
+{
+  "module": "M44",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M44",
+      "software": "SPSS",
+      "title": "SPSS Data Analysis | Cronbach Alpha Reliability - Analysis, Interpretation, and Reporting",
+      "url": "https://www.youtube.com/watch?v=UAlse6IW5EY",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M44",
+      "software": null,
+      "title": "Reliability Analysis",
+      "url": "https://www.youtube.com/watch?v=qcJNXg6HosE",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

@@ -90,4 +90,52 @@
 
 [درس پیش](../../../phase-07-correlation-agreement/M43-icc-bland-altman-method-comparison/lessons/README.md) · [درس بعد](../../../phase-07-correlation-agreement/M45-multiple-testing/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+چه سهمی از پاسخ‌دهندگان در پرسش نخست امتیاز گرفته‌اند؟
+
+[جدول کارگاه](../data/M44_rasch.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | جمع امتیازهای دودویی پرسش نخست | 92 |
+| right | تعداد پاسخ‌دهندگان | 120 |
+
+عدد اول را بر عدد دوم تقسیم کنید. در سطر result، سهم کسب امتیاز در پرسش نخست را می‌خوانید.
+
+`92 ÷ (120) ≈ 0.76666667`
+
+این برآورد به ترکیب توانایی افراد بستگی دارد. برای داوری دربارهٔ پرسش در گروه دیگر به قابلیت مقایسهٔ سنجه نیاز است.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+آیا کوتاه‌ترین ستون به تنهایی نشان می‌دهد پرسش بد طراحی شده است؟
+
+![سهم پاسخ با امتیاز یک](../figures/read_data.png)
+
+**شکل ۱. سهم پاسخ با امتیاز یک.** ارتفاع سهم پاسخ با امتیاز یک در همین گروه است. دشواری و توانایی افراد هر دو در این سهم نقش دارند. پیش از حذف سؤال، جهت کدگذاری و سازگاری آن با زمینهٔ سنجش را بررسی کنید.
+
+[دادهٔ ساختگی](../data/M44_rasch.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [SPSS Data Analysis | Cronbach Alpha Reliability - Analysis, Interpretation, and Reporting](https://www.youtube.com/watch?v=UAlse6IW5EY) — پیشرفته
+
+- [Reliability Analysis](https://www.youtube.com/watch?v=qcJNXg6HosE) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 505 · 1  Measures of Central Tendency, Dispersion and Association](https://online.stat.psu.edu/stat505/Lesson01)
+- [STAT 505 · 11  Principal Components Analysis (PCA)](https://online.stat.psu.edu/stat505/Lesson11)
+- [STAT 504 · 6  Binary Logistic Regression](https://online.stat.psu.edu/stat504/Lesson06)
+
 </div>

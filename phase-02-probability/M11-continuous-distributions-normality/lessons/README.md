@@ -302,4 +302,44 @@
 
 [فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
 
+[به دیگری توضیح بده](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Understanding the Normal Distribution (Statistics Tutorial)](https://www.youtube.com/watch?v=IhtmW28slDw) — مقدماتی
+
+- [Statistics 101: A Tour of the Normal Distribution](https://www.youtube.com/watch?v=772_n15Ke9Q) — متوسط
+
+</details>
+
+## محاسبه با دادهٔ کارگاه
+
+دامنهٔ اندازه‌ها روی محور هیستوگرام چقدر است؟
+
+[جدول کارگاه](../data/M11_measurements.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | بزرگ‌ترین خوانش | 145 |
+| right | کوچک‌ترین خوانش | 77 |
+
+عدد دوم را از عدد اول کم کنید. در سطر result، دامنهٔ داده‌ها را می‌خوانید.
+
+`145 − (77) ≈ 68`
+
+دامنه فقط از دو انتها خبر می‌دهد. برای سنجش شکل به محل تجمع و طول هر دو دُم هم نیاز دارید.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 414 · 14  Continuous Random Variables](https://online.stat.psu.edu/stat414/Lesson14)
+- [STAT 414 · 16  Normal Distributions](https://online.stat.psu.edu/stat414/Lesson16)
+- [STAT 200 · 7  Normal Distributions](https://online.stat.psu.edu/stat200/Lesson07)
+
 </div>

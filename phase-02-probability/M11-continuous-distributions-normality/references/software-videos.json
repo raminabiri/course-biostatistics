@@ -1,0 +1,24 @@
+{
+  "module": "M11",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M11",
+      "software": null,
+      "title": "Understanding the Normal Distribution [Statistics Tutorial]",
+      "url": "https://www.youtube.com/watch?v=IhtmW28slDw",
+      "level": "مقدماتی",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M11",
+      "software": null,
+      "title": "Statistics 101: A Tour of the Normal Distribution",
+      "url": "https://www.youtube.com/watch?v=772_n15Ke9Q",
+      "level": "متوسط",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

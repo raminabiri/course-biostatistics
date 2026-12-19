@@ -94,3 +94,12 @@ L3: F probability = 0.7973063575133491
 QQ slope, intercept 16.154777716949816 102.00000000000006
 source rows 16
 ~~~
+
+## محاسبهٔ دستی با دادهٔ M11_measurements.csv
+
+~~~text
+python3 python/hand_check.py
+left 145
+right 77
+result 68
+~~~

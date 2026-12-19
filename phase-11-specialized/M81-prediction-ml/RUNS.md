@@ -77,3 +77,22 @@ train_rate      test_rate      predicted baseline_brier    model_brier
 [احتمال‌های R](predictions_R.csv) · [احتمال‌های Python](predictions_Python.csv) · [مرجع](data/M81_reference_predictions.csv)
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M81_L1.csv 4 rows
+ id   p  y
+  1 0.1  0
+~~~
+
+## محاسبهٔ دستی با دادهٔ M81_L1.csv
+
+~~~text
+python3 python/hand_check.py
+left 0.1
+right 0
+result 0.1
+~~~

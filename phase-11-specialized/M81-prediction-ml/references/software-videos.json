@@ -1,0 +1,24 @@
+{
+  "module": "M81",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M81",
+      "software": null,
+      "title": "Model Calibration - is your model ready for the real world? - Inbar Naor - PyCon Israel 2018",
+      "url": "https://www.youtube.com/watch?v=FkfDlOnQVvQ",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M81",
+      "software": null,
+      "title": "Andreas Ziegler: Calibrating Machine Learning Prediction Models",
+      "url": "https://www.youtube.com/watch?v=ZSuzxvd24Zc",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

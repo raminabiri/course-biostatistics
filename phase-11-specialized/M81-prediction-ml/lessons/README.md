@@ -81,4 +81,54 @@
 
 [فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
 
+## محاسبه با دادهٔ کارگاه
+
+در نخستین فرد احتمال پیش‌بینی‌شده چه فاصلهٔ علامت‌داری از پیامد دارد؟
+
+[جدول کارگاه](../data/M81_L1.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | احتمال پیش‌بینی | 0.1 |
+| right | برچسب رخداد | 0 |
+
+عدد دوم را از عدد اول کم کنید. در سطر result، خطای خام پیش‌بینی با ترتیب احتمال منهای پیامد را می‌خوانید.
+
+`0.1 − (0) ≈ 0.1`
+
+برای امتیاز بریر خطای هر فرد را پیش از میانگین‌گیری به توان دو برسانید. جمع خطاهای علامت‌دار می‌تواند خطاهای بزرگ دو جهت را بپوشاند.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+کدام پیش‌بینی با اطمینان زیاد در جهت نادرست بوده است؟
+
+![احتمال پیش‌بینی‌شده و پیامد فردی](../figures/read_data.png)
+
+**شکل ۱. احتمال پیش‌بینی‌شده و پیامد فردی.** در سطر رخدادها به دنبال احتمال کوچک و در سطر بدون رخداد به دنبال احتمال بزرگ بگردید. در امتیاز بریر، فاصلهٔ احتمال و پیامد به توان دو می‌رسد. این نمایش به تنهایی منحنی کالیبراسیون نیست.
+
+[دادهٔ ساختگی](../data/M81_L1.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Model Calibration - is your model ready for the real world? - Inbar Naor - PyCon Israel 2018](https://www.youtube.com/watch?v=FkfDlOnQVvQ) — پیشرفته
+
+- [Andreas Ziegler: Calibrating Machine Learning Prediction Models](https://www.youtube.com/watch?v=ZSuzxvd24Zc) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 501 · 10  Model Building](https://online.stat.psu.edu/stat501/Lesson10)
+- [STAT 504 · 6  Binary Logistic Regression](https://online.stat.psu.edu/stat504/Lesson06)
+- [STAT 507 · 11  Diagnostic Tests & Disease Screening Studies](https://online.stat.psu.edu/stat507/Lesson11)
+
+راهنمای تکمیلی [1.16. Probability calibration — scikit-learn 1.9.1 documentation](https://scikit-learn.org/stable/modules/calibration.html)
+
 </div>

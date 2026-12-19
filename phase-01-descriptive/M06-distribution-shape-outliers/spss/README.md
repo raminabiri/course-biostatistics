@@ -2,6 +2,8 @@
 
 # M06 در SPSS — Explore، نمرهٔ z و تبدیل
 
+[نیاز به تأیید با نرم‌افزار]
+
 [← ماژول M06](../README.md) | [صفحهٔ مسیر SPSS](../../../tracks/spss.md)
 
 **فایل:** [`M06_solutions.sps`](M06_solutions.sps). خط `CD` را تغییر دهید.

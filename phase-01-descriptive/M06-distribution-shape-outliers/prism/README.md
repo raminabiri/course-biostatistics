@@ -2,6 +2,8 @@
 
 # M06 در GraphPad Prism — Descriptive statistics، Identify outliers و Transform
 
+[نیاز به تأیید با نرم‌افزار]
+
 [← ماژول M06](../README.md) | [صفحهٔ مسیر Prism](../../../tracks/prism.md)
 
 **نسخه:** Prism 10 و 11.

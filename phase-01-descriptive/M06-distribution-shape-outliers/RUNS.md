@@ -115,3 +115,22 @@ without_168 59 138.64 4.1 -0.53
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M06_icu.csv 60 rows
+ id  age  sodium  lactate  los  plt
+  1   48     145      3.5    6  256
+~~~
+
+## محاسبهٔ دستی با دادهٔ M06_icu.csv
+
+~~~text
+python3 python/hand_check.py
+left 7.0
+right 3.0
+result 4.0
+~~~

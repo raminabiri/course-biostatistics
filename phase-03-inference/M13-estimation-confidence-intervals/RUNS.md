@@ -76,3 +76,22 @@ L3: (np.float64(-1.4113572533946215), np.float64(9.411357253394621))
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+events.csv 20 rows
+  id group  event
+A001     A      0
+~~~
+
+## محاسبهٔ دستی با دادهٔ events.csv
+
+~~~text
+python3 python/hand_check.py
+left 2
+right 20
+result 0.1
+~~~

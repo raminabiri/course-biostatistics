@@ -1,0 +1,24 @@
+{
+  "module": "M13",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M13",
+      "software": null,
+      "title": "Confidence Intervals: Crash Course Statistics #20",
+      "url": "https://www.youtube.com/watch?v=yDEvXB6ApWc",
+      "level": "مقدماتی",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M13",
+      "software": null,
+      "title": "Understanding Confidence Intervals: Statistics Help",
+      "url": "https://www.youtube.com/watch?v=tFWsuO9f74o",
+      "level": "متوسط",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

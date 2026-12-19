@@ -2,6 +2,8 @@
 
 # M59 — مخاطرات رقیب
 
+اگر هنوز با «تحلیل بقا ۱» آشنا نیستید، نخست [M57](../M57-survival-km-logrank/lessons/README.md) را بخوانید.
+
 - [۵۹٫۱ رخداد رقیب و CIF](lessons/README.md#lesson-1)
 - [۵۹٫۲ Gray و Fine–Gray](lessons/README.md#lesson-2)
 
@@ -10,5 +12,7 @@
 [اعتبارسنجی](VALIDATION.md)
 
 [داده‌ها و خروجی کارگاه‌ها](RUNS.md)
+
+[منشأ داده‌های کارگاه](data/SOURCES.md) · [درس یکپارچه](lessons/README.md)
 
 </div>

@@ -78,3 +78,22 @@ time
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M59_events.csv 10 rows
+ id  time  status
+  1     1       1
+~~~
+
+## محاسبهٔ دستی با دادهٔ M59_events.csv
+
+~~~text
+python3 python/hand_check.py
+left 1
+right 10
+result 0.1
+~~~

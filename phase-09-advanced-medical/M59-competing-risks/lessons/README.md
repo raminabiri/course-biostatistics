@@ -69,4 +69,54 @@
 
 [درس پیش](../../../phase-09-advanced-medical/M58-survival-cox-multistate/lessons/README.md) · [درس بعد](../../../phase-09-advanced-medical/M60-diagnostic-accuracy-roc/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+در نخستین زمان، سهم رخداد با کد یک از افراد آغاز مطالعه چیست؟
+
+[جدول کارگاه](../data/M59_events.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | رخداد هدف در اولین زمان | 1 |
+| right | شمار افراد در آغاز | 10 |
+
+عدد اول را بر عدد دوم تقسیم کنید. در سطر result، سهم اولین رخداد هدف از گروه پایه را می‌خوانید.
+
+`1 ÷ (10) ≈ 0.1`
+
+در زمان‌های بعد علاوه بر اندازهٔ مجموعهٔ در معرض خطر، احتمال باقی ماندن بدون هیچ رخداد تا پیش از آن زمان اهمیت دارد.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+چرا نباید همهٔ رنگ‌ها را رخداد مورد علاقه به شمار آوریم؟
+
+![وضعیت پایان پیگیری در هر زمان](../figures/read_data.png)
+
+**شکل ۱. وضعیت پایان پیگیری در هر زمان.** کد سانسور پایان اطلاعات پیگیری است. رخداد رقیب وضعیت دیگری است که وقوع رخداد هدف را در ادامه ناممکن می‌کند. برای احتمال تجمعی، زمان و نوع رخداد را در تحلیل نگه دارید.
+
+[دادهٔ ساختگی](../data/M59_events.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Easily Perform Competing Risks Survival Analysis with SAS Studio Tasks](https://www.youtube.com/watch?v=WveBRwF6PgE) — پیشرفته
+
+- [Mini Lecture: Survival Analysis](https://www.youtube.com/watch?v=t6vdjwhauF8) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 507 · 6  Cohort Studies](https://online.stat.psu.edu/stat507/Lesson06)
+- [STAT 414 · 4  Conditional Probability](https://online.stat.psu.edu/stat414/Lesson04)
+- [STAT 509 · 6  Objectives, Endpoints, and Estimation](https://online.stat.psu.edu/stat509/Lesson06)
+
+راهنمای تکمیلی [Multi-state models and competing risks](https://stat.ethz.ch/R-manual/R-devel/RHOME/library/survival/doc/compete.pdf#page=3)
+
 </div>

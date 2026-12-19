@@ -72,3 +72,22 @@ base trend
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M70_L1.csv 12 rows
+ month  post  since  wait
+     1     0      0    21
+~~~
+
+## محاسبهٔ دستی با دادهٔ M70_L1.csv
+
+~~~text
+python3 python/hand_check.py
+left 22
+right 26
+result -4
+~~~

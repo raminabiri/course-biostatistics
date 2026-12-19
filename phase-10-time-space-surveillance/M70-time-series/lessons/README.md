@@ -71,4 +71,52 @@
 
 [درس پیش](../../../phase-09-advanced-medical/M69-complex-survey/lessons/README.md) · [درس بعد](../../../phase-10-time-space-surveillance/M71-disease-mapping-spatial-clusters/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+بین ماه آغاز برنامه و ماه پیش از آن چه تغییری ثبت شده است؟
+
+[جدول کارگاه](../data/M70_L1.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | اولین زمان انتظار پس از شروع | 22 |
+| right | آخرین زمان انتظار پیش از شروع | 26 |
+
+عدد دوم را از عدد اول کم کنید. در سطر result، تغییر خام بین دو ماه پیاپی را می‌خوانید.
+
+`22 − (26) ≈ -4`
+
+اگر روند قبلی ادامه می‌یافت انتظار ماه بعد لزوماً با ماه قبل برابر نبود. تغییر خام را از تغییر سطح نسبت به خط پیشین جدا کنید.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+بین تغییر ناگهانی سطح و تغییر شیب چه فرقی هست؟
+
+![زمان انتظار پیرامون آغاز برنامه](../figures/read_data.png)
+
+**شکل ۱. زمان انتظار پیرامون آغاز برنامه.** نخست روند پیشین را تا ماه آغاز برنامه در ذهن ادامه دهید. فاصله از مقدار ثبت‌شدهٔ همان ماه تغییر سطح را نشان می‌دهد. سپس آهنگ ماهانهٔ پیش و پس را مقایسه کنید. خط عمودی زمان آغاز برنامه است.
+
+[دادهٔ ساختگی](../data/M70_L1.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Time, Interrupted: Measuring Intervention Effects with Interrupted Time-Series Analysis - Ben Cohen](https://www.youtube.com/watch?v=uuo8SwA1HO8) — پیشرفته
+
+- [Introduction to Interrupted Time Series Analysis (ITSA)](https://www.youtube.com/watch?v=fHH-IOLCWg0) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 510 · 1  Time Series Basics](https://online.stat.psu.edu/stat510/Lesson01)
+- [STAT 510 · 9  Prewhitening; Intervention Analysis](https://online.stat.psu.edu/stat510/Lesson09)
+- [STAT 510 · 3  Identifying and Estimating ARIMA models; Using ARIMA models to forecast future values](https://online.stat.psu.edu/stat510/Lesson03)
+
 </div>

@@ -1,0 +1,24 @@
+{
+  "module": "M25",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M25",
+      "software": null,
+      "title": "Multivariate Statistics: 7.7 Hotelling's T2 distribution",
+      "url": "https://www.youtube.com/watch?v=wFmvgIRr8cM",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M25",
+      "software": null,
+      "title": "Hotelling's T-square - explained with a simple example",
+      "url": "https://www.youtube.com/watch?v=RmktDvMrhGw",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

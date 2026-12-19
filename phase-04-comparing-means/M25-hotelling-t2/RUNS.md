@@ -60,3 +60,34 @@ L3 simultaneous intervals: [[0.36112345 1.32637655]
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+practice.csv 32 rows
+ a  b  replicate  baseline    y    z   y0   z0
+ 0  0          0        22 39.9 22.0 40.4 22.2
+~~~
+
+## بازسازی محاسبهٔ دستی
+
+~~~text
+python3 python/geometry.py
+n, center, delta 16 [45.59375 26.90625] [-1.40625 -0.09375]
+covariance [[8.28195833 3.64604167]
+ [3.64604167 5.90729167]] determinant 35.63032361111109
+weights, squared distance, T2 [-0.22355431  0.12210982] 0.30292545611020405 4.846807297763265
+mean difference A1-A0 [ 6.175  -1.7625]
+first paired change, mean [-0.5 -0.2] [0.84375 0.7375 ]
+~~~
+
+## محاسبهٔ دستی با دادهٔ practice.csv
+
+~~~text
+python3 python/hand_check.py
+left 39.9
+right 40.4
+result -0.5
+~~~

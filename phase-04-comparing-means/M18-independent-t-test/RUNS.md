@@ -56,3 +56,28 @@ L3: 0.049610446693747576 ConfidenceInterval(low=np.float64(-0.8340006835932074),
 ```
 
 </div>
+
+## بازسازی شکل کارگاه
+
+اجرای دوبارهٔ اسکریپت‌های R و Python از پوشهٔ ماژول انجام شد. خروجی شکل با `python3 figures/workshop.py` به دست آمد. هیچ نمونه‌گیری تصادفی در رسم انجام نمی‌شود.
+
+~~~text
+         mean       std  count
+group
+A      54.000  4.690416      8
+B      50.125  4.051014      8
+difference, SE 3.875 2.1911958574518815
+TtestResult(statistic=np.float64(1.7684407292126758), pvalue=np.float64(0.09922089338749515), df=np.float64(13.709707350834009)) ConfidenceInterval(low=np.float64(-0.8340006835932074), high=np.float64(8.584000683593207)) 2.149055123292016
+source rows 16
+~~~
+## دادهٔ واقعی زنبق و مقایسهٔ گونه‌ها
+~~~text
+python3 python/iris.py
+                 count   mean       std
+species
+Iris-setosa         50  5.006  0.352490
+Iris-versicolor     50  5.936  0.516171
+Iris-virginica      50  6.588  0.635880
+setosa - versicolor -0.9299999999999997 TtestResult(statistic=np.float64(-10.52098626754911), pvalue=np.float64(3.7467426139838634e-17), df=np.float64(86.53800179765497)) ConfidenceInterval(low=np.float64(-1.1057073727210804), high=np.float64(-0.7542926272789189))
+all species F_onewayResult(statistic=np.float64(119.26450218450468), pvalue=np.float64(1.6696691907693826e-31))
+~~~

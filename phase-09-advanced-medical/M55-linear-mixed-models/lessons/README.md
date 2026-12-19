@@ -102,4 +102,52 @@
 
 [درس پیش](../../../phase-08-regression/M54-model-selection-validation/lessons/README.md) · [درس بعد](../../../phase-09-advanced-medical/M56-glmm-gee/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+مرکز پاسخ‌ها در نخستین کلاس کجاست؟
+
+[جدول کارگاه](../data/M55_clusters.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | جمع پاسخ‌های کلاس نخست | 30 |
+| right | تعداد اعضای همان کلاس | 3 |
+
+عدد اول را بر عدد دوم تقسیم کنید. در سطر result، میانگین خام کلاس را می‌خوانید.
+
+`30 ÷ (3) ≈ 10`
+
+در مدل چندسطحی، پیش‌بینی میانگین یک کلاس کم‌جمعیت می‌تواند به سمت میانگین کلی کشیده شود. این عدد هنوز آن تعدیل را ندارد.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+آیا افزودن دانش‌آموز به یک کلاس همان اطلاعات افزودن کلاس تازه را می‌دهد؟
+
+![تفاوت درون و بین کلاس‌ها](../figures/read_data.png)
+
+**شکل ۱. تفاوت درون و بین کلاس‌ها.** افراد درون کلاس محیط مشترک دارند. جابه‌جایی مرکز جعبه‌ها سرنخی دربارهٔ تفاوت کلاس‌هاست. برای بررسی این تفاوت تعداد کلاس‌ها و برای پراکندگی درون کلاس شمار دانش‌آموزان اهمیت دارد.
+
+[دادهٔ ساختگی](../data/M55_clusters.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Linear mixed effects models - the basics](https://www.youtube.com/watch?v=4bGG02Jsjyc) — پیشرفته
+
+- [Linear mixed effects models](https://www.youtube.com/watch?v=QCqF-2E86r0) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 502 · 6  Random Effects and Introduction to Mixed Models](https://online.stat.psu.edu/stat502/Lesson06)
+- [STAT 503 · 13  Experiments with Random Factors](https://online.stat.psu.edu/stat503/Lesson13)
+- [STAT 510 · 10  Longitudinal Analysis/ Repeated Measures](https://online.stat.psu.edu/stat510/Lesson10)
+
 </div>

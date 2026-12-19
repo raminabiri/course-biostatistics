@@ -101,3 +101,22 @@ Residual    1.000002 1.000001
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M55_clusters.csv 12 rows
+ class_id group  y
+        1     A  9
+~~~
+
+## محاسبهٔ دستی با دادهٔ M55_clusters.csv
+
+~~~text
+python3 python/hand_check.py
+left 30
+right 3
+result 10.0
+~~~

@@ -1,0 +1,24 @@
+{
+  "module": "M55",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M55",
+      "software": null,
+      "title": "Linear mixed effects models - the basics",
+      "url": "https://www.youtube.com/watch?v=4bGG02Jsjyc",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M55",
+      "software": null,
+      "title": "Linear mixed effects models",
+      "url": "https://www.youtube.com/watch?v=QCqF-2E86r0",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

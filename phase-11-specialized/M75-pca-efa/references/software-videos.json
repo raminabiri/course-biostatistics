@@ -1,0 +1,24 @@
+{
+  "module": "M75",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M75",
+      "software": null,
+      "title": "StatQuest: Principal Component Analysis (PCA), Step-by-Step",
+      "url": "https://www.youtube.com/watch?v=FgakZw6K1QQ",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M75",
+      "software": null,
+      "title": "Principal Component Analysis (PCA) clearly explained (2015)",
+      "url": "https://www.youtube.com/watch?v=_UVHneBUBW0",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

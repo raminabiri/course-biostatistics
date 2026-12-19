@@ -67,4 +67,52 @@
 
 [درس پیش](../../../phase-11-specialized/M74-censored-dilution-lab-data/lessons/README.md) · [درس بعد](../../../phase-11-specialized/M76-cfa-sem/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+پیش از ساخت مؤلفه‌ها، مختصات نخستین فرد در محور خستگی پس از مرکزگیری چیست؟
+
+[جدول کارگاه](../data/M75_L1.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | خستگی نخستین فرد | 1 |
+| right | میانگین خستگی نمونه | 2 |
+
+عدد دوم را از عدد اول کم کنید. در سطر result، مختصات مرکزگیری‌شده را می‌خوانید.
+
+`1 − (2) ≈ -1`
+
+مرکزگیری جای مبدأ را عوض می‌کند. برای استانداردسازی هنوز باید بر انحراف معیار همان ویژگی تقسیم کنید.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+در کدام جهت تصویر نقطه‌ها بیشترین پراکندگی را دارد؟
+
+![دو سنجه پیش از کاهش بُعد](../figures/read_data.png)
+
+**شکل ۱. دو سنجه پیش از کاهش بُعد.** محوری را در ذهن بچرخانید و جای سایهٔ نقطه‌ها را روی آن دنبال کنید. نخستین مؤلفه جهتی با بیشترین واریانس تصویر است. تغییر مقیاس هر سنجه می‌تواند این جهت را عوض کند.
+
+[دادهٔ ساختگی](../data/M75_L1.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [StatQuest: Principal Component Analysis (PCA), Step-by-Step](https://www.youtube.com/watch?v=FgakZw6K1QQ) — پیشرفته
+
+- [Principal Component Analysis (PCA) clearly explained (2015)](https://www.youtube.com/watch?v=_UVHneBUBW0) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 505 · 11  Principal Components Analysis (PCA)](https://online.stat.psu.edu/stat505/Lesson11)
+- [STAT 505 · 5  Sample Mean Vector and Sample Correlation and Related Inference Problems](https://online.stat.psu.edu/stat505/Lesson05)
+- [STAT 505 · 3  Graphical Display of Multivariate Data](https://online.stat.psu.edu/stat505/Lesson03)
+
 </div>

@@ -75,3 +75,22 @@ item1 item2 item3
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M75_L1.csv 4 rows
+ id  fatigue  activity
+  1        1         1
+~~~
+
+## محاسبهٔ دستی با دادهٔ M75_L1.csv
+
+~~~text
+python3 python/hand_check.py
+left 1
+right 2.0
+result -1.0
+~~~

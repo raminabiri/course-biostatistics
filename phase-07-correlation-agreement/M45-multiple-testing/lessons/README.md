@@ -90,4 +90,52 @@ FDR=۵٪ تضمین نمی‌کند در یک اجرای خاص دقیقاً ۵�
 
 [درس پیش](../../../phase-07-correlation-agreement/M44-reliability-irt/lessons/README.md) · [درس بعد](../../../phase-08-regression/M46-simple-linear-regression/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+اگر کمترین احتمال خام را به روش بونفرونی مقیاس کنیم چه حاصل‌ضربی می‌گیریم؟
+
+[جدول کارگاه](../data/M45_pvalues.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | کوچک‌ترین مقدار خام | 0.001 |
+| right | شمار آزمون‌های خانواده | 8 |
+
+عدد اول را در عدد دوم ضرب کنید. در سطر result، حاصل‌ضرب بونفرونی پیش از اعمال سقف را می‌خوانید.
+
+`0.001 × (8) ≈ 0.008`
+
+برای احتمال تعدیل‌شده حاصل را به یک محدود می‌کنیم. مرز خانواده باید بر پایهٔ پرسش پژوهش تعیین شود.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+چرا انتخاب کوچک‌ترین ستون پس از انجام همهٔ آزمون‌ها با یک آزمون از پیش تعیین‌شده فرق دارد؟
+
+![ترتیب احتمال‌های خام آزمون‌ها](../figures/read_data.png)
+
+**شکل ۱. ترتیب احتمال‌های خام آزمون‌ها.** فرصت یافتن مقدار کوچک در میان آزمون‌های فراوان بیشتر است. نام فرضیه را هنگام مرتب‌سازی همراه عدد نگه دارید. برای تصمیم، خانوادهٔ آزمون‌ها و روش کنترل خطا را از پیش بنویسید.
+
+[دادهٔ ساختگی](../data/M45_pvalues.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Multiple Comparisons and the False Discovery Rate](https://www.youtube.com/watch?v=0OHkLET008Q) — پیشرفته
+
+- [False Discovery Rates, FDR, clearly explained](https://www.youtube.com/watch?v=K8LQSvtjcEo) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 100 · 11  Significance Testing Caveats & Ethics of Experiments](https://online.stat.psu.edu/stat100/Lesson11)
+- [STAT 200 · 6  Hypothesis Testing, Part 2](https://online.stat.psu.edu/stat200/Lesson06)
+- [STAT 509 · 10  Late Phase Studies: Interim Analyses](https://online.stat.psu.edu/stat509/Lesson10)
+
 </div>

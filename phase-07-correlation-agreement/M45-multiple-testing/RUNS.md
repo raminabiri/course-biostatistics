@@ -69,3 +69,22 @@ rejections: [1 1 2 4 4 1]
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M45_pvalues.csv 8 rows
+test  p_raw
+  H4 0.0099
+~~~
+
+## محاسبهٔ دستی با دادهٔ M45_pvalues.csv
+
+~~~text
+python3 python/hand_check.py
+left 0.001
+right 8
+result 0.008
+~~~

@@ -2,6 +2,8 @@
 
 # M29 — هم‌ارزی و آزمون کم‌اثر نبودن
 
+اگر هنوز با «برآورد و فاصلهٔ اطمینان» آشنا نیستید، نخست [M13](../../phase-03-inference/M13-estimation-confidence-intervals/lessons/README.md) را بخوانید.
+
 **[درس یکپارچه ←](lessons/README.md)**
 
 [۳۰ تمرین و مسئله](exercises/module.md) · [۳۰ پاسخ تشریحی](solutions/module.md) · [منابع و فیلم‌ها](references.md)
@@ -18,5 +20,7 @@
 </details>
 
 [داده‌ها و خروجی کارگاه‌ها](RUNS.md)
+
+[منشأ داده‌های کارگاه](data/SOURCES.md) · [درس یکپارچه](lessons/README.md)
 
 </div>

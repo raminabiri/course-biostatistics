@@ -64,3 +64,22 @@ L3: proportions, unpooled Wald approximation: {'estimate': np.float64(0.03000000
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+means.csv 40 rows
+ id  group_id     value
+  1         1 50.640128
+~~~
+
+## محاسبهٔ دستی با دادهٔ means.csv
+
+~~~text
+python3 python/hand_check.py
+left 50.0
+right 50.4
+result -0.3999999999999986
+~~~

@@ -85,3 +85,22 @@ T2-T1: 2.833333, CI=(1.009211, 4.657456), P=0.0057364057, Holm=0.0057364057
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+practice.csv 72 rows
+ id  group  time  condition  value
+  1      0     0          0   41.2
+~~~
+
+## محاسبهٔ دستی با دادهٔ practice.csv
+
+~~~text
+python3 python/hand_check.py
+left 45.7
+right 41.2
+result 4.5
+~~~

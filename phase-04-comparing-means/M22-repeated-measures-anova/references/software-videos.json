@@ -1,0 +1,24 @@
+{
+  "module": "M22",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M22",
+      "software": "SPSS",
+      "title": "SPSS Tutorial: Repeated measures ANOVA",
+      "url": "https://www.youtube.com/watch?v=6T6dvrwDe_U",
+      "level": "متوسط",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M22",
+      "software": null,
+      "title": "Repeated-Measures ANOVA",
+      "url": "https://www.youtube.com/watch?v=VPB3xrsFl4o",
+      "level": "متوسط",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

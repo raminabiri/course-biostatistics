@@ -61,3 +61,22 @@ L3: B 0.104 40.0 0.8
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M39_followup.csv 2 rows
+group  eligible  events  person_years  existing  census
+    A       100      20           175        25     125
+~~~
+
+## محاسبهٔ دستی با دادهٔ M39_followup.csv
+
+~~~text
+python3 python/hand_check.py
+left 20
+right 175
+result 0.11428571428571428
+~~~

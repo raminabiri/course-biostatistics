@@ -90,4 +90,52 @@
 
 [درس پیش](../../../phase-06-categorical/M38-cochran-mantel-haenszel/lessons/README.md) · [درس بعد](../../../phase-07-correlation-agreement/M40-correlation/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+در گروه نخست، به ازای هر نفرسال چه تعداد رخداد ثبت شده است؟
+
+[جدول کارگاه](../data/M39_followup.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | شمار رخدادها | 20 |
+| right | کل نفرسال پیگیری | 175 |
+
+عدد اول را بر عدد دوم تقسیم کنید. در سطر result، نرخ رخداد به ازای نفرسال را می‌خوانید.
+
+`20 ÷ (175) ≈ 0.11428571`
+
+در نرخ، زمان بخشی از یکای پاسخ است. آن را به عنوان احتمال رخداد یک فرد در کل پیگیری گزارش نکنید.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+برای محاسبهٔ نرخ بروز چه چیزی در تصویر کم است؟
+
+![شمار افراد واجد شرایط و رخدادها](../figures/read_data.png)
+
+**شکل ۱. شمار افراد واجد شرایط و رخدادها.** شمار افراد واجد شرایط برای محاسبهٔ خطر در دورهٔ مشخص به کار می‌رود. برای نرخ به مجموع زمان در معرض خطر از ستون person_years نیاز داریم. این دو مخرج یکای متفاوتی دارند.
+
+[دادهٔ ساختگی](../data/M39_followup.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Odds Ratio, Relative Risk: Epidemiology Statistics Tutorial: Student evaluate treatments](https://www.youtube.com/watch?v=85k-dkfOsl4) — پیشرفته
+
+- [Principles of Epidemiology 04. Risk and Relative Risk](https://www.youtube.com/watch?v=k6PepqUnqI0) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 507 · 4  Comparing Groups In Terms of Disease Occurrence and Frequency](https://online.stat.psu.edu/stat507/Lesson04)
+- [STAT 507 · 6  Cohort Studies](https://online.stat.psu.edu/stat507/Lesson06)
+- [STAT 507 · 5  Case Control Studies](https://online.stat.psu.edu/stat507/Lesson05)
+
 </div>

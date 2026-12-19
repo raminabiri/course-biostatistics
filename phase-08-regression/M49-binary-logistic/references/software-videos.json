@@ -1,0 +1,24 @@
+{
+  "module": "M49",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M49",
+      "software": null,
+      "title": "Binary logistic regression: introduction (video 1 of 3)",
+      "url": "https://www.youtube.com/watch?v=777b3xDnN8w",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M49",
+      "software": "SPSS",
+      "title": "Binary Logistic Regression in SPSS (Lesson 13 - Part 1)",
+      "url": "https://www.youtube.com/watch?v=R0Ab_R2Vmrc",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

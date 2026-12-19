@@ -102,3 +102,22 @@ Sum: 6.485900537371127
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M49_calibration.csv 6 rows
+ bin  n  mean_prediction  observed
+   1 50             0.15         5
+~~~
+
+## محاسبهٔ دستی با دادهٔ M49_calibration.csv
+
+~~~text
+python3 python/hand_check.py
+left 5
+right 50
+result 0.1
+~~~

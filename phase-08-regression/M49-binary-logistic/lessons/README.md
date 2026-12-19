@@ -144,4 +144,52 @@ log(p / (1 - p)) = intercept + coefficient * group_b
 
 [درس پیش](../../../phase-08-regression/M48-splines-robust-quantile/lessons/README.md) · [درس بعد](../../../phase-08-regression/M50-conditional-logistic/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+ارتفاع اولین نقطهٔ کالیبراسیون را چگونه روی کاغذ بسازیم؟
+
+[جدول کارگاه](../data/M49_calibration.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | تعداد رخدادهای گروه نخست | 5 |
+| right | شمار افراد همان گروه | 50 |
+
+عدد اول را بر عدد دوم تقسیم کنید. در سطر result، ارتفاع نقطه روی محور فراوانی نسبی را می‌خوانید.
+
+`5 ÷ (50) ≈ 0.1`
+
+مقدار mean_prediction جای افقی نقطه است. پیش‌بینی‌ها را دوباره بر اندازهٔ گروه تقسیم نکنید.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+نقطهٔ زیر قطر دربارهٔ جهت خطا چه می‌گوید؟
+
+![کالیبراسیون در گروه‌های پیش‌بینی](../figures/read_data.png)
+
+**شکل ۱. کالیبراسیون در گروه‌های پیش‌بینی.** ارتفاع نقطه از تقسیم رخدادهای دیده‌شده بر شمار افراد گروه به دست می‌آید. زیر قطر، مدل به طور میانگین احتمال بیشتری از سهم واقعی پیش‌بینی کرده است. این ارزیابی گروهی تفاوت افراد درون هر گروه را پنهان می‌کند.
+
+[دادهٔ ساختگی](../data/M49_calibration.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Binary logistic regression: introduction (video 1 of 3)](https://www.youtube.com/watch?v=777b3xDnN8w) — پیشرفته
+
+- [Binary Logistic Regression in SPSS (Lesson 13 - Part 1)](https://www.youtube.com/watch?v=R0Ab_R2Vmrc) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 504 · 6  Binary Logistic Regression](https://online.stat.psu.edu/stat504/Lesson06)
+- [STAT 504 · 7  Further Topics on Logistic Regression](https://online.stat.psu.edu/stat504/Lesson07)
+- [STAT 501 · 13  Weighted Least Squares & Logistic Regressions](https://online.stat.psu.edu/stat501/Lesson13)
+
 </div>

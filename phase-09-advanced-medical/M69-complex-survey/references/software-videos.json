@@ -1,0 +1,24 @@
+{
+  "module": "M69",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M69",
+      "software": null,
+      "title": "SBE CCC: Using weights when analyzing survey data: Descriptive Statistics vs. Regression Modeling",
+      "url": "https://www.youtube.com/watch?v=_dYeGQpKmdc",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M69",
+      "software": "Stata",
+      "title": "Complex Survey Designs and Weighting Using Stata: Part 1",
+      "url": "https://www.youtube.com/watch?v=oOpJdC_oeKY",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

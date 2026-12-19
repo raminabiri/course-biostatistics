@@ -50,3 +50,22 @@ prevalence           SE DEFF_example  (Intercept)     stratumB
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M69_L1.csv 8 rows
+stratum  psu  weight  y
+      A    1       1  1
+~~~
+
+## محاسبهٔ دستی با دادهٔ M69_L1.csv
+
+~~~text
+python3 python/hand_check.py
+left 6
+right 16
+result 0.375
+~~~

@@ -50,4 +50,52 @@
 
 [درس پیش](../../../phase-09-advanced-medical/M68-meta-analysis/lessons/README.md) · [درس بعد](../../../phase-10-time-space-surveillance/M70-time-series/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+برآورد سهم ویژگی با وزن‌های پیمایش چیست؟
+
+[جدول کارگاه](../data/M69_L1.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | جمع حاصل‌ضرب پاسخ هر فرد در وزنش | 6 |
+| right | مجموع وزن‌ها | 16 |
+
+عدد اول را بر عدد دوم تقسیم کنید. در سطر result، میانگین وزنی پیامد دودویی را می‌خوانید.
+
+`6 ÷ (16) ≈ 0.375`
+
+برای خطای استاندارد باید اطلاعات طرح را هم نگه دارید. مجموع وزن‌ها جای شمار خوشه‌های مستقل را نمی‌گیرد.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+آیا ارتفاع بیشتر همیشه به معنای مصاحبه‌های بیشتر است؟
+
+![مجموع وزن نمونه‌گیری در خوشه‌ها](../figures/read_data.png)
+
+**شکل ۱. مجموع وزن نمونه‌گیری در خوشه‌ها.** هر سطر به اندازهٔ وزنش به ستون اضافه می‌کند. یک خوشه با افراد کمتر ولی وزن بیشتر می‌تواند ستون بلندتری داشته باشد. برای برآورد خطای استاندارد، شناسهٔ خوشه و لایه را هم نگه دارید.
+
+[دادهٔ ساختگی](../data/M69_L1.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [SBE CCC: Using weights when analyzing survey data: Descriptive Statistics vs. Regression Modeling](https://www.youtube.com/watch?v=_dYeGQpKmdc) — پیشرفته
+
+- [Complex Survey Designs and Weighting Using Stata: Part 1](https://www.youtube.com/watch?v=oOpJdC_oeKY) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 506 · 6  Part A: Stratified Sampling](https://online.stat.psu.edu/stat506/Lesson06)
+- [STAT 506 · 7  Part 1 of Cluster and Systematic Sampling](https://online.stat.psu.edu/stat506/Lesson07)
+- [STAT 506 · 9  Multi-Stage Designs](https://online.stat.psu.edu/stat506/Lesson09)
+
 </div>

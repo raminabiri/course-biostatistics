@@ -350,4 +350,52 @@ CSV را باز کنید، age و day0 را در نمودار XY به X و Y ب�
 
 [فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
 
+## محاسبه با دادهٔ کارگاه
+
+در نخستین پرونده فاصلهٔ آخرین خوانش با آغاز چقدر است؟
+
+[جدول کارگاه](../data/M08_followup.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | مقدار روز پایانی | 112 |
+| right | مقدار آغاز برای همان شناسه | 120 |
+
+عدد دوم را از عدد اول کم کنید. در سطر result، تغییر فرد نخست را می‌خوانید.
+
+`112 − (120) ≈ -8`
+
+این خط فردی را با میانگین روی نمودار مقایسه کنید. تفاوت جهت ممکن است ناشی از ناهمگونی پاسخ‌ها باشد.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+آیا خط نزولی گروه یعنی هر فرد در هر نوبت کاهش داشته است؟
+
+![تغییر میانگین در پیگیری](../figures/read_data.png)
+
+**شکل ۱. تغییر میانگین در پیگیری.** هر نقطه میانگین یک گروه در یک نوبت است. برای دیدن تغییر فردی به سطر همان شناسه برگردید. اگر افراد حاضر در نوبت‌ها فرق کنند، ترکیب گروه نیز می‌تواند شیب بسازد.
+
+[دادهٔ ساختگی](../data/M08_followup.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Charts Are Like Pasta - Data Visualization Part 1: Crash Course Statistics #5](https://www.youtube.com/watch?v=hEWY6kkBdpo) — مقدماتی
+
+- [Data Visualization Crash Course | Consulting Best Practices](https://www.youtube.com/watch?v=ZUeWXNK-9yA) — متوسط
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 200 · 2  Describing Data, Part 1](https://online.stat.psu.edu/stat200/Lesson02)
+- [STAT 200 · 3  Describing Data, Part 2](https://online.stat.psu.edu/stat200/Lesson03)
+- [STAT 505 · 3  Graphical Display of Multivariate Data](https://online.stat.psu.edu/stat505/Lesson03)
+
 </div>

@@ -97,3 +97,22 @@ day0 mean=129.12, SD=7.57
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M08_followup.csv 16 rows
+ id group  age  day0  day7  day14
+  1     A   28   120 116.0  112.0
+~~~
+
+## محاسبهٔ دستی با دادهٔ M08_followup.csv
+
+~~~text
+python3 python/hand_check.py
+left 112.0
+right 120
+result -8.0
+~~~

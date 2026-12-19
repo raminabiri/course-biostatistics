@@ -109,4 +109,14 @@ CSV را باز کنید، age و day0 را در نمودار XY به X و Y ب�
 - OpenStax، بخش Scatter Plots.
 - [Khan Academy، ساخت نمودار پراکنش](https://www.khanacademy.org/math/statistics-probability/describing-relationships-quantitative-data/introduction-to-scatterplots/v/constructing-scatter-plot) — مقدماتی. تا ساخت نقطه از یک جفت مقدار دنبال کنید.
 
+## خواندن شکل کارگاه
+
+آیا خط نزولی گروه یعنی هر فرد در هر نوبت کاهش داشته است؟
+
+![تغییر میانگین در پیگیری](../figures/read_data.png)
+
+**شکل ۱. تغییر میانگین در پیگیری.** هر نقطه میانگین یک گروه در یک نوبت است. برای دیدن تغییر فردی به سطر همان شناسه برگردید. اگر افراد حاضر در نوبت‌ها فرق کنند، ترکیب گروه نیز می‌تواند شیب بسازد.
+
+[دادهٔ ساختگی](../data/M08_followup.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
 </div>

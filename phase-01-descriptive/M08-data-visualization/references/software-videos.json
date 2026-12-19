@@ -1,0 +1,24 @@
+{
+  "module": "M08",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M08",
+      "software": null,
+      "title": "Charts Are Like Pasta - Data Visualization Part 1: Crash Course Statistics #5",
+      "url": "https://www.youtube.com/watch?v=hEWY6kkBdpo",
+      "level": "مقدماتی",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M08",
+      "software": null,
+      "title": "Data Visualization Crash Course | Consulting Best Practices",
+      "url": "https://www.youtube.com/watch?v=ZUeWXNK-9yA",
+      "level": "متوسط",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

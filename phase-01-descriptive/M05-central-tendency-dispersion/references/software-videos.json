@@ -1,0 +1,24 @@
+{
+  "module": "M05",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M05",
+      "software": null,
+      "title": "DESCRIPTIVE STATISTICS (Complete Course): CALCULATION OF THE MEAN, MEDIAN, VARIANCE, STANDARD DEV...",
+      "url": "https://www.youtube.com/watch?v=1MqP2WhsmrQ",
+      "level": "مقدماتی",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M05",
+      "software": null,
+      "title": "Mean, median, and standard deviation - Professor Angela - Mathematics",
+      "url": "https://www.youtube.com/watch?v=5-TERv1ky_c",
+      "level": "متوسط",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

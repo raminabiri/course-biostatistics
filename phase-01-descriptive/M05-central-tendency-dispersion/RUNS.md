@@ -138,3 +138,22 @@ median 15.0 mean 16.0
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M05_lipid.csv 48 rows
+ id sex  age  sbp  ldl  hdl  hscrp  cigs
+  1   M   74  139  151   44    2.3     0
+~~~
+
+## محاسبهٔ دستی با دادهٔ M05_lipid.csv
+
+~~~text
+python3 python/hand_check.py
+left 6292
+right 48
+result 131.08333333333334
+~~~

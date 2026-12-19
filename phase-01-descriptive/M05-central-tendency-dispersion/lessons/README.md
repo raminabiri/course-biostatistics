@@ -417,4 +417,52 @@ Altman و Bland (منبع ۴) و بسیاری از مجلات توصیه می‌
 
 [فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
 
+## محاسبه با دادهٔ کارگاه
+
+سطح معمول LDL را اگر میانگین بخواهیم چه می‌نویسیم؟
+
+[جدول کارگاه](../data/M05_lipid.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | جمع سنجش‌های موجود | 6292 |
+| right | تعداد سنجش‌های موجود | 48 |
+
+عدد اول را بر عدد دوم تقسیم کنید. در سطر result، میانگین LDL را می‌خوانید.
+
+`6292 ÷ (48) ≈ 131.08333`
+
+اگر ردیفی مقدار گمشده دارد همان ردیف باید از شمار هم کنار برود. برای توزیع نامتقارن میانه را نیز کنار این عدد بگذارید.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+اگر بزرگ‌ترین سنجه به دلیل خطای ورود بسیار بزرگ‌تر ثبت شود کدام خط بیشتر جابه‌جا می‌شود؟
+
+![جای میانگین و میانه](../figures/read_data.png)
+
+**شکل ۱. جای میانگین و میانه.** میانگین از جمع همهٔ مقدارها می‌آید و به بزرگی مقدار انتهایی حساس است. میانه از جایگاه میانی به دست می‌آید. اگر ترتیب عوض نشود و سطر بزرگ در میانه نباشد، میانه ثابت می‌ماند.
+
+[دادهٔ ساختگی](../data/M05_lipid.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [DESCRIPTIVE STATISTICS (Complete Course): CALCULATION OF THE MEAN, MEDIAN, VARIANCE, STANDARD DEV...](https://www.youtube.com/watch?v=1MqP2WhsmrQ) — مقدماتی
+
+- [Mean, median, and standard deviation - Professor Angela - Mathematics](https://www.youtube.com/watch?v=5-TERv1ky_c) — متوسط
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 200 · 2  Describing Data, Part 1](https://online.stat.psu.edu/stat200/Lesson02)
+- [STAT 200 · 3  Describing Data, Part 2](https://online.stat.psu.edu/stat200/Lesson03)
+- [STAT 505 · 1  Measures of Central Tendency, Dispersion and Association](https://online.stat.psu.edu/stat505/Lesson01)
+
 </div>

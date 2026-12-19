@@ -2,6 +2,8 @@
 
 # M05 در SPSS — Frequencies، Descriptives، Means و Explore
 
+[نیاز به تأیید با نرم‌افزار]
+
 [← ماژول M05](../README.md) | [صفحهٔ مسیر SPSS](../../../tracks/spss.md)
 
 **فایل:** [`M05_solutions.sps`](M05_solutions.sps). خط `CD` را تغییر دهید.

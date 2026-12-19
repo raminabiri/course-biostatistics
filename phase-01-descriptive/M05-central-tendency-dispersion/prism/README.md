@@ -2,6 +2,8 @@
 
 # M05 در GraphPad Prism — Descriptive statistics
 
+[نیاز به تأیید با نرم‌افزار]
+
 [← ماژول M05](../README.md) | [صفحهٔ مسیر Prism](../../../tracks/prism.md)
 
 **نسخه:** Prism 10 و 11.

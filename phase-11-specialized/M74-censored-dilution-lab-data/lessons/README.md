@@ -46,4 +46,52 @@
 
 [درس پیش](../../../phase-11-specialized/M73-laboratory-methods/lessons/README.md) · [درس بعد](../../../phase-11-specialized/M75-pca-efa/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+در رکورد دوم پهنای محدودهٔ سازگار با گزارش آزمایش چقدر است؟
+
+[جدول کارگاه](../data/M74_L1.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | کران بالای رکورد | 4 |
+| right | کران پایین همان رکورد | 2 |
+
+عدد دوم را از عدد اول کم کنید. در سطر result، پهنای بازهٔ ثبت‌شده را می‌خوانید.
+
+`4 − (2) ≈ 2`
+
+فاصلهٔ کران‌ها را به عنوان مقدار واقعی فرد ثبت نکنید. داده فقط می‌گوید سنجه در محدوده افتاده است.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+آیا نقطهٔ نارنجی همیشه مقدار دقیق سنجه است؟
+
+![بازهٔ گزارش آزمایش](../figures/read_data.png)
+
+**شکل ۱. بازهٔ گزارش آزمایش.** نقطه کران بالا و پاره‌خط دامنهٔ ثبت‌شده را نشان می‌دهد. در سطر دقیق هر دو کران برابرند. برای سطر سانسورشده از چپ، کران پایین فایل را با نوع سنجه تفسیر کنید و آن را مقدار اندازه‌گیری‌شده ندانید.
+
+[دادهٔ ساختگی](../data/M74_L1.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Nondetects and Data Analysis](https://www.youtube.com/watch?v=azL7nFREZlg) — پیشرفته
+
+- [🛑 CALCULATE LIMIT OF DETECTION (LoD) AND LIMIT OF QUANTITATION  (LoQ) | Adwoa Biotech](https://www.youtube.com/watch?v=13UvL4L4E8w) — پیش‌نیاز
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 414 · 14  Continuous Random Variables](https://online.stat.psu.edu/stat414/Lesson14)
+- [STAT 415 · 4  Maximum Likelihood Estimation (MLE) (Part I)](https://online.stat.psu.edu/stat415/Lesson04)
+- [STAT 500 · 3  Probability Distributions](https://online.stat.psu.edu/stat500/Lesson03)
+
 </div>

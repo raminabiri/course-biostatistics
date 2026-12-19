@@ -1,0 +1,24 @@
+{
+  "module": "M74",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M74",
+      "software": null,
+      "title": "Nondetects and Data Analysis",
+      "url": "https://www.youtube.com/watch?v=azL7nFREZlg",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M74",
+      "software": null,
+      "title": "🛑 CALCULATE LIMIT OF DETECTION (LoD) AND LIMIT OF QUANTITATION  (LoQ) | Adwoa Biotech",
+      "url": "https://www.youtube.com/watch?v=13UvL4L4E8w",
+      "level": "پیش‌نیاز",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

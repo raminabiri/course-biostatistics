@@ -50,3 +50,22 @@ lower    upper GM_upper    above
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M74_L1.csv 4 rows
+ id kind  lower  upper
+  1 left      0      2
+~~~
+
+## محاسبهٔ دستی با دادهٔ M74_L1.csv
+
+~~~text
+python3 python/hand_check.py
+left 4
+right 2
+result 2
+~~~

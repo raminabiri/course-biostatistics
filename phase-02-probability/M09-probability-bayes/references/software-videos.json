@@ -1,0 +1,24 @@
+{
+  "module": "M09",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M09",
+      "software": null,
+      "title": "Bayes' Theorem | Conditional Probability",
+      "url": "https://www.youtube.com/watch?v=vI0XwOu_c0o",
+      "level": "مقدماتی",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M09",
+      "software": null,
+      "title": "Conditional probability (Bayes' Theorem)",
+      "url": "https://www.youtube.com/watch?v=Zxm4Xxvzohk",
+      "level": "متوسط",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

@@ -84,3 +84,22 @@ L3: low, n=10000, prevalence=1%, PPV=8.3333%
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M09_individuals.csv 11000 rows
+ id population reference     test  joint_code
+  1   baseline  negative negative           4
+~~~
+
+## محاسبهٔ دستی با دادهٔ M09_individuals.csv
+
+~~~text
+python3 python/hand_check.py
+left 90
+right 180
+result 0.5
+~~~

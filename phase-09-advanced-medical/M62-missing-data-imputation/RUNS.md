@@ -96,3 +96,22 @@ Counter({'B': 4, 'A': 1}) 14.857142857142858 17.0
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M62_missing.csv 12 rows
+ id group    y
+  1     A 10.0
+~~~
+
+## محاسبهٔ دستی با دادهٔ M62_missing.csv
+
+~~~text
+python3 python/hand_check.py
+left 5
+right 12
+result 0.4166666666666667
+~~~

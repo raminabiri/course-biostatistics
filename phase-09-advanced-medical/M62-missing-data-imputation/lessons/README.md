@@ -102,4 +102,54 @@ MCAR می‌گوید ثبت‌نشدن به مقدارهای مشاهده‌شد
 
 [درس پیش](../../../phase-09-advanced-medical/M61-sample-size-power/lessons/README.md) · [درس بعد](../../../phase-09-advanced-medical/M63-bootstrap-permutation/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+چه سهمی از نمونه مقدار پیامد ندارد؟
+
+[جدول کارگاه](../data/M62_missing.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | شمار خانه‌های خالی y | 5 |
+| right | شمار همهٔ افراد | 12 |
+
+عدد اول را بر عدد دوم تقسیم کنید. در سطر result، سهم گمشدگی در فایل را می‌خوانید.
+
+`5 ÷ (12) ≈ 0.41666667`
+
+خالی بودن هر خانه را پیش از میانگین‌گیری به یک نشانگر تبدیل کنید. اگر نخست حذف کنید، اطلاعات مربوط به مخرج را از دست می‌دهید.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+چرا مخرج ستون باید افراد دارای خانهٔ خالی را هم شامل شود؟
+
+![سهم پیامد ثبت‌نشده](../figures/read_data.png)
+
+**شکل ۱. سهم پیامد ثبت‌نشده.** پرسش دربارهٔ همهٔ افراد گروه است. اگر نخست سطرهای ناقص را حذف کنیم، دیگر چیزی دربارهٔ گمشدگی در جدول نمی‌بینیم. تفاوت سهم‌ها سرنخ است و سازوکار گمشدگی را ثابت نمی‌کند.
+
+[دادهٔ ساختگی](../data/M62_missing.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Multiple Imputation: A Righteous Approach to Handling Missing Data](https://www.youtube.com/watch?v=27NSGTcWaPI) — پیشرفته
+
+- [R - Data Screening 2 Missing Data](https://www.youtube.com/watch?v=9a3CW8fKA3k) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 509 · 5  Missing Data and Intent-to-Treat](https://online.stat.psu.edu/stat509/Lesson05)
+- [STAT 507 · 8  Bias, Confounding, Random Error, & Effect Modification](https://online.stat.psu.edu/stat507/Lesson08)
+- [STAT 501 · 5  Multiple Linear Regression](https://online.stat.psu.edu/stat501/Lesson05)
+
+راهنمای تکمیلی [Handbook of Missing Data](https://stefvanbuuren.name/publications/2014%20FCS%20-%20Chapter%2014%20HMD.pdf#page=9)
+
 </div>

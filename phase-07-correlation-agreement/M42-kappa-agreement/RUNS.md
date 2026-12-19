@@ -78,3 +78,21 @@ left 44
 right 60
 result 0.7333333333333333
 ~~~
+## وارسی شمار جفت‌ها و وزن‌ها
+~~~text
+python3 python/pairs.py
+rater_b   0   1   2
+rater_a
+0        25   6   1
+1         4  21   7
+2         1   5  30
+n, rows, columns, diagonal expected 100 [32 32 36] [30 32 38] [ 9.6  10.24 13.68]
+actual, excess, room, kappa 76 42.480000000000004 66.48 0.6389891696750902
+gap counts {0: 76, 1: 22, 2: 2}
+linear agreement credits 87.0
+quadratic agreement credits 92.5
+three-rater file, pairwise agreement
+a b 44 60
+a c 47 60
+b c 46 60
+~~~

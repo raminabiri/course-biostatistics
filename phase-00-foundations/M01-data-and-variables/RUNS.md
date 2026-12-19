@@ -357,3 +357,22 @@ Name: count, dtype: int64
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M01_first_steps.csv 3 rows
+ patient_id  age  temperature
+          1   24         36.8
+~~~
+
+## محاسبهٔ دستی با دادهٔ M01_first_steps.csv
+
+~~~text
+python3 python/hand_check.py
+left 113
+right 3
+result 37.666666666666664
+~~~

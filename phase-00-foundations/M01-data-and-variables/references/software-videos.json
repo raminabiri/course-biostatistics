@@ -181,6 +181,24 @@
       "level": "متوسط، پس از خواندن جدول در Python",
       "viewing_scope": "تنها شناخت NaN، isna و تبدیل کد گمشده موضوع این انتخاب است. dropna، fillna و تبدیل‌های دیگر را دنبال نکنید؛ در این درس قرار نیست دادهٔ گمشده را حدس بزنیم یا همهٔ سطرهای ناقص را پاک کنیم.",
       "verification": "title-and-description-or-creator-page; not fully watched"
+    },
+    {
+      "lesson": "M01",
+      "software": null,
+      "title": "Categorical and Quantitative Variables | Statistics",
+      "url": "https://www.youtube.com/watch?v=6wqk7vofLe4",
+      "level": "مقدماتی",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M01",
+      "software": null,
+      "title": "Variables and Types of Variables | Statistics Tutorial | MarinStatsLectures",
+      "url": "https://www.youtube.com/watch?v=ZxV-kf0yBss",
+      "level": "متوسط",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
     }
   ],
   "note": "فیلم‌ها برای دامنهٔ نوشته‌شده گزینش شده‌اند؛ زمان پایان تنها با فهرست بخش‌های منتشرشده ثبت شده است. پخش کامل فیلم‌ها انجام نشده است.",

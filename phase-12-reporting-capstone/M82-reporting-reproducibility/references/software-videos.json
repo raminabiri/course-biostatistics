@@ -1,0 +1,24 @@
+{
+  "module": "M82",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M82",
+      "software": "R",
+      "title": "Reproducible Research with R",
+      "url": "https://www.youtube.com/watch?v=mg95lLyCpQA",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M82",
+      "software": "R",
+      "title": "R Workflow for reproducible biomedical research using Quarto",
+      "url": "https://www.youtube.com/watch?v=NCrrN3Al-kw",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

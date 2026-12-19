@@ -51,3 +51,22 @@ program   control
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M82_L1.csv 2 rows
+    arm  n  improved
+program  6         3
+~~~
+
+## محاسبهٔ دستی با دادهٔ M82_L1.csv
+
+~~~text
+python3 python/hand_check.py
+left 3
+right 6
+result 0.5
+~~~

@@ -6,3 +6,6 @@ lr <- 2*as.numeric(logLik(g)-logLik(f))
 print(c(coef(f),f$zeta,LR=lr,p=pchisq(lr,1,lower.tail=FALSE)))
 print(predict(f,data.frame(group=c("A","B")),type="probs"))
 stopifnot(abs(lr-.9174931)<1e-5)
+# بازهٔ والد برای نسبت شانس مشترک بر پایهٔ خطای استاندارد ضریب
+se <- sqrt(vcov(f)["groupB","groupB"])
+print(exp(coef(f)[["groupB"]] + qnorm(c(.025,.975))*se))

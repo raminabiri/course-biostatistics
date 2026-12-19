@@ -1,0 +1,24 @@
+{
+  "module": "M51",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M51",
+      "software": "SPSS",
+      "title": "Multinomial and ordinal logistic regression using SPSS",
+      "url": "https://www.youtube.com/watch?v=RVBiD7Setms",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M51",
+      "software": "R",
+      "title": "Ordinal logistic regression in R (Part 2)",
+      "url": "https://www.youtube.com/watch?v=9OYGpMIg0uo",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

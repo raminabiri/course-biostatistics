@@ -1,0 +1,24 @@
+{
+  "module": "M26",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M26",
+      "software": null,
+      "title": "MANOVA (Multivariate Analysis of Variance)",
+      "url": "https://www.youtube.com/watch?v=m0zV_wFGA1I",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M26",
+      "software": null,
+      "title": "1 MANOVA - An Introduction",
+      "url": "https://www.youtube.com/watch?v=e0EBqqwEZr4",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

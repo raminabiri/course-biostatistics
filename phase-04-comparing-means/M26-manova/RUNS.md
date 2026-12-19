@@ -88,3 +88,22 @@ L3: change by group {'Pillai': np.float64(0.0011595547309833022), 'Wilks': np.fl
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+practice.csv 32 rows
+ a  b  replicate  baseline    y    z   y0   z0
+ 0  0          0        22 39.9 22.0 40.4 22.2
+~~~
+
+## محاسبهٔ دستی با دادهٔ practice.csv
+
+~~~text
+python3 python/hand_check.py
+left 25.14375
+right 26.90625
+result -1.7624999999999993
+~~~

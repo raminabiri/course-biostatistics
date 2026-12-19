@@ -75,3 +75,22 @@ L3: (np.float64(11.82073234270552), np.float64(0.0039979119841742055))
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+practice.csv 32 rows
+ a  b  replicate  baseline  value
+ 0  0          1        24  27.24
+~~~
+
+## محاسبهٔ دستی با دادهٔ practice.csv
+
+~~~text
+python3 python/hand_check.py
+left 29.884999999999998
+right 28.045
+result 1.8399999999999963
+~~~

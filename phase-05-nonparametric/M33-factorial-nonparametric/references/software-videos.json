@@ -1,0 +1,24 @@
+{
+  "module": "M33",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M33",
+      "software": "R",
+      "title": "Aligned Rank Transform (ART) ANOVA in R",
+      "url": "https://www.youtube.com/watch?v=Ajge83UVBZo",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M33",
+      "software": "R",
+      "title": "37 - Non-parametric: Aligned Rank Transform Test (Two-Way ANOVA alternative) in R",
+      "url": "https://www.youtube.com/watch?v=G9Ak1CaVQBs",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

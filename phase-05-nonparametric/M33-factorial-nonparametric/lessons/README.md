@@ -121,4 +121,52 @@ SRH پاسخ اصلی را یک‌بار رتبه‌بندی می‌کند. از
 
 [درس پیش، M32](../../M32-kruskal-friedman-k-groups/lessons/README.md) · [درس بعد، M34](../../../phase-06-categorical/M34-one-proportion-goodness-of-fit/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+وقتی b صفر است، تغییر سطح a میانه را چقدر جابه‌جا می‌کند؟
+
+[جدول کارگاه](../data/practice.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | میانهٔ سطح یک | 29.885 |
+| right | میانهٔ سطح صفر | 28.045 |
+
+عدد دوم را از عدد اول کم کنید. در سطر result، اختلاف توصیفی در لایهٔ انتخابی را می‌خوانید.
+
+`29.885 − (28.045) ≈ 1.84`
+
+برای سنجش رسمی برهم‌کنش، فاصلهٔ دو میانه کافی نیست. توزیع سطرها در خانه‌های دیگر را نیز نگه دارید.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+آیا تقاطع دو خط به تنهایی آزمون برهم‌کنش است؟
+
+![میانه در خانه‌های طرح عاملی](../figures/read_data.png)
+
+**شکل ۱. میانه در خانه‌های طرح عاملی.** هر نقطه تنها میانهٔ یک ترکیب است. پراکندگی و هم‌رتبه‌ها در این خلاصه دیده نمی‌شوند. تحلیل برهم‌کنش باید با ساختار عاملی هماهنگ باشد و صرف رتبه‌بندی همهٔ سطرها این موضوع را تضمین نمی‌کند.
+
+[دادهٔ ساختگی](../data/practice.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Aligned Rank Transform (ART) ANOVA in R](https://www.youtube.com/watch?v=Ajge83UVBZo) — پیشرفته
+
+- [37 - Non-parametric: Aligned Rank Transform Test (Two-Way ANOVA alternative) in R](https://www.youtube.com/watch?v=G9Ak1CaVQBs) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 500 · 11  Introduction to Nonparametric Tests and Bootstrap](https://online.stat.psu.edu/stat500/Lesson11)
+- [STAT 502 · 5  Multi-Factor ANOVA](https://online.stat.psu.edu/stat502/Lesson05)
+- [STAT 503 · 5  Introduction to Factorial Designs](https://online.stat.psu.edu/stat503/Lesson05)
+
 </div>

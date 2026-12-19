@@ -46,4 +46,54 @@
 
 [درس پیش](../../../phase-10-time-space-surveillance/M71-disease-mapping-spatial-clusters/lessons/README.md) · [درس بعد](../../../phase-11-specialized/M73-laboratory-methods/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+مقدار درخواست از نخستین هفته تا هفتهٔ بعد چقدر جابه‌جا شده است؟
+
+[جدول کارگاه](../data/M72_L1.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | شمار هفتهٔ بعد | 12 |
+| right | شمار هفتهٔ آغاز | 10 |
+
+عدد دوم را از عدد اول کم کنید. در سطر result، نخستین تفاضل زمانی را می‌خوانید.
+
+`12 − (10) ≈ 2`
+
+در دادهٔ دارای هفتهٔ حذف‌شده ابتدا پیوستگی زمان را بازبینی کنید. دو ردیف پیاپی همیشه دو هفتهٔ پیاپی نیستند.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+چه اطلاعاتی با مرتب کردن هفته‌ها بر حسب بزرگی شمار از دست می‌رود؟
+
+![درخواست‌های ثبت‌شده به ترتیب هفته](../figures/read_data.png)
+
+**شکل ۱. درخواست‌های ثبت‌شده به ترتیب هفته.** ترتیب اصلی اجازه می‌دهد مقدار هفته را با هفتهٔ پیش مقایسه کنیم. مرتب‌سازی روی پاسخ وابستگی زمانی ساختگی می‌سازد. برای نتیجه‌گیری مکانی به اطلاعات منطقه نیز نیاز داریم.
+
+[دادهٔ ساختگی](../data/M72_L1.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Spatial regression overview](https://www.youtube.com/watch?v=62loleZm1y4) — پیشرفته
+
+- [Spatial regression: autocorrelation of residuals](https://www.youtube.com/watch?v=ZRFwUcOS-Ac) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 510 · 8  Regression with ARIMA errors, Cross correlation functions, and Relationships between 2 Time Series](https://online.stat.psu.edu/stat510/Lesson08)
+- [STAT 510 · 9  Prewhitening; Intervention Analysis](https://online.stat.psu.edu/stat510/Lesson09)
+- [STAT 507 · 2  Public Health Surveillance](https://online.stat.psu.edu/stat507/Lesson02)
+
+راهنمای تکمیلی [16  Spatial Regression – Spatial Data Science](https://r-spatial.org/book/16-SpatialRegression.html)
+
 </div>

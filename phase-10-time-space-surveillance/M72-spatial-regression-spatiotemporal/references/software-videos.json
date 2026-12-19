@@ -1,0 +1,24 @@
+{
+  "module": "M72",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M72",
+      "software": null,
+      "title": "Spatial regression overview",
+      "url": "https://www.youtube.com/watch?v=62loleZm1y4",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M72",
+      "software": null,
+      "title": "Spatial regression: autocorrelation of residuals",
+      "url": "https://www.youtube.com/watch?v=ZRFwUcOS-Ac",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

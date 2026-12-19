@@ -1,0 +1,24 @@
+{
+  "module": "M02",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M02",
+      "software": null,
+      "title": "Logarithms... How? (NancyPi)",
+      "url": "https://www.youtube.com/watch?v=Zw5t6BTQYRU",
+      "level": "مقدماتی",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M02",
+      "software": null,
+      "title": "Exponential functions, logarithms, playlist, overview | Math by Daniel Jung",
+      "url": "https://www.youtube.com/watch?v=QQ4rL6OqOnU",
+      "level": "متوسط",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

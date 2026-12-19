@@ -2,6 +2,8 @@
 
 # M02 در SPSS — Compute Variable، توابع ریاضی و ساختن داده
 
+[نیاز به تأیید با نرم‌افزار]
+
 [← ماژول M02](../README.md) | [صفحهٔ مسیر SPSS](../../../tracks/spss.md)
 
 **فایل:** [`M02_solutions.sps`](M02_solutions.sps). خط `CD` را به مسیر پوشهٔ `data` روی رایانهٔ خودتان تغییر دهید.

@@ -158,3 +158,34 @@ absolute_points  relative_percent incidence_per_100              mean
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M02_clinic.csv 24 rows
+ id  sex  age  weight_kg  height_cm  sbp_0  sbp_12  glucose_mgdl  tg_mgdl
+  1    2   57       72.3        165    152     125           135       64
+~~~
+## بازسازی گام‌های جبر و احتمال
+~~~text
+python3 python/from_algebra.py
+ages, sum, mean [57, 42, 40] 139 46.333333333333336
+at least 40 3 3
+above 40 2 3
+squares, square of sum 6613 19321
+centered [10.666666666666664, -4.333333333333336, -6.333333333333336]
+{'gene': 'IL6', 'control': '229.5', 'treated': '1939.0'} 8.44880174291939 3.0787467446929844 8.44880174291939 -3.0787467446929844
+doublings [(-1, 0.5), (0, 1), (1, 2), (2, 4), (3, 8), (4, 16)]
+f(x)=x/10 [(57, 5.7), (42, 4.2), (40, 4.0)]
+~~~
+
+## محاسبهٔ دستی با دادهٔ M02_clinic.csv
+
+~~~text
+python3 python/hand_check.py
+left 22
+right 24
+result 0.9166666666666666
+~~~

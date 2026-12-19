@@ -56,6 +56,13 @@ L3: 5.48782892123283e-06 ConfidenceInterval(low=np.float64(-4.703522824682822), 
 
 </div>
 ## بازاجرای دادهٔ ساختگی و شکل‌ها از پوشهٔ ماژول
+
+فرمان‌ها از پوشهٔ ماژول
+
+- `python3 python/M19_workshop.py`
+- `Rscript --vanilla r/M19_workshop.R`
+- `python3 figures/paired.py`
+
 ~~~text
 L1: -3.875 -11.059344054196474
 L2: 0.9910312089651149 0.35038244411336755
@@ -70,4 +77,13 @@ SD SE t df p2 pLeft 0.9910312089651149 0.35038244411336755 -11.059344054196474 7
 reversed pairing mean, SD -3.875 8.708575412447532
 half SE n 32
 small [-2 -5 -1] -8 -2.6666666666666665 -1.5
+~~~
+
+## محاسبهٔ دستی با دادهٔ values.csv
+
+~~~text
+python3 python/hand_check.py
+left 45
+right 47
+result -2
 ~~~

@@ -55,3 +55,22 @@ L3: 6.7142857142857135 0.15177952226129712 6.713849055822016 0.1518050567037207 
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M35_practice.csv 150 rows
+ id group response
+  1     A      yes
+~~~
+
+## محاسبهٔ دستی با دادهٔ M35_practice.csv
+
+~~~text
+python3 python/hand_check.py
+left 30
+right 50
+result 0.6
+~~~

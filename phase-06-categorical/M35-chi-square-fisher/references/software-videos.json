@@ -1,0 +1,24 @@
+{
+  "module": "M35",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M35",
+      "software": null,
+      "title": "Chi-Square and Fisher's Exact Test Explained",
+      "url": "https://www.youtube.com/watch?v=W_wqly6Fr-o",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M35",
+      "software": null,
+      "title": "Understanding Chi-Square and Fisher's Exact Tests",
+      "url": "https://www.youtube.com/watch?v=p2c4C2D7ZZc",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

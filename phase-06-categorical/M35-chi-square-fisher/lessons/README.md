@@ -92,4 +92,52 @@
 
 [درس پیش](../../../phase-06-categorical/M34-one-proportion-goodness-of-fit/lessons/README.md) · [درس بعد](../../../phase-06-categorical/M36-trend-ordinal-tables/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+بین اعضای گروه A چه سهمی پاسخ مثبت داده‌اند؟
+
+[جدول کارگاه](../data/M35_practice.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | پاسخ مثبت در A | 30 |
+| right | کل اعضای A | 50 |
+
+عدد اول را بر عدد دوم تقسیم کنید. در سطر result، سهم پاسخ مثبت در A را می‌خوانید.
+
+`30 ÷ (50) ≈ 0.6`
+
+اگر کل پاسخ‌های مثبت را در مخرج بگذارید، سهم گروه A در بین مثبت‌ها را به دست می‌آورید. جای شرط در هر دو جمله را مقایسه کنید.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+آیا با خواندن این سهم‌ها می‌توان دربارهٔ کوچک بودن فراوانی مورد انتظار تصمیم گرفت؟
+
+![ترکیب پاسخ در گروه‌ها](../figures/read_data.png)
+
+**شکل ۱. ترکیب پاسخ در گروه‌ها.** از شکل فقط نسبت‌ها را دارید. به جدول شمارها برگردید. زیر فرض استقلال، سهم کلی هر پاسخ را در تعداد اعضای گروه ضرب کنید تا شمار مورد انتظار آن خانه به دست آید.
+
+[دادهٔ ساختگی](../data/M35_practice.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Chi-Square and Fisher's Exact Test Explained](https://www.youtube.com/watch?v=W_wqly6Fr-o) — پیشرفته
+
+- [Understanding Chi-Square and Fisher's Exact Tests](https://www.youtube.com/watch?v=p2c4C2D7ZZc) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 504 · 3  Two-Way Tables: Independence and Association](https://online.stat.psu.edu/stat504/Lesson03)
+- [STAT 504 · 4  Tests for Ordinal Data and Small Samples](https://online.stat.psu.edu/stat504/Lesson04)
+- [STAT 500 · 8  Chi-Square Test for Independence](https://online.stat.psu.edu/stat500/Lesson08)
+
 </div>

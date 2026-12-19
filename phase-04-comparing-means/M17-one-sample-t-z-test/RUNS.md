@@ -66,3 +66,22 @@ difference_ci=[0.078714, 7.921286]
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+values.csv 8 rows
+ value
+    47
+~~~
+
+## محاسبهٔ دستی با دادهٔ values.csv
+
+~~~text
+python3 python/hand_check.py
+left 4.69041575982343
+right 2.8284271247461903
+result 1.6583123951777
+~~~

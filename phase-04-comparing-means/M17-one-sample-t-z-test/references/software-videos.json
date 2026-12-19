@@ -1,0 +1,24 @@
+{
+  "module": "M17",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M17",
+      "software": null,
+      "title": "One Sample t-Test",
+      "url": "https://www.youtube.com/watch?v=4bQDWG1kfwA",
+      "level": "متوسط",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M17",
+      "software": null,
+      "title": "One Sample and Paired Sample t Test Tutorial",
+      "url": "https://www.youtube.com/watch?v=TCqVAtlFhN8",
+      "level": "متوسط",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

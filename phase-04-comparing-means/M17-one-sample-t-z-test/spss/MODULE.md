@@ -2,6 +2,8 @@
 
 # M17 در SPSS
 
+[نیاز به تأیید با نرم‌افزار]
+
 [فایل Syntax](M17_workshop.sps) را در نشست تازه اجرا کنید و جدول One-Sample Test را با بخش خلاصه مقایسه کنید. Test Value=۵۰ است. t دوطرفه و z با σ معلوم در دو بخش جدا هستند. [راهنمای مرحله‌ای](../software-workshop.md#spss)
 
 <details>

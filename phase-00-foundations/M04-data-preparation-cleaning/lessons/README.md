@@ -501,4 +501,52 @@ pid  n_tests  mean_ldl
 
 [فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
 
+## محاسبه با دادهٔ کارگاه
+
+در پروندهٔ نخست، خوانش بعدی LDL چه تغییری نسبت به قبلی دارد؟
+
+[جدول کارگاه](../data/M04_labs.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | LDL سطر دوم | 120 |
+| right | LDL سطر نخست | 163 |
+
+عدد دوم را از عدد اول کم کنید. در سطر result، تغییر ثبت‌شده برای همان شناسه را می‌خوانید.
+
+`120 − (163) ≈ -43`
+
+پیش از تفریق شناسه و تاریخ را مقایسه کنید. تفاوت دو خوانش در روزهای متفاوت دلیل حذف به عنوان تکرار نیست.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+آیا شمار نقطه‌های روی صفحه با شمار بیماران برابر است؟
+
+![دو آزمایش در هر رکورد](../figures/read_data.png)
+
+**شکل ۱. دو آزمایش در هر رکورد.** هر سطر دارای هر دو سنجه یک نقطه می‌سازد. سطرهای هم‌مقدار روی هم می‌افتند و آزمایش تکراری یک بیمار هم می‌تواند نقطهٔ دیگری بسازد. پیش از حذف تکرار، شناسه و تاریخ نمونه‌گیری را کنار هم بگذارید.
+
+[دادهٔ ساختگی](../data/M04_labs.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Missing Value Treatment in Excel | Data Cleaning Using Excel Ep 6 | IvyProSchool](https://www.youtube.com/watch?v=MNfrsuDsdNc) — مقدماتی
+
+- [Data Cleaning with Excel | Excel for Freshers | Excel Tutorial for Beginners | IvyProSchool](https://www.youtube.com/watch?v=lLM7q8cKl_I) — متوسط
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 500 · 1  Collecting and Summarizing Data](https://online.stat.psu.edu/stat500/Lesson01)
+- [STAT 200 · 1  Collecting Data](https://online.stat.psu.edu/stat200/Lesson01)
+- [STAT 509 · 5  Missing Data and Intent-to-Treat](https://online.stat.psu.edu/stat509/Lesson05)
+
 </div>

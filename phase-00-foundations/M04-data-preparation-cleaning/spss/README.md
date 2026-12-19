@@ -2,6 +2,8 @@
 
 # M04 در SPSS — Identify Duplicates، Recode، Date Wizard، Merge و Aggregate
 
+[نیاز به تأیید با نرم‌افزار]
+
 [← ماژول M04](../README.md) | [صفحهٔ مسیر SPSS](../../../tracks/spss.md)
 
 **فایل:** [`M04_solutions.sps`](M04_solutions.sps). کل پروتکل P1 تا P11. خط `CD` را تغییر دهید.

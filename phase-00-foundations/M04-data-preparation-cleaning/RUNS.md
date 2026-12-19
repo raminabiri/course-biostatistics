@@ -171,3 +171,22 @@ unmatched lab pids: [3, 99]
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M04_labs.csv 83 rows
+ pid  test_date   ldl  hdl
+   1 2025-04-15 163.0 46.0
+~~~
+
+## محاسبهٔ دستی با دادهٔ M04_labs.csv
+
+~~~text
+python3 python/hand_check.py
+left 120.0
+right 163.0
+result -43.0
+~~~

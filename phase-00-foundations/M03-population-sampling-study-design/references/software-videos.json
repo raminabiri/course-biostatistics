@@ -1,0 +1,24 @@
+{
+  "module": "M03",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M03",
+      "software": null,
+      "title": "Techniques for random sampling and avoiding bias | Study design | AP Statistics | Khan Academy",
+      "url": "https://www.youtube.com/watch?v=PdXDLNNXPik",
+      "level": "مقدماتی",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M03",
+      "software": null,
+      "title": "Sampling: Simple Random, Convenience, systematic, cluster, stratified - Statistics Help",
+      "url": "https://www.youtube.com/watch?v=be9e-Q-jC-0",
+      "level": "متوسط",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

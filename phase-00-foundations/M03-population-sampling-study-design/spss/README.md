@@ -2,6 +2,8 @@
 
 # M03 در SPSS — انتخاب نمونه، Rank Cases و تصادفی‌سازی
 
+[نیاز به تأیید با نرم‌افزار]
+
 [← ماژول M03](../README.md) | [صفحهٔ مسیر SPSS](../../../tracks/spss.md)
 
 **فایل:** [`M03_solutions.sps`](M03_solutions.sps). خط `CD` را به مسیر پوشهٔ `data` تغییر دهید.

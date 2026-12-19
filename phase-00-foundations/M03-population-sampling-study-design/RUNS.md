@@ -152,3 +152,22 @@ STR  mean=27.40 sd=5.24
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M03_frame.csv 600 rows
+ id  district  block  sex  age  smoker  sbp  htn  visit_order        u
+  1         1      1    2   80       0  152    1           71 0.961643
+~~~
+
+## محاسبهٔ دستی با دادهٔ M03_frame.csv
+
+~~~text
+python3 python/hand_check.py
+left 200
+right 600
+result 0.3333333333333333
+~~~

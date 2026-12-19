@@ -78,3 +78,61 @@ left 0.9
 right 0.95
 result -0.04999999999999993
 ~~~
+
+## بازسازی فرمول‌ها از سطرهای کارگاه
+
+~~~text
+Rscript --vanilla r/strata_check.R
+, , stratum = easy
+
+
+group  1  0
+    A 90 10
+    B 19  1
+
+, , stratum = hard
+
+
+group  1  0
+    A  8 12
+    B 45 55
+
+
+group  1  0
+    A 98 22
+    B 64 56
+[1] 3.897727
+
+	Mantel-Haenszel chi-squared test without continuity correction
+
+data:  tab
+Mantel-Haenszel X-squared = 0.50105, df = 1, p-value = 0.479
+alternative hypothesis: true common odds ratio is not equal to 1
+95 percent confidence interval:
+ 0.3021513 1.7445424
+sample estimates:
+common odds ratio
+        0.7260274
+
+           stratum
+                  easy        hard
+  odds       0.4736842  0.81481481
+  expected  90.8333333  8.83333333
+  variance   1.3993931  4.14449113
+  residual  -0.8333333 -0.83333333
+  ad         0.7500000  3.66666667
+  bc         1.5833333  4.50000000
+  fitted    90.4274262  7.54012734
+  component  0.1589299  0.05355041
+       bd         p
+0.2124803 0.6448303
+  easy hard
+A 0.90 0.40
+B 0.95 0.45
+   A    B
+0.65 0.70
+ easy  hard
+-0.05 -0.05
+        A         B
+0.8166667 0.5333333
+~~~

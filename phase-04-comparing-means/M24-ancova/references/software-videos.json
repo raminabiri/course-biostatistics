@@ -1,0 +1,24 @@
+{
+  "module": "M24",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M24",
+      "software": null,
+      "title": "Statistics 101: ANCOVA, An Introduction",
+      "url": "https://www.youtube.com/watch?v=0e8BI2u6DU0",
+      "level": "متوسط",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M24",
+      "software": null,
+      "title": "Statistics 101: ANOVA vs. ANCOVA",
+      "url": "https://www.youtube.com/watch?v=p7fU02WRQ7Y",
+      "level": "متوسط",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

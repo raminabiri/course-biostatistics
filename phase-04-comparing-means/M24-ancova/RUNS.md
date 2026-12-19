@@ -96,3 +96,22 @@ L3: difference and CI 1.4428571428571428 (np.float64(-0.6759022481861068), np.fl
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+change.csv 12 rows
+ a  baseline  change
+ 0      20.0    -0.2
+~~~
+
+## محاسبهٔ دستی با دادهٔ change.csv
+
+~~~text
+python3 python/hand_check.py
+left 20.0
+right -0.2
+result 19.8
+~~~

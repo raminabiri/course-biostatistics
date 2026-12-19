@@ -62,3 +62,12 @@ common          Q         I2       tau2     random         SE
 2  4.040036  7.959964
 source rows 3
 ~~~
+
+## محاسبهٔ دستی با دادهٔ M68_L1.csv
+
+~~~text
+python3 python/hand_check.py
+left 6
+right 1
+result 5
+~~~

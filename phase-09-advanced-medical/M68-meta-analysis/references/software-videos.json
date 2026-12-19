@@ -1,0 +1,24 @@
+{
+  "module": "M68",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M68",
+      "software": null,
+      "title": "NCCMT - URE - Forest Plots - Understanding a Meta-Analysis in 5 Minutes or Less",
+      "url": "https://www.youtube.com/watch?v=GWLnlGN3P0M",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M68",
+      "software": null,
+      "title": "How to Interpret a Forest Plot in a Meta-Analysis",
+      "url": "https://www.youtube.com/watch?v=VK4KBPlG54Q",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

@@ -56,4 +56,46 @@
 
 [درس پیش](../../../phase-09-advanced-medical/M67-clinical-trials/lessons/README.md) · [درس بعد](../../../phase-09-advanced-medical/M69-complex-survey/lessons/README.md)
 
+[به دیگری توضیح بده](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [NCCMT - URE - Forest Plots - Understanding a Meta-Analysis in 5 Minutes or Less](https://www.youtube.com/watch?v=GWLnlGN3P0M) — پیشرفته
+
+- [How to Interpret a Forest Plot in a Meta-Analysis](https://www.youtube.com/watch?v=VK4KBPlG54Q) — پیشرفته
+
+</details>
+
+## محاسبه با دادهٔ کارگاه
+
+برآورد خام آخرین مطالعه چقدر با نخستین مطالعه فرق دارد؟
+
+[جدول کارگاه](../data/M68_L1.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | برآورد مطالعهٔ آخر | 6 |
+| right | برآورد مطالعهٔ نخست | 1 |
+
+عدد دوم را از عدد اول کم کنید. در سطر result، فاصلهٔ دو برآورد روی مقیاس اثر را می‌خوانید.
+
+`6 − (1) ≈ 5`
+
+این اختلاف شاخص ناهمگونی کل نیست. برای قضاوت باید دقت مطالعه‌ها و جای بقیهٔ برآوردها را هم لحاظ کنید.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 501 · 13  Weighted Least Squares & Logistic Regressions](https://online.stat.psu.edu/stat501/Lesson13)
+- [STAT 500 · 5  Confidence Intervals](https://online.stat.psu.edu/stat500/Lesson05)
+- [STAT 509 · 6  Objectives, Endpoints, and Estimation](https://online.stat.psu.edu/stat509/Lesson06)
+
+راهنمای تکمیلی [Chapter 10: Analysing data and undertaking meta-analyses | Cochrane](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10)
+
 </div>

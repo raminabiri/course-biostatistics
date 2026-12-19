@@ -1,0 +1,24 @@
+{
+  "module": "M40",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M40",
+      "software": null,
+      "title": "Maths Tutorial: Pearson's correlation coefficient (statistics)",
+      "url": "https://www.youtube.com/watch?v=372iaWfH-Dg",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M40",
+      "software": null,
+      "title": "Pearson's Correlation, Clearly Explained!!!",
+      "url": "https://www.youtube.com/watch?v=xZ_z8KWkhXE",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

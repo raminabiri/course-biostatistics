@@ -90,4 +90,52 @@ r بالا رابطهٔ علّی، توافق دو روش یا خطی بودن �
 
 [درس پیش](../../../phase-06-categorical/M39-epidemiologic-measures/lessons/README.md) · [درس بعد](../../../phase-07-correlation-agreement/M41-partial-other-coefficients/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+موقعیت افقی نخستین نقطه نسبت به مرکز ابر داده چگونه است؟
+
+[جدول کارگاه](../data/M40_practice.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | نشانگر افقی فرد نخست | 57 |
+| right | میانگین نشانگر افقی | 43.733333 |
+
+عدد دوم را از عدد اول کم کنید. در سطر result، انحراف افقی از مرکز را می‌خوانید.
+
+`57 − (43.733333) ≈ 13.266667`
+
+همین کار را برای محور عمودی تکرار کنید. انحراف‌های هم‌علامت در حاصل‌ضرب سهم مثبت و دو علامت مخالف سهم منفی می‌دهند.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+آیا جهت رابطه در هر رنگ شبیه جهت کل ابر نقطه‌هاست؟
+
+![رابطهٔ نشانگرها در هر گروه](../figures/read_data.png)
+
+**شکل ۱. رابطهٔ نشانگرها در هر گروه.** نخست هر رنگ را جداگانه از چپ به راست دنبال کنید. جابه‌جایی مرکز گروه‌ها می‌تواند ارتباطی در کل داده بسازد که درون گروه‌ها ضعیف است. همبستگی کل و درون گروه به پرسش‌های متفاوتی پاسخ می‌دهند.
+
+[دادهٔ ساختگی](../data/M40_practice.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Maths Tutorial: Pearson's correlation coefficient (statistics)](https://www.youtube.com/watch?v=372iaWfH-Dg) — پیشرفته
+
+- [Pearson's Correlation, Clearly Explained!!!](https://www.youtube.com/watch?v=xZ_z8KWkhXE) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 505 · 1  Measures of Central Tendency, Dispersion and Association](https://online.stat.psu.edu/stat505/Lesson01)
+- [STAT 501 · 1  Simple Linear Regression](https://online.stat.psu.edu/stat501/Lesson01)
+- [STAT 505 · 5  Sample Mean Vector and Sample Correlation and Related Inference Problems](https://online.stat.psu.edu/stat505/Lesson05)
+
 </div>

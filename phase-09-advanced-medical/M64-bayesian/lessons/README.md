@@ -71,4 +71,54 @@
 
 [درس پیش](../../../phase-09-advanced-medical/M63-bootstrap-permutation/lessons/README.md) · [درس بعد](../../../phase-09-advanced-medical/M65-mediation-moderation/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+فاصلهٔ شبکهٔ عددی در ابتدای فایل چگالی چیست؟
+
+[جدول کارگاه](../data/M64_densities.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | موقعیت دوم پارامتر | 0.01 |
+| right | موقعیت اول پارامتر | 0 |
+
+عدد دوم را از عدد اول کم کنید. در سطر result، عرض نخستین بازه را می‌خوانید.
+
+`0.01 − (0) ≈ 0.01`
+
+برای تقریب مساحت ذوزنقه، این عرض را در میانگین ارتفاع دو سر بازه ضرب کنید. جمع ارتفاع‌ها بدون توجه به عرض احتمال نمی‌دهد.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+چرا ارتفاع منحنی در یک نقطه احتمال آن نقطه نیست؟
+
+![چگالی پیشین و پسین](../figures/read_data.png)
+
+**شکل ۱. چگالی پیشین و پسین.** محور عمودی چگالی است. برای احتمال قرارگرفتن پارامتر در یک بازه به مساحت زیر منحنی نیاز دارید. روی همان بازه، تغییر مساحت پس از ورود داده را با پیشین مقایسه کنید.
+
+[دادهٔ ساختگی](../data/M64_densities.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Introduction to Bayesian statistics, part 1: The basic concepts](https://www.youtube.com/watch?v=0F0QoMCSKJ4) — پیشرفته
+
+- [17. Bayesian Statistics](https://www.youtube.com/watch?v=bFZ-0FH5hfs) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 414 · 4  Conditional Probability](https://online.stat.psu.edu/stat414/Lesson04)
+- [STAT 415 · 4  Maximum Likelihood Estimation (MLE) (Part I)](https://online.stat.psu.edu/stat415/Lesson04)
+- [STAT 500 · 2  Probability](https://online.stat.psu.edu/stat500/Lesson02)
+
+راهنمای تکمیلی [8.1.10. How can Bayesian methodology be used for reliability evaluation?](https://www.itl.nist.gov/div898/handbook/apr/section2/apr1a.htm)
+
 </div>

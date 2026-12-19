@@ -1,0 +1,24 @@
+{
+  "module": "M64",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M64",
+      "software": null,
+      "title": "Introduction to Bayesian statistics, part 1: The basic concepts",
+      "url": "https://www.youtube.com/watch?v=0F0QoMCSKJ4",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M64",
+      "software": null,
+      "title": "17. Bayesian Statistics",
+      "url": "https://www.youtube.com/watch?v=bFZ-0FH5hfs",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

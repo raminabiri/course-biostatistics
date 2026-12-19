@@ -70,3 +70,22 @@ null alternative        BF10   posterior
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M64_densities.csv 101 rows
+ probability  prior  posterior
+         0.0    0.0        0.0
+~~~
+
+## محاسبهٔ دستی با دادهٔ M64_densities.csv
+
+~~~text
+python3 python/hand_check.py
+left 0.01
+right 0.0
+result 0.01
+~~~

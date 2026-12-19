@@ -76,7 +76,7 @@ def check_results():
         print(program, "M81 max probability error", max(errors))
     notebook = json.loads((modules[81] / "report.ipynb").read_text())
     output = notebook["cells"][1]["outputs"][0]["text"]
-    assert math.isclose(float("".join(output).strip().split()[-1]), 1/3)
+    assert math.isclose(float("".join(output).splitlines()[0].split()[-1]), 1/3)
 
 
 def check_calc(directory):

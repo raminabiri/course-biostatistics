@@ -2,7 +2,11 @@
 
 # منابع M19
 
-عنوان و محتوای قابل مشاهده در صفحهٔ ناشر یا نمایهٔ فیلم با موضوع درس تطبیق داده شد. دسترسی پخش از شبکهٔ خواننده و اجرای مسیرهای تجاری جداگانه بررسی می‌شوند.
+فقط عنوان و توضیح دو فیلم تازه در صفحهٔ ناشر خوانده شد. [نیاز به بازبینی: دسترسی به صفحهٔ فیلم‌های قبلی کامل نبود.]
+
+- [NIST/SEMATECH، بخش 7.3.1.1، تعریف جفت، میانگین، انحراف معیار و آماره](https://www.itl.nist.gov/div898/handbook/prc/section3/prc311.htm)
+- [OpenStax، Introductory Statistics 2e، بخش 10.4، فرض‌ها و استنباط زوجی](https://openstax.org/books/introductory-statistics-2e/pages/10-4-matched-or-paired-samples)
+- [GraphPad، راهنمای آمار Prism، فصل آزمون t زوجی و جهت اختلاف](https://www.graphpad.com/guides/prism/latest/statistics/stat_how_to_ttest_paired.htm)
 
 ## درس 19.1
 

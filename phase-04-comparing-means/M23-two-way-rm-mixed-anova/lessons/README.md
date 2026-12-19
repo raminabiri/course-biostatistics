@@ -68,4 +68,52 @@
 
 [فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
 
+## محاسبه با دادهٔ کارگاه
+
+برای فرد نخست اختلاف دو وضعیت چگونه از نوبتی به نوبت دیگر عوض شد؟
+
+[جدول کارگاه](../data/condition-differences.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | اختلاف وضعیت‌ها در نوبت بعد | 6.4 |
+| right | اختلاف وضعیت‌ها در نوبت نخست | 4.5 |
+
+عدد دوم را از عدد اول کم کنید. در سطر result، تغییرِ اختلاف درون فرد را می‌خوانید.
+
+`6.4 − (4.5) ≈ 1.9`
+
+هر عدد ورودی خودش یک تفاضل است. تفریق دوباره پرسشی دربارهٔ وابستگی اثر وضعیت به زمان می‌سازد.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+اگر خطی افقی باشد آیا دو وضعیت برای آن فرد یکسان‌اند؟
+
+![تغییر تضاد دو وضعیت درون فرد](../figures/read_data.png)
+
+**شکل ۱. تغییر تضاد دو وضعیت درون فرد.** خط افقی یعنی فاصلهٔ دو وضعیت در زمان ثابت است. یکسان بودن دو وضعیت به قرارگرفتن خط روی صفر نیاز دارد. تفاوت این دو گزاره کمک می‌کند اثر اصلی را از برهم‌کنش جدا کنید.
+
+[دادهٔ ساختگی](../data/condition-differences.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Tutorial: Mixed and Repeated-Measures Factorial ANOVA](https://www.youtube.com/watch?v=0HdSZYlIuDc) — متوسط
+
+- [R Tutorial: Linear mixed-effects models part 1- Repeated measures ANOVA](https://www.youtube.com/watch?v=AWInLxpiZuA) — متوسط
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 502 · 11  Introduction to Repeated Measures](https://online.stat.psu.edu/stat502/Lesson11)
+- [STAT 502 · 5  Multi-Factor ANOVA](https://online.stat.psu.edu/stat502/Lesson05)
+- [STAT 505 · 9  Repeated Measures Analysis](https://online.stat.psu.edu/stat505/Lesson09)
+
 </div>

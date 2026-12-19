@@ -81,3 +81,22 @@ L3: F, degrees of freedom, P: (np.float64(3.348029045643155), 2, 20, np.float64(
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+condition-differences.csv 36 rows
+ id  time  condition_1_minus_0
+  1     0                  4.5
+~~~
+
+## محاسبهٔ دستی با دادهٔ condition-differences.csv
+
+~~~text
+python3 python/hand_check.py
+left 6.4
+right 4.5
+result 1.9000000000000004
+~~~

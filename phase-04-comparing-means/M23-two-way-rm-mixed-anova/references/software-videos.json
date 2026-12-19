@@ -1,0 +1,24 @@
+{
+  "module": "M23",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M23",
+      "software": null,
+      "title": "Tutorial: Mixed and Repeated-Measures Factorial ANOVA",
+      "url": "https://www.youtube.com/watch?v=0HdSZYlIuDc",
+      "level": "متوسط",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M23",
+      "software": "R",
+      "title": "R Tutorial: Linear mixed-effects models part 1- Repeated measures ANOVA",
+      "url": "https://www.youtube.com/watch?v=AWInLxpiZuA",
+      "level": "متوسط",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

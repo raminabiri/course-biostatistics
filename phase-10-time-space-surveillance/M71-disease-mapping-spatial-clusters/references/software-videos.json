@@ -1,0 +1,24 @@
+{
+  "module": "M71",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M71",
+      "software": null,
+      "title": "#1 Spatial epidemiology | disease mapping temporal technique identification | managing outbreak qgis",
+      "url": "https://www.youtube.com/watch?v=Oa9y_MD31lw",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M71",
+      "software": "R",
+      "title": "R Lesson - spatial epidemiology using R",
+      "url": "https://www.youtube.com/watch?v=Fx3YaQCBvyY",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

@@ -54,3 +54,22 @@ area sir   smooth
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M71_L1.csv 4 rows
+area  x  observed  expected
+   A  1        10        10
+~~~
+
+## محاسبهٔ دستی با دادهٔ M71_L1.csv
+
+~~~text
+python3 python/hand_check.py
+left 5
+right 1
+result 5.0
+~~~

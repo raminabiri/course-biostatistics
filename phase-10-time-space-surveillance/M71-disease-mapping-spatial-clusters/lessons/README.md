@@ -46,4 +46,54 @@
 
 [درس پیش](../../../phase-10-time-space-surveillance/M70-time-series/lessons/README.md) · [درس بعد](../../../phase-10-time-space-surveillance/M72-spatial-regression-spatiotemporal/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+در منطقهٔ آخر شمار ثبت‌شده چند برابر انتظار است؟
+
+[جدول کارگاه](../data/M71_L1.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | شمار ثبت‌شده | 5 |
+| right | شمار مورد انتظار | 1 |
+
+عدد اول را بر عدد دوم تقسیم کنید. در سطر result، نسبت استانداردشدهٔ منطقهٔ آخر را می‌خوانید.
+
+`5 ÷ (1) ≈ 5`
+
+مخرج را همراه این عدد بنویسید. در منطقهٔ کم‌جمعیت برآورد می‌تواند به رخداد تازه حساس باشد.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+چرا بیشترین شمار ثبت‌شده لزوماً بیشترین نسبت را نمی‌دهد؟
+
+![شمار ثبت‌شده و مورد انتظار در منطقه‌ها](../figures/read_data.png)
+
+**شکل ۱. شمار ثبت‌شده و مورد انتظار در منطقه‌ها.** هر ستون ثبت‌شده را با انتظار همان منطقه بسنجید. وقتی انتظار کوچک است، یک رخداد تازه نسبت را زیاد جابه‌جا می‌کند. پیش از اولویت‌بندی منطقه‌ها به دقت برآورد هم توجه کنید.
+
+[دادهٔ ساختگی](../data/M71_L1.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [#1 Spatial epidemiology | disease mapping temporal technique identification | managing outbreak qgis](https://www.youtube.com/watch?v=Oa9y_MD31lw) — پیشرفته
+
+- [R Lesson - spatial epidemiology using R](https://www.youtube.com/watch?v=Fx3YaQCBvyY) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 507 · 2  Public Health Surveillance](https://online.stat.psu.edu/stat507/Lesson02)
+- [STAT 507 · 4  Comparing Groups In Terms of Disease Occurrence and Frequency](https://online.stat.psu.edu/stat507/Lesson04)
+- [STAT 504 · 9  Poisson Regression](https://online.stat.psu.edu/stat504/Lesson09)
+
+راهنمای تکمیلی [15  Measures of Spatial Autocorrelation – Spatial Data Science](https://r-spatial.org/book/15-Measures.html)
+
 </div>

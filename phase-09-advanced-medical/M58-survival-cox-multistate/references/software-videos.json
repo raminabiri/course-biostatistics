@@ -1,0 +1,24 @@
+{
+  "module": "M58",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M58",
+      "software": null,
+      "title": "Cox Regression [Cox Proportional Hazards Survival Regression]",
+      "url": "https://www.youtube.com/watch?v=DpZoRqqDgXA",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M58",
+      "software": null,
+      "title": "Cox Regression Guide | Cox Proportional Hazards Model | Survival Analysis | Dr. Vu Duy Kien",
+      "url": "https://www.youtube.com/watch?v=cKeIyOxBpqo",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

@@ -133,4 +133,54 @@
 
 [درس پیش](../../../phase-09-advanced-medical/M57-survival-km-logrank/lessons/README.md) · [درس بعد](../../../phase-09-advanced-medical/M59-competing-risks/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+اگر پیگیری همه هم‌زمان شروع شده باشد، درست بعد از زمان سطر دوم چند نفر می‌مانند؟
+
+[جدول کارگاه](../data/M58_cox.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | افراد در معرض خطر درست پیش از زمان انتخابی | 9 |
+| right | افرادی که در همان زمان پیگیری‌شان پایان یافت | 2 |
+
+عدد دوم را از عدد اول کم کنید. در سطر result، شمار افراد با زمان پیگیری طولانی‌تر را می‌خوانید.
+
+`9 − (2) ≈ 7`
+
+در پایان این زمان هم رخداد و هم سانسور افراد را از مجموعهٔ بعد خارج می‌کند. در مخرج رخداد جاری، ابتدا مجموعهٔ پیش از زمان را می‌خوانیم.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+در لحظهٔ وقوع یک رخداد چه کسانی برای مقایسه در معرض خطرند؟
+
+![مدت پیگیری هر فرد](../figures/read_data.png)
+
+**شکل ۱. مدت پیگیری هر فرد.** هر خط تا پایان پیگیری آن فرد ادامه دارد. نقطهٔ نارنجی رخداد و نقطهٔ سبزآبی سانسور است. با فرض شروع مشترک، درست پیش از زمان رخداد خط‌هایی را بشمارید که هنوز پایان نیافته‌اند.
+
+[دادهٔ ساختگی](../data/M58_cox.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Cox Regression (Cox Proportional Hazards Survival Regression)](https://www.youtube.com/watch?v=DpZoRqqDgXA) — پیشرفته
+
+- [Cox Regression Guide | Cox Proportional Hazards Model | Survival Analysis | Dr. Vu Duy Kien](https://www.youtube.com/watch?v=cKeIyOxBpqo) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 507 · 6  Cohort Studies](https://online.stat.psu.edu/stat507/Lesson06)
+- [STAT 501 · 5  Multiple Linear Regression](https://online.stat.psu.edu/stat501/Lesson05)
+- [STAT 509 · 6  Objectives, Endpoints, and Estimation](https://online.stat.psu.edu/stat509/Lesson06)
+
+راهنمای تکمیلی [8.1.6.7. Proportional hazards model](https://www.itl.nist.gov/div898/handbook/apr/section1/apr167.htm)
+
 </div>

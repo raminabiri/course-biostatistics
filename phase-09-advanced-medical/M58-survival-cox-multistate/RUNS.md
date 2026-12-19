@@ -117,3 +117,22 @@ stable followup exit
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M58_cox.csv 10 rows
+ id group  time  event
+  1     A     1      1
+~~~
+
+## محاسبهٔ دستی با دادهٔ M58_cox.csv
+
+~~~text
+python3 python/hand_check.py
+left 9
+right 2
+result 7
+~~~

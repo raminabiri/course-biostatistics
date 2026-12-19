@@ -50,4 +50,54 @@
 
 [درس پیش](../../../phase-11-specialized/M78-discriminant-multivariate/lessons/README.md) · [درس بعد](../../../phase-11-specialized/M80-microbiome/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+روی محور افقی آتشفشانی فاصلهٔ جهت‌دار ژن نخست از دوم چقدر است؟
+
+[جدول کارگاه](../data/M79_L1.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | تغییر لگاریتمی ژن نخست | 1 |
+| right | تغییر لگاریتمی ژن دوم | -1 |
+
+عدد دوم را از عدد اول کم کنید. در سطر result، تفاوت روی مقیاس لگاریتمی را می‌خوانید.
+
+`1 − (-1) ≈ 2`
+
+فاصلهٔ افقی هیچ اطلاعاتی دربارهٔ خطای استاندارد نمی‌دهد. برای داوری دربارهٔ شواهد به مدل شمار و روش تعدیل نیاز داریم.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+آیا بالاترین نقطه بیشترین تغییر بیان را هم دارد؟
+
+![نمودار آتشفشانی بیان ژن](../figures/read_data.png)
+
+**شکل ۱. نمودار آتشفشانی بیان ژن.** ارتفاع از احتمال خام می‌آید و فاصلهٔ افقی از صفر بزرگی تغییر را نشان می‌دهد. برای گزینش ژن‌ها باید خطای آزمون‌های متعدد را هم در نظر بگیرید. این تصویر با احتمال تعدیل‌شده رسم نشده است.
+
+[دادهٔ ساختگی](../data/M79_L1.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Volcano plots with ggplot2 for differential gene expression | Beginner-friendly R](https://www.youtube.com/watch?v=sIRnaKo1aKE) — پیشرفته
+
+- [Volcano plot in R - (Bioinformatics - Answers S12)](https://www.youtube.com/watch?v=z2EjEbCkDP8) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 504 · 9  Poisson Regression](https://online.stat.psu.edu/stat504/Lesson09)
+- [STAT 100 · 11  Significance Testing Caveats & Ethics of Experiments](https://online.stat.psu.edu/stat100/Lesson11)
+- [STAT 200 · 6  Hypothesis Testing, Part 2](https://online.stat.psu.edu/stat200/Lesson06)
+
+راهنمای تکمیلی [Analyzing RNA-seq data with DESeq2](https://bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html)
+
 </div>

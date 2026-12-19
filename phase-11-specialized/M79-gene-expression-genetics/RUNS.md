@@ -50,3 +50,22 @@
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M79_L1.csv 4 rows
+gene  log2fc     p
+   A     1.0 0.001
+~~~
+
+## محاسبهٔ دستی با دادهٔ M79_L1.csv
+
+~~~text
+python3 python/hand_check.py
+left 1.0
+right -1.0
+result 2.0
+~~~

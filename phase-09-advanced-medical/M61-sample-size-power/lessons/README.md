@@ -102,4 +102,44 @@
 
 [درس پیش](../../../phase-09-advanced-medical/M60-diagnostic-accuracy-roc/lessons/README.md) · [درس بعد](../../../phase-09-advanced-medical/M62-missing-data-imputation/lessons/README.md)
 
+[به دیگری توضیح بده](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [How To Calculate Sample Size Using Power Analysis](https://www.youtube.com/watch?v=PnWBh-mOrpM) — پیشرفته
+
+- [G*Power Sample Size Calculations: 5 Min Demo](https://www.youtube.com/watch?v=veaEDIM13Ks) — پیشرفته
+
+</details>
+
+## محاسبه با دادهٔ کارگاه
+
+تفاوت هدف در سناریوی نخست چه کسری از انحراف معیار است؟
+
+[جدول کارگاه](../data/M61_design.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | تفاوت هدف | 5 |
+| right | انحراف معیار مفروض | 10 |
+
+عدد اول را بر عدد دوم تقسیم کنید. در سطر result، تفاوت استانداردشده برای طراحی را می‌خوانید.
+
+`5 ÷ (10) ≈ 0.5`
+
+اگر تفاوت هدف ثابت بماند ولی پراکندگی بیشتر شود، تفاوت استانداردشده کوچک‌تر می‌شود و به نمونهٔ بزرگ‌تری نیاز داریم.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 509 · 8  Sample Size and Power](https://online.stat.psu.edu/stat509/Lesson08)
+- [STAT 509 · 9  Sample Size and Power - Part II](https://online.stat.psu.edu/stat509/Lesson09)
+- [STAT 507 · 10  Power and Sample Size Considerations](https://online.stat.psu.edu/stat507/Lesson10)
+
 </div>

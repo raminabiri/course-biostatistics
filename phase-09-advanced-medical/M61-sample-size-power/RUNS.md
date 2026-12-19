@@ -98,3 +98,12 @@ events       total equivalence
 3 175
 source rows 2
 ~~~
+
+## محاسبهٔ دستی با دادهٔ M61_design.csv
+
+~~~text
+python3 python/hand_check.py
+left 5
+right 10
+result 0.5
+~~~

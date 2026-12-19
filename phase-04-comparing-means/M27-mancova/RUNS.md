@@ -81,3 +81,22 @@ Coefficients of A:x: [ 0.03571429 -0.39285714]
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+practice.csv 32 rows
+ a  b  replicate  baseline    y    z   y0   z0
+ 0  0          0        22 39.9 22.0 40.4 22.2
+~~~
+
+## محاسبهٔ دستی با دادهٔ practice.csv
+
+~~~text
+python3 python/hand_check.py
+left 27.0
+right 25.0
+result 2.0
+~~~

@@ -50,3 +50,22 @@ boundary canonical   inertia
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M78_L1.csv 6 rows
+group  score
+    A      1
+~~~
+
+## محاسبهٔ دستی با دادهٔ M78_L1.csv
+
+~~~text
+python3 python/hand_check.py
+left 6.0
+right 2.0
+result 4.0
+~~~

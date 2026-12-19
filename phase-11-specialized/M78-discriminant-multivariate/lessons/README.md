@@ -34,4 +34,52 @@
 
 [درس پیش](../../../phase-11-specialized/M77-cluster-heatmap/lessons/README.md) · [درس بعد](../../../phase-11-specialized/M79-gene-expression-genetics/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+مرکز امتیاز در گروه دوم نسبت به نخستین چقدر جابه‌جا شده است؟
+
+[جدول کارگاه](../data/M78_L1.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | میانگین گروه دوم به ترتیب نام | 6 |
+| right | میانگین گروه نخست | 2 |
+
+عدد دوم را از عدد اول کم کنید. در سطر result، فاصلهٔ جهت‌دار دو مرکز را می‌خوانید.
+
+`6 − (2) ≈ 4`
+
+برای تشخیص گروه فرد تازه، پراکندگی درون گروه و فراوانی پیشین گروه‌ها هم اهمیت دارد.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+آیا جدایی امتیازهای همین افراد دقت طبقه‌بندی در آینده را نشان می‌دهد؟
+
+![امتیاز افراد به تفکیک گروه](../figures/read_data.png)
+
+**شکل ۱. امتیاز افراد به تفکیک گروه.** اگر مرز تصمیم را با همین افراد انتخاب کنیم، خطای روی همین داده خوش‌بینانه است. برای سنجش تعمیم، مرز را بدون دیدن برچسب‌های مجموعهٔ آزمون تعیین کنید.
+
+[دادهٔ ساختگی](../data/M78_L1.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [StatQuest: Linear Discriminant Analysis (LDA) clearly explained.](https://www.youtube.com/watch?v=azXCzI57Yfc) — پیشرفته
+
+- [Lec 28: Linear Discriminant Analysis (LDA) (Part I)](https://www.youtube.com/watch?v=LNL4G87DpI0) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 505 · 10  Discriminant Analysis](https://online.stat.psu.edu/stat505/Lesson10)
+- [STAT 505 · 4  Multivariate Normal Distribution](https://online.stat.psu.edu/stat505/Lesson04)
+- [STAT 505 · 6  Multivariate Conditional Distribution and Partial Correlation](https://online.stat.psu.edu/stat505/Lesson06)
+
 </div>

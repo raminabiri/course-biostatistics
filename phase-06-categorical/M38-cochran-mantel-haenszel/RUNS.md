@@ -59,3 +59,22 @@ L3: 0.21248031463912445 0.6448302660689645
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M38_practice.csv 240 rows
+ id stratum group  success
+  1    easy     A        1
+~~~
+
+## محاسبهٔ دستی با دادهٔ M38_practice.csv
+
+~~~text
+python3 python/hand_check.py
+left 0.9
+right 0.95
+result -0.04999999999999993
+~~~

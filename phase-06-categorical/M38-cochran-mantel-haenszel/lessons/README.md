@@ -90,4 +90,52 @@ CMH کلاسیک دربارهٔ نبود ارتباط در طبقه‌ها سؤ�
 
 [درس پیش](../../../phase-06-categorical/M37-mcnemar-cochran-q/lessons/README.md) · [درس بعد](../../../phase-06-categorical/M39-epidemiologic-measures/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+در لایهٔ آسان، سهم موفقیت دو گروه چقدر فرق دارد؟
+
+[جدول کارگاه](../data/M38_practice.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | سهم موفقیت در A | 0.9 |
+| right | سهم موفقیت در B | 0.95 |
+
+عدد دوم را از عدد اول کم کنید. در سطر result، اختلاف در لایهٔ آسان را می‌خوانید.
+
+`0.9 − (0.95) ≈ -0.05`
+
+با رفتن به لایهٔ دشوار ببینید جهت مقایسه عوض می‌شود یا خیر. اختلاف سهم‌ها را با نسبت شانس مشترک اشتباه نگیرید.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+اگر ترکیب لایه‌ها در گروه‌ها یکسان نباشد چرا جمع کردن همهٔ سطرها خطر دارد؟
+
+![مقایسهٔ موفقیت درون لایه‌ها](../figures/read_data.png)
+
+**شکل ۱. مقایسهٔ موفقیت درون لایه‌ها.** در هر دسته ارتفاع دو رنگ را با هم بسنجید. سهم بیشتر از یک لایهٔ آسان می‌تواند میانگین کل گروه را بالا ببرد. پیش از ارائهٔ یک برآورد مشترک، جهت و بزرگی ارتباط در لایه‌ها را بررسی کنید.
+
+[دادهٔ ساختگی](../data/M38_practice.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [How to Run a Mantel-Haenszel Chi-Square Test in SPSS: Confounding or Stratified Analysis](https://www.youtube.com/watch?v=ZNxNUvMzKUo) — پیشرفته
+
+- [Analisis stratifikasi (Cochran mantel haenszel test) :  Konsep dan Tutorial](https://www.youtube.com/watch?v=yVLx1akNFmk) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 504 · 5  Three-Way Tables: Types of Independence](https://online.stat.psu.edu/stat504/Lesson05)
+- [STAT 504 · 3  Two-Way Tables: Independence and Association](https://online.stat.psu.edu/stat504/Lesson03)
+- [STAT 507 · 8  Bias, Confounding, Random Error, & Effect Modification](https://online.stat.psu.edu/stat507/Lesson08)
+
 </div>

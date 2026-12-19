@@ -96,4 +96,46 @@ Passing–Bablok از شیب میان جفت نقطه‌ها استفاده می
 
 [درس پیش](../../../phase-07-correlation-agreement/M42-kappa-agreement/lessons/README.md) · [درس بعد](../../../phase-07-correlation-agreement/M44-reliability-irt/lessons/README.md)
 
+[به دیگری توضیح بده](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [How to Use SPSS-Bland-Altman Plot](https://www.youtube.com/watch?v=vo7oQ_8OOhk) — پیشرفته
+
+- [10a Method comparsion and Bland-Altman plots](https://www.youtube.com/watch?v=PbSrSupnZFQ) — پیشرفته
+
+</details>
+
+## محاسبه با دادهٔ کارگاه
+
+ارتفاع نخستین نقطه در نمودار اختلاف کجاست؟
+
+[جدول کارگاه](../data/M43_methods.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | خوانش B | 44.2 |
+| right | خوانش A | 40 |
+
+عدد دوم را از عدد اول کم کنید. در سطر result، اختلاف روش‌ها در نخستین سطر را می‌خوانید.
+
+`44.2 − (40) ≈ 4.2`
+
+مختصات افقی از میانگین همین دو خوانش می‌آید. برعکس کردن ترتیب تفریق ارتفاع را قرینه می‌کند و موقعیت افقی را ثابت نگه می‌دارد.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 505 · 1  Measures of Central Tendency, Dispersion and Association](https://online.stat.psu.edu/stat505/Lesson01)
+- [STAT 502 · 6  Random Effects and Introduction to Mixed Models](https://online.stat.psu.edu/stat502/Lesson06)
+- [STAT 501 · 1  Simple Linear Regression](https://online.stat.psu.edu/stat501/Lesson01)
+
+راهنمای تکمیلی [GraphPad Prism 11 Statistics Guide - How to: Bland-Altman plot](https://www.graphpad.com/guides/prism/latest/statistics/stat_bland_altman.htm)
+
 </div>

@@ -66,3 +66,12 @@ B-A 8.343333333333334
 B-A 12.307426793674399
 source rows 24
 ~~~
+
+## محاسبهٔ دستی با دادهٔ M43_methods.csv
+
+~~~text
+python3 python/hand_check.py
+left 44.2
+right 40
+result 4.200000000000003
+~~~

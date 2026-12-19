@@ -1,0 +1,24 @@
+{
+  "module": "M21",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M21",
+      "software": null,
+      "title": "Introduction to Two Way ANOVA (Factorial Analysis)",
+      "url": "https://www.youtube.com/watch?v=lZFmFuZGQTk",
+      "level": "متوسط",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M21",
+      "software": null,
+      "title": "How to Calculate a Two Way ANOVA (factorial analysis)",
+      "url": "https://www.youtube.com/watch?v=cNIIn9bConY",
+      "level": "متوسط",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

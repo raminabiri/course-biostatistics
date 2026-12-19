@@ -1,0 +1,24 @@
+{
+  "module": "M30",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M30",
+      "software": null,
+      "title": "Wilcoxon Signed-Rank Test",
+      "url": "https://www.youtube.com/watch?v=dkobjvhxTro",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M30",
+      "software": null,
+      "title": "How To... Perform a Wilcoxon Signed Rank Test (By Hand)",
+      "url": "https://www.youtube.com/watch?v=TqCg2tb4wJ0",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

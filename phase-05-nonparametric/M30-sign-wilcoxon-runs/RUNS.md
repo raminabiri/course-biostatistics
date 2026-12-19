@@ -68,3 +68,22 @@ L3: (14, 0.001926775076393118)
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+extended.csv 72 rows
+design  id  before  after
+paired   1      49   44.0
+~~~
+
+## محاسبهٔ دستی با دادهٔ extended.csv
+
+~~~text
+python3 python/hand_check.py
+left 52.0
+right 52
+result 0.0
+~~~

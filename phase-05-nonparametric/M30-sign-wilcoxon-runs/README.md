@@ -2,6 +2,8 @@
 
 # M30 — آزمون علامت، ویلکاکسون علامت‌دار و گردش‌ها
 
+اگر هنوز با «آزمون t زوجی» آشنا نیستید، نخست [M19](../../phase-04-comparing-means/M19-paired-t-test/lessons/README.md) را بخوانید.
+
 **[درس یکپارچه ←](lessons/README.md)**
 
 [۳۰ تمرین و مسئله](exercises/module.md) · [۳۰ پاسخ تشریحی](solutions/module.md) · [منابع و فیلم‌ها](references.md)
@@ -18,5 +20,7 @@
 </details>
 
 [داده‌ها و خروجی کارگاه‌ها](RUNS.md)
+
+[منشأ داده‌های کارگاه](data/SOURCES.md) · [درس یکپارچه](lessons/README.md)
 
 </div>

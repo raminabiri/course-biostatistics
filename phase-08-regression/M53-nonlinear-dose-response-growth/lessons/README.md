@@ -96,4 +96,52 @@
 
 [درس پیش](../../../phase-08-regression/M52-glm-count-loglinear/lessons/README.md) · [درس بعد](../../../phase-08-regression/M54-model-selection-validation/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+برای عبور از نخستین دوز به دوز بعد چه ضریبی لازم است؟
+
+[جدول کارگاه](../data/M53_curve.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | ورودی دوم | 0.5 |
+| right | ورودی نخست | 0.25 |
+
+عدد اول را بر عدد دوم تقسیم کنید. در سطر result، ضریب افزایش ورودی را می‌خوانید.
+
+`0.5 ÷ (0.25) ≈ 2`
+
+همین نسبت را بین دوزهای پیاپی بسنجید. برابری نسبت‌ها علت هم‌فاصلگی نقطه‌ها روی محور لگاریتمی است.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+چرا فاصلهٔ افقی یکسان لزوماً به افزایش عددی یکسان مربوط نیست؟
+
+![پاسخ در برابر ورودی با مقیاس لگاریتمی](../figures/read_data.png)
+
+**شکل ۱. پاسخ در برابر ورودی با مقیاس لگاریتمی.** در این مقیاس نسبت‌های برابر فاصلهٔ برابر دارند. ناحیهٔ تغییر تند پاسخ را پیدا کنید. برای ارزیابی حد پایین و بالای منحنی، پوشش داده در دو انتها را هم بررسی کنید.
+
+[دادهٔ ساختگی](../data/M53_curve.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Nonlinear regression - how to fit a dose-response curve in R](https://www.youtube.com/watch?v=6URLyya74QE) — پیشرفته
+
+- [Mastering Dose Response Curves: IC50 & Nonlinear Regression in Prism](https://www.youtube.com/watch?v=OE455L3kV_o) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 501 · 9  Data Transformations](https://online.stat.psu.edu/stat501/Lesson09)
+- [STAT 503 · 11  Response Surface Methods and Designs](https://online.stat.psu.edu/stat503/Lesson11)
+- [STAT 501 · 4  SLR Model Assumptions](https://online.stat.psu.edu/stat501/Lesson04)
+
 </div>

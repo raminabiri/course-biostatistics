@@ -105,3 +105,22 @@ Response at the initial midpoint: 50.0 30.0
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M53_curve.csv 7 rows
+ input  observed
+  0.25        14
+~~~
+
+## محاسبهٔ دستی با دادهٔ M53_curve.csv
+
+~~~text
+python3 python/hand_check.py
+left 0.5
+right 0.25
+result 2.0
+~~~

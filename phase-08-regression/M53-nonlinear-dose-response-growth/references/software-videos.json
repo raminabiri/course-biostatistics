@@ -1,0 +1,24 @@
+{
+  "module": "M53",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M53",
+      "software": "R",
+      "title": "Nonlinear regression - how to fit a dose-response curve in R",
+      "url": "https://www.youtube.com/watch?v=6URLyya74QE",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M53",
+      "software": "Prism",
+      "title": "Mastering Dose Response Curves: IC50 & Nonlinear Regression in Prism",
+      "url": "https://www.youtube.com/watch?v=OE455L3kV_o",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

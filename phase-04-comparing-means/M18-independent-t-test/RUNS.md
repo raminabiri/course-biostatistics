@@ -81,3 +81,12 @@ Iris-virginica      50  6.588  0.635880
 setosa - versicolor -0.9299999999999997 TtestResult(statistic=np.float64(-10.52098626754911), pvalue=np.float64(3.7467426139838634e-17), df=np.float64(86.53800179765497)) ConfidenceInterval(low=np.float64(-1.1057073727210804), high=np.float64(-0.7542926272789189))
 all species F_onewayResult(statistic=np.float64(119.26450218450468), pvalue=np.float64(1.6696691907693826e-31))
 ~~~
+
+## محاسبهٔ دستی با دادهٔ long.csv
+
+~~~text
+python3 python/hand_check.py
+left 54.0
+right 50.125
+result 3.875
+~~~

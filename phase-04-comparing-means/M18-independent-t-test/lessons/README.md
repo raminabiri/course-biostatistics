@@ -141,6 +141,48 @@ P بزرگ به‌تنهایی برابری دو گروه را ثابت نمی�
 
 [فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
 
+[به دیگری توضیح بده](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Two Sample t-test for Independent Groups | Statistics Tutorial #23| MarinStatsLectures](https://www.youtube.com/watch?v=mBiVCrW2vSU) — متوسط
+
+- [The Welch's test replaces the 2-sample t-test](https://www.youtube.com/watch?v=uy3R5YW6zTk) — متوسط
+
+</details>
+
+## محاسبه با دادهٔ کارگاه
+
+با ترتیب اعلام‌شده در آزمون ولچ کدام جهت مثبت است؟
+
+[جدول کارگاه](../data/long.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | میانگین A | 54 |
+| right | میانگین B | 50.125 |
+
+عدد دوم را از عدد اول کم کنید. در سطر result، تفاوت A منهای B را می‌خوانید.
+
+`54 − (50.125) ≈ 3.875`
+
+با تغییر جهت، علامت برمی‌گردد. طول بازهٔ دوطرفه ثابت می‌ماند اما ترتیب و علامت کران‌ها باید با هم بازنویسی شوند.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 200 · 9  Inference for Two Samples](https://online.stat.psu.edu/stat200/Lesson09)
+- [STAT 500 · 7  Comparing Two Population Parameters](https://online.stat.psu.edu/stat500/Lesson07)
+- [STAT 503 · 2  Simple Comparative Experiments](https://online.stat.psu.edu/stat503/Lesson02)
+
+راهنمای تکمیلی [NIST/SEMATECH 1.3.5.3، Welch](https://www.itl.nist.gov/div898/handbook/eda/section3/eda353.htm)
+
 </div>
 
 ## پروژهٔ زیستی با دادهٔ واقعی زنبق

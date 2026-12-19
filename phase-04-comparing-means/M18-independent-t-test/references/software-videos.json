@@ -1,0 +1,24 @@
+{
+  "module": "M18",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M18",
+      "software": null,
+      "title": "Two Sample t-test for Independent Groups | Statistics Tutorial #23| MarinStatsLectures",
+      "url": "https://www.youtube.com/watch?v=mBiVCrW2vSU",
+      "level": "متوسط",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M18",
+      "software": null,
+      "title": "The Welch's test replaces the 2-sample t-test",
+      "url": "https://www.youtube.com/watch?v=uy3R5YW6zTk",
+      "level": "متوسط",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

@@ -74,3 +74,33 @@ left 24
 right 40
 result 0.6
 ~~~
+
+## بازسازی فرمول‌ها از سطرهای کارگاه
+
+~~~text
+Rscript --vanilla r/ordinal_check.R
+    response
+dose  0  1  2
+   0 22  8 10
+   1 14 10 16
+   2  6 10 24
+          n      events           p    weighted         num         den
+120.0000000  50.0000000   0.4166667  80.0000000  14.0000000   4.4095855
+          z
+  3.1749016
+
+	Chi-squared Test for Trend in Proportions
+
+data:  a out of b ,
+ using scores: 0 1 2
+X-squared = 10.08, df = 1, p-value = 0.001499
+
+                                                  r    statistic            p
+0.000000e+00 1.000000e+00 2.000000e+00 3.507073e-01 1.463648e+01 1.303665e-04
+       total        agree     disagree         ties       usable        gamma
+7140.0000000 2356.0000000  876.0000000 3908.0000000 3232.0000000    0.4579208
+                                                  r    statistic            p
+0.000000e+00 1.000000e+00 5.000000e+00 3.358058e-01 1.341910e+01 2.490757e-04
+       total        agree     disagree         ties       usable        gamma
+7140.0000000 2356.0000000  876.0000000 3908.0000000 3232.0000000    0.4579208
+~~~

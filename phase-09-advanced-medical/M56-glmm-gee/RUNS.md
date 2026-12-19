@@ -117,3 +117,22 @@ IRR robust_se
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M56_binary.csv 48 rows
+ id group  time  completed
+A01     A     0          0
+~~~
+
+## محاسبهٔ دستی با دادهٔ M56_binary.csv
+
+~~~text
+python3 python/hand_check.py
+left 7
+right 16
+result 0.4375
+~~~

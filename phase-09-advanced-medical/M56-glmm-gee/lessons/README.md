@@ -102,4 +102,52 @@
 
 [درس پیش](../../../phase-09-advanced-medical/M55-linear-mixed-models/lessons/README.md) · [درس بعد](../../../phase-09-advanced-medical/M57-survival-km-logrank/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+در نخستین نوبت چه سهمی کار را تکمیل کرده‌اند؟
+
+[جدول کارگاه](../data/M56_binary.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | شمار تکمیل در نخستین زمان | 7 |
+| right | شمار افراد آن نوبت | 16 |
+
+عدد اول را بر عدد دوم تقسیم کنید. در سطر result، سهم کلی تکمیل در آغاز را می‌خوانید.
+
+`7 ÷ (16) ≈ 0.4375`
+
+این سهم گروه‌ها را با هم می‌بیند. در مقایسهٔ زمان‌ها باید حضور دوبارهٔ یک فرد و تغییر احتمالی ترکیب افراد را لحاظ کنید.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+آیا این خط مسیر احتمال یک فرد معین است؟
+
+![سهم تکمیل در گروه‌ها](../figures/read_data.png)
+
+**شکل ۱. سهم تکمیل در گروه‌ها.** هر نقطه سهم تکمیل در گروه و زمان مشخص است. برای پرسش جمعیتی چنین میانگینی مهم است. برای تغییر وابسته به ویژگی نهفتهٔ فرد، مدل شرطی و شناسهٔ هر فرد را در نظر بگیرید.
+
+[دادهٔ ساختگی](../data/M56_binary.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Generalized Linear Mixed Models (Vid 1)](https://www.youtube.com/watch?v=98mYx2Pa74k) — پیشرفته
+
+- [Generalized Linear Mixed Models: Part 1 (of 5)](https://www.youtube.com/watch?v=5bPjzK8xPls) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 502 · 6  Random Effects and Introduction to Mixed Models](https://online.stat.psu.edu/stat502/Lesson06)
+- [STAT 504 · 6  Binary Logistic Regression](https://online.stat.psu.edu/stat504/Lesson06)
+- [STAT 504 · 9  Poisson Regression](https://online.stat.psu.edu/stat504/Lesson09)
+
 </div>

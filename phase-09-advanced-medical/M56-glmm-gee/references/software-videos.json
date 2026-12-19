@@ -1,0 +1,24 @@
+{
+  "module": "M56",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M56",
+      "software": null,
+      "title": "Generalized Linear Mixed Models (Vid 1)",
+      "url": "https://www.youtube.com/watch?v=98mYx2Pa74k",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M56",
+      "software": null,
+      "title": "Generalized Linear Mixed Models: Part 1 (of 5)",
+      "url": "https://www.youtube.com/watch?v=5bPjzK8xPls",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

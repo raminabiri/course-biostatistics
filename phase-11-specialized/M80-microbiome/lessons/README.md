@@ -65,4 +65,54 @@ PCoA از ماتریس فاصله آغاز می‌کند و نمونه‌ها ر
 
 [درس پیش](../../../phase-11-specialized/M79-gene-expression-genetics/lessons/README.md) · [درس بعد](../../../phase-11-specialized/M81-prediction-ml/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+در نمونهٔ نخست چه سهمی به جزء نخست تعلق دارد؟
+
+[جدول کارگاه](../data/M80_L1.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | شمار جزء نخست | 2 |
+| right | مجموع اجزای همان نمونه | 8 |
+
+عدد اول را بر عدد دوم تقسیم کنید. در سطر result، فراوانی نسبی جزء نخست را می‌خوانید.
+
+`2 ÷ (8) ≈ 0.25`
+
+به جای مجموع ستون از مجموع سطر کمک گرفتیم. مجموع ستون مقایسه‌ای بین نمونه‌ها می‌سازد و پاسخ دیگری می‌دهد.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+از بزرگ‌تر شدن سهم یک جزء می‌توان افزایش شمار مطلق آن را فهمید؟
+
+![ترکیب نسبی نمونه‌ها](../figures/read_data.png)
+
+**شکل ۱. ترکیب نسبی نمونه‌ها.** هر ستون با تقسیم بر مجموع همان نمونه به ارتفاع یکسان می‌رسد. کم شدن اجزای دیگر هم می‌تواند سهم یک جزء را بالا ببرد. برای قضاوت دربارهٔ بار مطلق به سنجش جداگانه نیاز دارید.
+
+[دادهٔ ساختگی](../data/M80_L1.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Compositional Data Analysis Approaches to Improve Microbiome Studies: from Collection to Conclusions](https://www.youtube.com/watch?v=j1IbfQrT2Cs) — پیشرفته
+
+- [How to interpret results of Microbiome and metagenomics data](https://www.youtube.com/watch?v=BNZl8NmSLmQ) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 505 · 14  Cluster Analysis](https://online.stat.psu.edu/stat505/Lesson14)
+- [STAT 505 · 11  Principal Components Analysis (PCA)](https://online.stat.psu.edu/stat505/Lesson11)
+- [STAT 504 · 1  Introduction to Discrete Data](https://online.stat.psu.edu/stat504/Lesson01)
+
+راهنمای تکمیلی [Chapter 5 Microbiome data exploration | Introduction to multi-omics data analysis](https://microbiome.github.io/course_2022_FindingPheno/microbiome-data-exploration.html)
+
 </div>

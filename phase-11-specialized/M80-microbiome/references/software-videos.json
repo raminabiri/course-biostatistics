@@ -1,0 +1,24 @@
+{
+  "module": "M80",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M80",
+      "software": null,
+      "title": "Compositional Data Analysis Approaches to Improve Microbiome Studies: from Collection to Conclusions",
+      "url": "https://www.youtube.com/watch?v=j1IbfQrT2Cs",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M80",
+      "software": null,
+      "title": "How to interpret results of Microbiome and metagenomics data",
+      "url": "https://www.youtube.com/watch?v=BNZl8NmSLmQ",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

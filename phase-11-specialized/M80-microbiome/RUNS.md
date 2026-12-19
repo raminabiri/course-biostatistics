@@ -81,3 +81,22 @@ Total     5     0.58 1.00000
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M80_L1.csv 2 rows
+id  t1  t2  t3
+ A   2   2   4
+~~~
+
+## محاسبهٔ دستی با دادهٔ M80_L1.csv
+
+~~~text
+python3 python/hand_check.py
+left 2
+right 8
+result 0.25
+~~~

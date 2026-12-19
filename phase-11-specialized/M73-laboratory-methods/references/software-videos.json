@@ -1,0 +1,24 @@
+{
+  "module": "M73",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M73",
+      "software": null,
+      "title": "LabSolutions LC/GC WorkStation Creating a Calibration Curve",
+      "url": "https://www.youtube.com/watch?v=MC3xzqlilWQ",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M73",
+      "software": null,
+      "title": "Making and Using a Calibration Curve",
+      "url": "https://www.youtube.com/watch?v=UuoQbqnSog8",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

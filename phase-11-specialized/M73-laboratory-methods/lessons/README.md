@@ -98,4 +98,54 @@ Cmax بیش‌ترین مقدار مشاهده‌شده است و Tmax زمان 
 
 [درس پیش](../../../phase-10-time-space-surveillance/M72-spatial-regression-spatiotemporal/lessons/README.md) · [درس بعد](../../../phase-11-specialized/M74-censored-dilution-lab-data/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+با رفتن از نخستین ورودی به دومین، سیگنال چقدر تغییر می‌کند؟
+
+[جدول کارگاه](../data/M73_L1.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | سیگنال دوم | 5 |
+| right | سیگنال نخست | 2 |
+
+عدد دوم را از عدد اول کم کنید. در سطر result، اختلاف سیگنال دو سطح نخست را می‌خوانید.
+
+`5 − (2) ≈ 3`
+
+برای حساسیت محلی این اختلاف را بر فاصلهٔ ورودی‌ها تقسیم کنید. یک بازه برای داوری دربارهٔ خطی بودن همهٔ دامنه کافی نیست.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+برای تبدیل یک سیگنال تازه به مقدار ورودی چه محدوده‌ای قابل دفاع است؟
+
+![سیگنال آزمایشگاه در برابر ورودی](../figures/read_data.png)
+
+**شکل ۱. سیگنال آزمایشگاه در برابر ورودی.** دامنهٔ ورودی‌های اندازه‌گیری‌شده را پیدا کنید. اگر سیگنال تازه بیرون ناحیهٔ پشتیبانی منحنی باشد، تخمین به برون‌یابی وابسته است. بررسی رقیق‌سازی و سنجش دوباره را پیش از گزارش در نظر بگیرید.
+
+[دادهٔ ساختگی](../data/M73_L1.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [LabSolutions LC/GC WorkStation Creating a Calibration Curve](https://www.youtube.com/watch?v=MC3xzqlilWQ) — پیشرفته
+
+- [Making and Using a Calibration Curve](https://www.youtube.com/watch?v=UuoQbqnSog8) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 501 · 1  Simple Linear Regression](https://online.stat.psu.edu/stat501/Lesson01)
+- [STAT 501 · 4  SLR Model Assumptions](https://online.stat.psu.edu/stat501/Lesson04)
+- [STAT 509 · 7  Early Phase Studies](https://online.stat.psu.edu/stat509/Lesson07)
+
+راهنمای تکمیلی [4.1.3.3. Calibration](https://www.itl.nist.gov/div898/handbook/pmd/section1/pmd133.htm)
+
 </div>

@@ -2,13 +2,22 @@
 import re
 from check_course import modules, exercise_ids
 
-ID = re.compile(r'^#+ +(?:حل |پاسخ )?\**`?(M\d\d-(?:L\d+-)?(?:E\d+|\d+-\d+))\b', re.I | re.M)
+ID = re.compile(r'^#+ +(?:حل |پاسخ )?\**`?(M\d\d-(?:L\d+-)?(?:FIG|IDEA|HAND|PUBLIC|E\d+|\d+-\d+))\b', re.I | re.M)
 
 
 def headings(folder):
     result = set()
     for path in folder.rglob('*.md'):
-        result.update(m.upper() for m in ID.findall(path.read_text(encoding='utf8')))
+        text = path.read_text(encoding='utf8')
+        matches = list(ID.finditer(text))
+        for index, match in enumerate(matches):
+            end = matches[index+1].start() if index+1 < len(matches) else len(text)
+            if folder.name == 'solutions':
+                body = text[match.end():end].partition('\n')[2]
+                body = re.sub(r'<[^>]+>|\[[^]]*\]\([^)]+\)|^#+.*$', '', body, flags=re.M)
+                if not re.search(r'[a-zA-Zآ-ی0-9۰-۹]', body):
+                    continue
+            result.add(match.group(1).upper())
     return result
 
 

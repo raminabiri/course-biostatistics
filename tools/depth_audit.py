@@ -1,4 +1,5 @@
 """Generate the Persian depth inventory from the working tree."""
+import argparse
 import re
 from check_course import ROOT, modules, exercise_ids
 
@@ -51,6 +52,9 @@ def row(values):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--current', action='store_true', help='Keep the initial baseline report')
+    current = parser.parse_args().current
     rows = sorted(map(audit, modules))
     pages = sorted((v[0], code, p, v) for _, code, *_, details in rows for p, v in details)
     output = ['# ممیزی عمق درس‌ها', '',
@@ -73,7 +77,11 @@ def main():
                    '|' + '---|' * 8])
     for _, code, p, values in pages:
         output.append(row([link(p, code + '-' + p.stem.split('-')[0]), *values]))
-    target = ROOT / 'reports/depth_audit.md'
+    if current:
+        output[0] += ' پس از افزودن کارگاه‌ها'
+        output[4] = output[4].replace('depth_audit.py', 'depth_audit.py --current')
+        output.insert(5, '\nتمرین‌های تکمیلی با شناسه‌های IDEA، HAND، FIG و PUBLIC جداگانه با `python3 tools/check_answers.py` بررسی می‌شوند. شکل‌های مشترک در چند صفحه تکرار شده‌اند.')
+    target = ROOT / 'reports' / ('depth_current.md' if current else 'depth_audit.md')
     target.parent.mkdir(exist_ok=True)
     target.write_text('\n'.join(output) + '\n', encoding='utf-8')
 

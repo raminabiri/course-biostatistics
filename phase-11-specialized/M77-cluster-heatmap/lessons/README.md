@@ -36,4 +36,52 @@
 
 [درس پیش](../../../phase-11-specialized/M76-cfa-sem/lessons/README.md) · [درس بعد](../../../phase-11-specialized/M78-discriminant-multivariate/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+مختصات عمودی دومین نمونه نسبت به نخستین چه جابه‌جایی دارد؟
+
+[جدول کارگاه](../data/M77_L1.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | مؤلفهٔ عمودی دومین نمونه | 2 |
+| right | مؤلفهٔ عمودی نخستین نمونه | 0 |
+
+عدد دوم را از عدد اول کم کنید. در سطر result، جابه‌جایی عمودی را می‌خوانید.
+
+`2 − (0) ≈ 2`
+
+اگر مختصات افقی برابر باشد قدر مطلق این نتیجه فاصلهٔ اقلیدسی دو نمونه است. در حالت دیگر سهم محور افقی هم لازم است.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+اگر مقیاس یک ویژگی را بزرگ کنیم نزدیک‌ترین همسایه ثابت می‌ماند؟
+
+![جای نمونه‌ها در فضای دو ویژگی](../figures/read_data.png)
+
+**شکل ۱. جای نمونه‌ها در فضای دو ویژگی.** در فاصلهٔ اقلیدسی ویژگی با دامنهٔ بزرگ‌تر می‌تواند نقش بیشتری پیدا کند. پیش از خوشه‌بندی، دلیل نگه‌داشتن یکاهای اصلی یا استاندارد کردن را با معنای زیستی ویژگی‌ها پیوند دهید.
+
+[دادهٔ ساختگی](../data/M77_L1.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [StatQuest: Hierarchical Clustering](https://www.youtube.com/watch?v=7xHsRkOdVwo) — پیشرفته
+
+- [Hierarchical Clustering and Heatmaps](https://www.youtube.com/watch?v=VMyPcUuAPyE) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 505 · 14  Cluster Analysis](https://online.stat.psu.edu/stat505/Lesson14)
+- [STAT 505 · 3  Graphical Display of Multivariate Data](https://online.stat.psu.edu/stat505/Lesson03)
+- [STAT 505 · 11  Principal Components Analysis (PCA)](https://online.stat.psu.edu/stat505/Lesson11)
+
 </div>

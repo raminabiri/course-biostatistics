@@ -50,3 +50,22 @@ low        high interaction    indirect       total
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M65_L1.csv 2 rows
+ intensity  control  treated
+         0       10       14
+~~~
+
+## محاسبهٔ دستی با دادهٔ M65_L1.csv
+
+~~~text
+python3 python/hand_check.py
+left 19
+right 12
+result 7
+~~~

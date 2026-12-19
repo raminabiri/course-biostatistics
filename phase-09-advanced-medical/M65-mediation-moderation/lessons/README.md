@@ -52,4 +52,54 @@
 
 [درس پیش](../../../phase-09-advanced-medical/M64-bayesian/lessons/README.md) · [درس بعد](../../../phase-09-advanced-medical/M66-causal-inference/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+در شدت بالاتر فاصلهٔ دو گروه چقدر است؟
+
+[جدول کارگاه](../data/M65_L1.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | پاسخ گروه تیمار | 19 |
+| right | پاسخ گروه مقایسه | 12 |
+
+عدد دوم را از عدد اول کم کنید. در سطر result، اختلاف در شدت بالاتر را می‌خوانید.
+
+`19 − (12) ≈ 7`
+
+همین تفاضل را برای شدت پایین به دست آورید. اختلاف این دو تفاضل به برهم‌کنش روی مقیاس جمعی مربوط می‌شود.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+نشانهٔ تعدیل اثر را کجا پیدا کنیم؟
+
+![تغییر فاصلهٔ گروه‌ها با شدت](../figures/read_data.png)
+
+**شکل ۱. تغییر فاصلهٔ گروه‌ها با شدت.** در هر شدت فاصلهٔ عمودی دو خط را بخوانید. تغییر این فاصله با شدت به تعدیل روی مقیاس اختلاف مربوط است. برای نتیجه‌گیری دربارهٔ میانجی به اطلاعات دیگری دربارهٔ مسیر اثر نیاز داریم.
+
+[دادهٔ ساختگی](../data/M65_L1.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Moderation and Mediation Analysis - Introduction](https://www.youtube.com/watch?v=ImxtvJpyuDk) — پیشرفته
+
+- [Moderation and Mediation Analysis - Mediation](https://www.youtube.com/watch?v=r3x69ZpB6qw) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 501 · 8  Categorical Predictors](https://online.stat.psu.edu/stat501/Lesson08)
+- [STAT 501 · 5  Multiple Linear Regression](https://online.stat.psu.edu/stat501/Lesson05)
+- [STAT 507 · 8  Bias, Confounding, Random Error, & Effect Modification](https://online.stat.psu.edu/stat507/Lesson08)
+
+راهنمای تکمیلی [Mediation – lavaan.org](https://lavaan.ugent.be/tutorial/mediation.html)
+
 </div>

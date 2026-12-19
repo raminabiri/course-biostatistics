@@ -72,3 +72,22 @@ observed allocations           p
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M63_allocations.csv 20 rows
+ sum_a
+     6
+~~~
+
+## محاسبهٔ دستی با دادهٔ M63_allocations.csv
+
+~~~text
+python3 python/hand_check.py
+left 1
+right 20
+result 0.05
+~~~

@@ -1,0 +1,24 @@
+{
+  "module": "M63",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M63",
+      "software": null,
+      "title": "Permutation Hypothesis Testing with Example | Statistics Tutorial # 37 | MarinStatsLectures",
+      "url": "https://www.youtube.com/watch?v=rJ3AZCQuiLw",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M63",
+      "software": null,
+      "title": "What are Bootstrap and Permutation Tests in Data Science? Easy Explanation for Beginners",
+      "url": "https://www.youtube.com/watch?v=uGsf3spCM3Y",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

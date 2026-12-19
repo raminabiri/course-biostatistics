@@ -71,4 +71,54 @@
 
 [درس پیش](../../../phase-09-advanced-medical/M62-missing-data-imputation/lessons/README.md) · [درس بعد](../../../phase-09-advanced-medical/M64-bayesian/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+با فرض هم‌احتمال بودن تخصیص‌ها، جمعی برابر نخستین سطر چه احتمالی دارد؟
+
+[جدول کارگاه](../data/M63_allocations.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | فراوانی همان جمع در جدول | 1 |
+| right | تعداد تخصیص‌ها | 20 |
+
+عدد اول را بر عدد دوم تقسیم کنید. در سطر result، احتمال یک مقدار از جمع را می‌خوانید.
+
+`1 ÷ (20) ≈ 0.05`
+
+این احتمال فقط مربوط به یک مقدار است. برای احتمال دُم باید مقادیر دورتر را هم با توجه به فرض مقابل وارد کنید.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+آیا هر مقدار متفاوت جمع را باید فقط یک بار بشماریم؟
+
+![توزیع جمع گروه در تخصیص‌ها](../figures/read_data.png)
+
+**شکل ۱. توزیع جمع گروه در تخصیص‌ها.** چند تخصیص متفاوت می‌توانند همان جمع را بسازند. اگر تخصیص‌ها هم‌احتمال باشند، وزن هر جمع به تعداد تخصیص‌های سازندهٔ آن وابسته است. برای محاسبهٔ احتمال دُم، ارتفاع‌ها را جمع کنید.
+
+[دادهٔ ساختگی](../data/M63_allocations.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Permutation Hypothesis Testing with Example | Statistics Tutorial # 37 | MarinStatsLectures](https://www.youtube.com/watch?v=rJ3AZCQuiLw) — پیشرفته
+
+- [What are Bootstrap and Permutation Tests in Data Science? Easy Explanation for Beginners](https://www.youtube.com/watch?v=uGsf3spCM3Y) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 500 · 4  Sampling Distributions](https://online.stat.psu.edu/stat500/Lesson04)
+- [STAT 200 · 4  Confidence Intervals](https://online.stat.psu.edu/stat200/Lesson04)
+- [STAT 200 · 5  Hypothesis Testing, Part 1](https://online.stat.psu.edu/stat200/Lesson05)
+
+راهنمای تکمیلی [1.3.3.4. Bootstrap Plot](https://www.itl.nist.gov/div898/handbook/eda/section3/bootplot.htm)
+
 </div>

@@ -1,0 +1,24 @@
+{
+  "module": "M07",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M07",
+      "software": null,
+      "title": "How to Read a Frequency Table (Qualitative Data) | Frequency Tables Explained | Math with Mr. J",
+      "url": "https://www.youtube.com/watch?v=g_pyxyJjgM8",
+      "level": "مقدماتی",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M07",
+      "software": null,
+      "title": "Frequency and Relative Frequency Tables",
+      "url": "https://www.youtube.com/watch?v=8ffCsdFmuSM",
+      "level": "متوسط",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

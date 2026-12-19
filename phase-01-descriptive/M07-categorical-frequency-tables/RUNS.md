@@ -161,3 +161,22 @@ odds ratio: 5.62
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M07_module.csv 6 rows
+center   status  count
+     A positive     12
+~~~
+
+## محاسبهٔ دستی با دادهٔ M07_module.csv
+
+~~~text
+python3 python/hand_check.py
+left 12
+right 40
+result 0.3
+~~~

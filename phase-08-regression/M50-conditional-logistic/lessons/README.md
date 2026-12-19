@@ -67,4 +67,52 @@
 
 [درس پیش](../../../phase-08-regression/M49-binary-logistic/lessons/README.md) · [درس بعد](../../../phase-08-regression/M51-multinomial-ordinal-logistic/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+شانس مواجهه در جفت‌های ناهمخوان به نفع کدام جهت است؟
+
+[جدول کارگاه](../data/M50_pairs.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | جفت‌هایی که فقط بیمار مواجهه داشته | 12 |
+| right | جفت‌هایی که فقط شاهد مواجهه داشته | 4 |
+
+عدد اول را بر عدد دوم تقسیم کنید. در سطر result، نسبت شانس جفتی را می‌خوانید.
+
+`12 ÷ (4) ≈ 3`
+
+جفت‌های همخوان در هیچ‌یک از این دو شمار وارد نمی‌شوند. اگر مخرج خالی باشد نسبت متناهی به دست نمی‌آید.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+کدام جفت‌ها برای مقایسهٔ مواجهه درون جفت اطلاعات دارند؟
+
+![مواجهه در جفت بیمار و شاهد](../figures/read_data.png)
+
+**شکل ۱. مواجهه در جفت بیمار و شاهد.** برچسب هر ستون را از وضعیت بیمار به شاهد بخوانید. در جفت همسان، جای بیمار و شاهد را که عوض کنیم الگوی مواجهه تغییری ندارد. جهت ارتباط را جفت‌های ناهمسان تعیین می‌کنند.
+
+[دادهٔ ساختگی](../data/M50_pairs.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Conditional vs. Regular Logistic Regression (Theory + R Code)](https://www.youtube.com/watch?v=RPPFWoVKl8g) — پیشرفته
+
+- [Matched (Conditional) Logistic Regression in SAS](https://www.youtube.com/watch?v=MW-qsjf-3bg) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 507 · 5  Case Control Studies](https://online.stat.psu.edu/stat507/Lesson05)
+- [STAT 504 · 7  Further Topics on Logistic Regression](https://online.stat.psu.edu/stat504/Lesson07)
+- [STAT 504 · 5  Three-Way Tables: Types of Independence](https://online.stat.psu.edu/stat504/Lesson05)
+
 </div>

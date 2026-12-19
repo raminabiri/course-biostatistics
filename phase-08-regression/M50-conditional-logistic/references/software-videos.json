@@ -1,0 +1,24 @@
+{
+  "module": "M50",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M50",
+      "software": "R",
+      "title": "Conditional vs. Regular Logistic Regression (Theory + R Code)",
+      "url": "https://www.youtube.com/watch?v=RPPFWoVKl8g",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M50",
+      "software": "SAS",
+      "title": "Matched (Conditional) Logistic Regression in SAS",
+      "url": "https://www.youtube.com/watch?v=MW-qsjf-3bg",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

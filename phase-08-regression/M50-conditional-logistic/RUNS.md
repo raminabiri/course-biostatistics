@@ -67,3 +67,22 @@
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M50_pairs.csv 4 rows
+ case_exposed  control_exposed  pairs
+            0                0     12
+~~~
+
+## محاسبهٔ دستی با دادهٔ M50_pairs.csv
+
+~~~text
+python3 python/hand_check.py
+left 12
+right 4
+result 3.0
+~~~

@@ -90,4 +90,52 @@
 
 [درس پیش](../../../phase-07-correlation-agreement/M40-correlation/lessons/README.md) · [درس بعد](../../../phase-07-correlation-agreement/M42-kappa-agreement/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+کم کردن میانگین از سنجهٔ فرد نخست آیا نقش سن را برمی‌دارد؟
+
+[جدول کارگاه](../data/M41_practice.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | مقدار نشانگر دوم در سطر نخست | 64.65 |
+| right | میانگین نشانگر دوم | 62.146667 |
+
+عدد دوم را از عدد اول کم کنید. در سطر result، انحراف از میانگین کلی را می‌خوانید.
+
+`64.65 − (62.146667) ≈ 2.5033333`
+
+برای کنار گذاشتن نقش خطی سن باید مقدار برازش‌شده در سن همان فرد را کم کرد. مرکزگیری این گام را انجام نمی‌دهد.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+آیا افرادی که رنگ مشابه دارند نیز همان رابطهٔ کلی را نشان می‌دهند؟
+
+![دو نشانگر و سن](../figures/read_data.png)
+
+**شکل ۱. دو نشانگر و سن.** رنگ سن را نشان می‌دهد. برای بررسی همراهی خطی پس از کنار گذاشتن نقش خطی سن، هر نشانگر را جداگانه روی سن برازش کنید و باقیمانده‌ها را مقایسه کنید. شباهت رنگ جای این محاسبه را نمی‌گیرد.
+
+[دادهٔ ساختگی](../data/M41_practice.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Statistics 101: Model Building, A Visual Guide to Partial Correlation](https://www.youtube.com/watch?v=UyyWsctkXaw) — پیشرفته
+
+- [Partial Correlation Tutorial](https://www.youtube.com/watch?v=LF0WAVBIhNA) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 505 · 6  Multivariate Conditional Distribution and Partial Correlation](https://online.stat.psu.edu/stat505/Lesson06)
+- [STAT 501 · 5  Multiple Linear Regression](https://online.stat.psu.edu/stat501/Lesson05)
+- [STAT 505 · 1  Measures of Central Tendency, Dispersion and Association](https://online.stat.psu.edu/stat505/Lesson01)
+
 </div>

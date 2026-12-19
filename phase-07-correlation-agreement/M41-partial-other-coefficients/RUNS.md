@@ -100,3 +100,22 @@ tetrachoric, polychoric: (np.float64(0.8277608338754522), np.float64(0.892447074
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M41_practice.csv 60 rows
+ id  age  marker_x  marker_y
+  1   55     61.96     64.65
+~~~
+
+## محاسبهٔ دستی با دادهٔ M41_practice.csv
+
+~~~text
+python3 python/hand_check.py
+left 64.65
+right 62.14666666666667
+result 2.5033333333333374
+~~~

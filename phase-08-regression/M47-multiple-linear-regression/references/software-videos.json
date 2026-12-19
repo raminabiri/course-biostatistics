@@ -1,0 +1,24 @@
+{
+  "module": "M47",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M47",
+      "software": null,
+      "title": "Statistics 101: Multiple Linear Regression, Data Preparation",
+      "url": "https://www.youtube.com/watch?v=2I_AYIECCOQ",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M47",
+      "software": null,
+      "title": "Statistics 101: Multiple Linear Regression, The Very Basics 📈",
+      "url": "https://www.youtube.com/watch?v=dQNpSa-bq4M",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

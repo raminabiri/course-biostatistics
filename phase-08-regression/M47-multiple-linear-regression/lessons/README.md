@@ -129,4 +129,52 @@ VIF اثر هم‌خطی را بر واریانس برآورد نشان می‌�
 
 [درس پیش](../../../phase-08-regression/M46-simple-linear-regression/lessons/README.md) · [درس بعد](../../../phase-08-regression/M48-splines-robust-quantile/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+اگر امتیاز کنونی و پیشین هم‌مقیاس باشند چه تغییری در نخستین سطر داریم؟
+
+[جدول کارگاه](../data/M47_practice.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | امتیاز کنونی | 47.62 |
+| right | امتیاز پیشین | 44 |
+
+عدد دوم را از عدد اول کم کنید. در سطر result، تغییر خام در سطر نخست را می‌خوانید.
+
+`47.62 − (44) ≈ 3.62`
+
+این مقدار باقیماندهٔ رگرسیون نیست. باقیمانده به پیش‌بینی مدل از همهٔ متغیرهای واردشده وابسته است.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+چرا شیب خطی که از روی همهٔ نقطه‌ها می‌کشیم با ضریب تعدیل‌شده فرق می‌کند؟
+
+![زمان و امتیاز با توجه به پیشینه](../figures/read_data.png)
+
+**شکل ۱. زمان و امتیاز با توجه به پیشینه.** رنگ نشان می‌دهد امتیاز پیشین هم در داده تغییر می‌کند. ضریب زمان در مدل چندمتغیره به تغییر مورد انتظار در شرایط ثابت بودن دیگر متغیرهای مدل مربوط است. تصویر تنها یک نمای خام است.
+
+[دادهٔ ساختگی](../data/M47_practice.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Statistics 101: Multiple Linear Regression, Data Preparation](https://www.youtube.com/watch?v=2I_AYIECCOQ) — پیشرفته
+
+- [Statistics 101: Multiple Linear Regression, The Very Basics 📈](https://www.youtube.com/watch?v=dQNpSa-bq4M) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 501 · 5  Multiple Linear Regression](https://online.stat.psu.edu/stat501/Lesson05)
+- [STAT 501 · 7  MLR Estimation, Prediction & Model Assumptions](https://online.stat.psu.edu/stat501/Lesson07)
+- [STAT 501 · 12  Multicollinearity & Other Regression Pitfalls](https://online.stat.psu.edu/stat501/Lesson12)
+
 </div>

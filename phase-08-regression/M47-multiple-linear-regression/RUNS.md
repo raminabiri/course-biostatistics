@@ -67,3 +67,22 @@ L3: 60 -9.575439137945665 0.6169935777278694 8.753365533576469 0.362995732098642
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M47_practice.csv 60 rows
+ id group  prior  hours  score
+  1     A     44   8.72  47.62
+~~~
+
+## محاسبهٔ دستی با دادهٔ M47_practice.csv
+
+~~~text
+python3 python/hand_check.py
+left 47.62
+right 44
+result 3.6199999999999974
+~~~

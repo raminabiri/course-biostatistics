@@ -1,0 +1,24 @@
+{
+  "module": "M15",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M15",
+      "software": null,
+      "title": "5 ANOVA - Effect Size and Power",
+      "url": "https://www.youtube.com/watch?v=Skv5E0fsf_8",
+      "level": "مقدماتی",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M15",
+      "software": "G*Power",
+      "title": "How to Determine Sample Size Using G*Power",
+      "url": "https://www.youtube.com/watch?v=URMFwReYIo8",
+      "level": "متوسط",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

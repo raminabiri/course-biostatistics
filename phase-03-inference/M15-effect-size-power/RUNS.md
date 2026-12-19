@@ -74,3 +74,22 @@ L3: 64 per group; power = 0.8014595579222541
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+events.csv 200 rows
+  id group  event
+A001     A      0
+~~~
+
+## محاسبهٔ دستی با دادهٔ events.csv
+
+~~~text
+python3 python/hand_check.py
+left 0.3
+right 0.2
+result 0.09999999999999998
+~~~

@@ -90,4 +90,52 @@ P خروجی آزمون معمول Pearson correlation به توزیع t مرب�
 
 [درس پیش](../../../phase-06-categorical/M35-chi-square-fisher/lessons/README.md) · [درس بعد](../../../phase-06-categorical/M37-mcnemar-cochran-q/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+در بالاترین دوز سهم پاسخ کامل چقدر است؟
+
+[جدول کارگاه](../data/M36_practice.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | جمع پاسخ‌های دودویی در بالاترین دوز | 24 |
+| right | شمار دریافت‌کنندگان همان دوز | 40 |
+
+عدد اول را بر عدد دوم تقسیم کنید. در سطر result، سهم پاسخ کامل در انتهای دامنه را می‌خوانید.
+
+`24 ÷ (40) ≈ 0.6`
+
+این نقطه را با سطح‌های میانی مقایسه کنید. تفاوت دو سر دامنه تضمین نمی‌کند که پاسخ در همهٔ گام‌ها افزایش یافته باشد.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+اگر نام دوزها را جابه‌جا کنیم چه اطلاعاتی از دست می‌رود؟
+
+![روند پاسخ با افزایش دوز](../figures/read_data.png)
+
+**شکل ۱. روند پاسخ با افزایش دوز.** روند به ترتیب از پیش مشخص دوزها وابسته است. شکل را در جهت افزایش دوز بخوانید و به برگشت جهت یا تخت شدن پاسخ توجه کنید. خط میان نقطه‌ها اندازه‌گیری در دوزهای میانی نیست.
+
+[دادهٔ ساختگی](../data/M36_practice.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Chi-Square test for trend in STATA](https://www.youtube.com/watch?v=OVDJCfD_xzA) — پیشرفته
+
+- [Chi-Square Test of Association](https://www.youtube.com/watch?v=SEWLCC7ax5o) — پیش‌نیاز
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 504 · 4  Tests for Ordinal Data and Small Samples](https://online.stat.psu.edu/stat504/Lesson04)
+- [STAT 504 · 3  Two-Way Tables: Independence and Association](https://online.stat.psu.edu/stat504/Lesson03)
+- [STAT 504 · 6  Binary Logistic Regression](https://online.stat.psu.edu/stat504/Lesson06)
+
 </div>

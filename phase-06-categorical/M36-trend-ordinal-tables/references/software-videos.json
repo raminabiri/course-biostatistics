@@ -1,0 +1,24 @@
+{
+  "module": "M36",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M36",
+      "software": "Stata",
+      "title": "Chi-Square test for trend in STATA",
+      "url": "https://www.youtube.com/watch?v=OVDJCfD_xzA",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M36",
+      "software": null,
+      "title": "Chi-Square Test of Association",
+      "url": "https://www.youtube.com/watch?v=SEWLCC7ax5o",
+      "level": "پیش‌نیاز",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

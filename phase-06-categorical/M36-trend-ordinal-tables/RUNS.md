@@ -55,3 +55,22 @@ L3: 2356 876 0.45792079207920794
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M36_practice.csv 120 rows
+ id  dose  response  total_response
+  1     0         0               0
+~~~
+
+## محاسبهٔ دستی با دادهٔ M36_practice.csv
+
+~~~text
+python3 python/hand_check.py
+left 24
+right 40
+result 0.6
+~~~

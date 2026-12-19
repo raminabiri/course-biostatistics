@@ -98,4 +98,52 @@
 
 [درس پیش](../../../phase-08-regression/M51-multinomial-ordinal-logistic/lessons/README.md) · [درس بعد](../../../phase-08-regression/M53-nonlinear-dose-response-growth/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+در چند سهم از سطرها شمار رخداد صفر است؟
+
+[جدول کارگاه](../data/M52_counts.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | سطرهای بدون رخداد | 4 |
+| right | کل سطرهای دارای پیگیری | 10 |
+
+عدد اول را بر عدد دوم تقسیم کنید. در سطر result، سهم صفرها را می‌خوانید.
+
+`4 ÷ (10) ≈ 0.4`
+
+برای داوری دربارهٔ فراوانی بیش از انتظار صفر باید آن را با احتمال صفر در یک مدل متناسب با زمان مواجهه مقایسه کرد.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+اگر برای فردی رخدادی ثبت نشده باشد، آیا باید او را حذف کنیم؟
+
+![فراوانی شمار رخدادها](../figures/read_data.png)
+
+**شکل ۱. فراوانی شمار رخدادها.** صفر شمار معتبر برای فردی با پیگیری معلوم است. حذف آن میانگین را بالا می‌برد. نخست رکورد بدون رخداد را از رکورد بدون پیگیری جدا کنید و اگر زمان‌ها متفاوت‌اند مخرج مواجهه را هم نگه دارید.
+
+[دادهٔ ساختگی](../data/M52_counts.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [R Tutorial : Poisson regression](https://www.youtube.com/watch?v=xgifo6nFo1s) — پیشرفته
+
+- [Poisson regression models for count data; Gabriele Durrant (part 1 of 3)](https://www.youtube.com/watch?v=pGUFQC1nCUs) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 504 · 9  Poisson Regression](https://online.stat.psu.edu/stat504/Lesson09)
+- [STAT 504 · 10  Log-Linear Models](https://online.stat.psu.edu/stat504/Lesson10)
+- [STAT 414 · 12  The Poisson Distribution](https://online.stat.psu.edu/stat414/Lesson12)
+
 </div>

@@ -94,3 +94,22 @@ mean        variance            size   observed_zero    poisson_zero
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M52_counts.csv 10 rows
+ id  events
+  1       0
+~~~
+
+## محاسبهٔ دستی با دادهٔ M52_counts.csv
+
+~~~text
+python3 python/hand_check.py
+left 4
+right 10
+result 0.4
+~~~

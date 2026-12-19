@@ -1,0 +1,24 @@
+{
+  "module": "M16",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M16",
+      "software": null,
+      "title": "QQ plots (Quantile-Quantile Plots) | Explained in  simple steps",
+      "url": "https://www.youtube.com/watch?v=kjJOvLXvHBo",
+      "level": "متوسط",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M16",
+      "software": null,
+      "title": "Lec 5H: Checking the normality assumption - the QQ-plot",
+      "url": "https://www.youtube.com/watch?v=v7TaxTAn7e4",
+      "level": "متوسط",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

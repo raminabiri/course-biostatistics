@@ -176,6 +176,46 @@ A و B این تمرین دو گروه مستقل با پیامد عددی هس�
 
 [فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
 
+[به دیگری توضیح بده](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [QQ plots (Quantile-Quantile Plots) | Explained in  simple steps](https://www.youtube.com/watch?v=kjJOvLXvHBo) — متوسط
+
+- [Lec 5H: Checking the normality assumption - the QQ-plot](https://www.youtube.com/watch?v=v7TaxTAn7e4) — متوسط
+
+</details>
+
+## محاسبه با دادهٔ کارگاه
+
+پراکندگی دو گروه روی مقیاس واریانس چه نسبتی دارد؟
+
+[جدول کارگاه](../data/M16_groups.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | واریانس نمونهٔ A | 26 |
+| right | واریانس نمونهٔ B | 37.537879 |
+
+عدد اول را بر عدد دوم تقسیم کنید. در سطر result، نسبت واریانس A به B را می‌خوانید.
+
+`26 ÷ (37.537879) ≈ 0.6926337`
+
+جای صورت و مخرج را روشن بگذارید. این نسبت توصیفی بدون بررسی طرح و شکل داده به تنهایی روش آزمون را تعیین نمی‌کند.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 501 · 4  SLR Model Assumptions](https://online.stat.psu.edu/stat501/Lesson04)
+- [STAT 200 · 7  Normal Distributions](https://online.stat.psu.edu/stat200/Lesson07)
+- [STAT 500 · 11  Introduction to Nonparametric Tests and Bootstrap](https://online.stat.psu.edu/stat500/Lesson11)
+
 </div>
 
 ## انتخاب روش از روی پرسش پژوهش

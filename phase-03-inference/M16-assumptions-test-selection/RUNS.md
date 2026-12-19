@@ -88,3 +88,12 @@ B    6.126816
 dtype: float64
 source rows 12
 ~~~
+
+## محاسبهٔ دستی با دادهٔ M16_groups.csv
+
+~~~text
+python3 python/hand_check.py
+left 26.0
+right 37.53787878787879
+result 0.6926337033299697
+~~~

@@ -1,0 +1,24 @@
+{
+  "module": "M31",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M31",
+      "software": null,
+      "title": "How To... Perform the Mann-Whitney U Test (By Hand)",
+      "url": "https://www.youtube.com/watch?v=BT1FKd1Qzjw",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M31",
+      "software": null,
+      "title": "Mann-Whitney U Test",
+      "url": "https://www.youtube.com/watch?v=j560mi8LAbU",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

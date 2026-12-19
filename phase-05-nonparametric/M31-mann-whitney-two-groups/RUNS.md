@@ -80,3 +80,22 @@ L3: HL, median table and Fisher P: 2.0 [[12, 12], [10, 14]] 0.7724818212447502
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+extended.csv 48 rows
+group  value
+    A      6
+~~~
+
+## محاسبهٔ دستی با دادهٔ extended.csv
+
+~~~text
+python3 python/hand_check.py
+left 12.5
+right 11.5
+result 1.0
+~~~

@@ -63,3 +63,22 @@ Exact multinomial Pearson tail: 0.005865472835320122
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M34_practice.csv 100 rows
+ id  on_time route
+  1        0     A
+~~~
+
+## محاسبهٔ دستی با دادهٔ M34_practice.csv
+
+~~~text
+python3 python/hand_check.py
+left 60
+right 100
+result 0.6
+~~~

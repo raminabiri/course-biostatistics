@@ -1,0 +1,24 @@
+{
+  "module": "M34",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M34",
+      "software": null,
+      "title": "Chi Square Goodness of Fit Test",
+      "url": "https://www.youtube.com/watch?v=Op4BBNj-ML4",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M34",
+      "software": null,
+      "title": "How To... Perform a Chi-Square Test (By Hand)",
+      "url": "https://www.youtube.com/watch?v=V4SRgabFbz0",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

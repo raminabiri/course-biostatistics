@@ -1,0 +1,24 @@
+{
+  "module": "M20",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M20",
+      "software": null,
+      "title": "Statistics 101: One-way ANOVA, A Visual Tutorial",
+      "url": "https://www.youtube.com/watch?v=JgMFhKi6f6Y",
+      "level": "متوسط",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M20",
+      "software": null,
+      "title": "Statistics 101: One-way ANOVA, Understanding the Calculation",
+      "url": "https://www.youtube.com/watch?v=UrRYITjDOww",
+      "level": "متوسط",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

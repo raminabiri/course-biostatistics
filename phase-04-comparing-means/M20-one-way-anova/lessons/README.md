@@ -72,6 +72,46 @@
 
 [فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
 
+[به دیگری توضیح بده](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Statistics 101: One-way ANOVA, A Visual Tutorial](https://www.youtube.com/watch?v=JgMFhKi6f6Y) — متوسط
+
+- [Statistics 101: One-way ANOVA, Understanding the Calculation](https://www.youtube.com/watch?v=UrRYITjDOww) — متوسط
+
+</details>
+
+## محاسبه با دادهٔ کارگاه
+
+فاصلهٔ دورترین میانگین‌ها در فایل تمرین چقدر است؟
+
+[جدول کارگاه](../data/practice.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | بیشترین میانگین گروهی | 59.6 |
+| right | کمترین میانگین گروهی | 50.8 |
+
+عدد دوم را از عدد اول کم کنید. در سطر result، دامنهٔ میانگین گروه‌ها را می‌خوانید.
+
+`59.6 − (50.8) ≈ 8.8`
+
+این دو گروه را پس از دیدن داده برگزیدیم. برای نتیجه‌گیری دربارهٔ این فاصله به اثر گزینش و مقایسه‌های متعدد توجه کنید.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 200 · 10  One-Way ANOVA](https://online.stat.psu.edu/stat200/Lesson10)
+- [STAT 500 · 10  Introduction to ANOVA](https://online.stat.psu.edu/stat500/Lesson10)
+- [STAT 502 · 2  ANOVA Foundations](https://online.stat.psu.edu/stat502/Lesson02)
+
 </div>
 
 ## از دو گونه به همهٔ گونه‌ها

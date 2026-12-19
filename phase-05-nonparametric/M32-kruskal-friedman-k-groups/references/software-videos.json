@@ -1,0 +1,24 @@
+{
+  "module": "M32",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M32",
+      "software": "SPSS",
+      "title": "SPSS (12): Nonparametric Tests | Mann-Whitney, Kruskal Wallis, Wilcoxon, Friedman",
+      "url": "https://www.youtube.com/watch?v=bymwP6lA-3s",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M32",
+      "software": "SPSS",
+      "title": "One-way non-parametric ANOVA (Kruskal-Wallis test) in SPSS",
+      "url": "https://www.youtube.com/watch?v=butN8JLWhyE",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

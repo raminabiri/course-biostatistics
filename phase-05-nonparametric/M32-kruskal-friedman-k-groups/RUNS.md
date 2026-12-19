@@ -62,3 +62,22 @@ Friedman exact: 78786 / 1679616 = 0.04690715020576132
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+blocked_wide.csv 8 rows
+ block_id  t1  t2  t3
+        1  10  11  13
+~~~
+
+## محاسبهٔ دستی با دادهٔ blocked_wide.csv
+
+~~~text
+python3 python/hand_check.py
+left 13
+right 10
+result 3
+~~~

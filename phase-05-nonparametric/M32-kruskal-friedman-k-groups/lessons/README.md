@@ -144,4 +144,52 @@ Friedman به همهٔ بلوک‌ها وزن یکسان می‌دهد. Quade ب
 
 [ادامهٔ دوره در M33 ←](../../M33-factorial-nonparametric/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+در نخستین بلوک فاصلهٔ وضعیت پایانی با نخستین وضعیت چقدر است؟
+
+[جدول کارگاه](../data/blocked_wide.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | خوانش ستون t3 | 13 |
+| right | خوانش ستون t1 | 10 |
+
+عدد دوم را از عدد اول کم کنید. در سطر result، اختلاف در بلوک نخست را می‌خوانید.
+
+`13 − (10) ≈ 3`
+
+در آزمون رتبه‌ای ترتیب هر سه خوانش در بلوک مهم است. بزرگی این فاصله مستقیماً وارد جمع رتبه‌ها نمی‌شود.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+برای رتبه‌بندی فریدمن از کجا شروع کنیم؟
+
+![پاسخ‌های به‌هم‌پیوسته در هر بلوک](../figures/read_data.png)
+
+**شکل ۱. پاسخ‌های به‌هم‌پیوسته در هر بلوک.** یک خط را انتخاب کنید و مقدارهای همان خط را مرتب کنید. مقایسهٔ درون بلوک کمک می‌کند تفاوت سطح آغازین بلوک‌ها با اثر شرایط اشتباه نشود. در تساوی به هر مقدار میانگین رتبه‌های درگیر را بدهید.
+
+[دادهٔ ساختگی](../data/blocked_wide.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [SPSS (12): Nonparametric Tests | Mann-Whitney, Kruskal Wallis, Wilcoxon, Friedman](https://www.youtube.com/watch?v=bymwP6lA-3s) — پیشرفته
+
+- [One-way non-parametric ANOVA (Kruskal-Wallis test) in SPSS](https://www.youtube.com/watch?v=butN8JLWhyE) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 500 · 11  Introduction to Nonparametric Tests and Bootstrap](https://online.stat.psu.edu/stat500/Lesson11)
+- [STAT 502 · 11  Introduction to Repeated Measures](https://online.stat.psu.edu/stat502/Lesson11)
+- [STAT 200 · 10  One-Way ANOVA](https://online.stat.psu.edu/stat200/Lesson10)
+
 </div>

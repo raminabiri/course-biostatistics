@@ -115,3 +115,21 @@ B 5 2 1 0.4
 B 6 1 0 0.4
 source rows 10
 ~~~
+
+## دادهٔ واقعی UCI
+
+~~~text
+python3 python/public.py
+n, deaths, censored 299 96 203
+first day, risk, deaths, survival 4 299 1 0.9966555183946488
+day 90 survival, risk before 90 0.7626795340593714 189
+~~~
+
+## محاسبهٔ دستی با دادهٔ M57_time.csv
+
+~~~text
+python3 python/hand_check.py
+left 1
+right 10
+result 0.1
+~~~

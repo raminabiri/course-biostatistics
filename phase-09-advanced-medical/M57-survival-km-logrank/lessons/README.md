@@ -108,4 +108,52 @@
 
 [درس پیش](../../../phase-09-advanced-medical/M56-glmm-gee/lessons/README.md) · [درس بعد](../../../phase-09-advanced-medical/M58-survival-cox-multistate/lessons/README.md)
 
+[به دیگری توضیح بده](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Lecture 2: Kaplan–Meier Survival Analysis & Log-Rank Test in R | Step-by-Step Tutorial](https://www.youtube.com/watch?v=xDBzdRfjCCE) — پیشرفته
+
+- [COMPLETE SURVIVAL ANALYSIS tutorial in R: Kaplan-Meier, Cox regression, Forest Plots...](https://www.youtube.com/watch?v=XrvCCFQRCZE) — پیشرفته
+
+</details>
+
+## تمرین پژوهشی با دادهٔ واقعی
+
+در فایل نارسایی قلبی شمار مرگ‌های ثبت‌شده را به دست آورید. سپس احتمال بقای روز ۹۰ را با روش کاپلان–مایر برآورد کنید. به همکار خود توضیح دهید چرا کم کردن نسبت همهٔ مرگ‌ها از یک پاسخ این سؤال نیست.
+
+[داده و صورت پروژه](../exercises/public.md) · [پاسخ](../solutions/public.md)
+
+## محاسبه با دادهٔ کارگاه
+
+در نخستین زمان پیگیری، چه سهمی از افراد در معرض خطر دچار رخداد شدند؟
+
+[جدول کارگاه](../data/M57_time.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | شمار رخداد در نخستین زمان | 1 |
+| right | کل افراد حاضر در شروع | 10 |
+
+عدد اول را بر عدد دوم تقسیم کنید. در سطر result، سهم رخداد در نخستین زمان با ادغام گروه‌ها را می‌خوانید.
+
+`1 ÷ (10) ≈ 0.1`
+
+در این محاسبه گروه‌ها ادغام شده‌اند. برای رسم هر منحنی جداگانه، صورت و مخرج را درون همان گروه بسازید.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 509 · 6  Objectives, Endpoints, and Estimation](https://online.stat.psu.edu/stat509/Lesson06)
+- [STAT 507 · 6  Cohort Studies](https://online.stat.psu.edu/stat507/Lesson06)
+- [STAT 414 · 4  Conditional Probability](https://online.stat.psu.edu/stat414/Lesson04)
+
+راهنمای تکمیلی [NIST/SEMATECH 8.2.1.5، Kaplan–Meier](https://www.itl.nist.gov/div898/handbook/apr/section2/apr215.htm)
+
 </div>

@@ -1,0 +1,24 @@
+{
+  "module": "M57",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M57",
+      "software": "R",
+      "title": "Lecture 2: Kaplan–Meier Survival Analysis & Log-Rank Test in R | Step-by-Step Tutorial",
+      "url": "https://www.youtube.com/watch?v=xDBzdRfjCCE",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M57",
+      "software": "R",
+      "title": "COMPLETE SURVIVAL ANALYSIS tutorial in R: Kaplan-Meier, Cox regression, Forest Plots...",
+      "url": "https://www.youtube.com/watch?v=XrvCCFQRCZE",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

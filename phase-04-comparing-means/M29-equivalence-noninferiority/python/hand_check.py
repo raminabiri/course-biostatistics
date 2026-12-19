@@ -4,10 +4,10 @@ import math
 import pandas as pd
 
 d = pd.read_csv(Path(__file__).resolve().parents[1] / "data/means.csv")
-# میانگین نخست
-left = d.groupby("group_id").value.mean().iloc[0]
-# میانگین دوم
-right = d.groupby("group_id").value.mean().iloc[1]
+# میانگین روش تازه
+left = d.loc[d.group_id==1, "value"].mean()
+# میانگین مرجع
+right = d.loc[d.group_id==0, "value"].mean()
 result = left - right
 assert all(math.isfinite(v) for v in (left, right, result))
 print("left", left)

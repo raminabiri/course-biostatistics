@@ -108,4 +108,52 @@ NRI وابسته به قرارداد آستانه است. عدد ۰٫۴ به م�
 
 [درس پیش](../../../phase-09-advanced-medical/M59-competing-risks/lessons/README.md) · [درس بعد](../../../phase-09-advanced-medical/M61-sample-size-power/lessons/README.md)
 
+[به دیگری توضیح بده](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Biostatistics - All You Need To Know About The ROC Curve](https://www.youtube.com/watch?v=muTQ8lsTqbA) — پیشرفته
+
+- [ROC Curves & AUC Explained: Sensitivity vs 1-Specificity, Optimal Cutoff | MESS Mini](https://www.youtube.com/watch?v=BZzSv7c6Eh0) — پیشرفته
+
+</details>
+
+## تمرین پژوهشی با دادهٔ واقعی
+
+از هر ردهٔ تشخیص یک نمونه بردارید. اگر شعاع میانگین بزرگ‌تر را به نفع ردهٔ بدخیم بگیریم، در چند مقایسه ترتیب درست است؟ برای امتیازهای برابر چه می‌کنید؟ آیا از این عدد به تنهایی می‌توانید آستانه‌ای برای تصمیم بالینی پیشنهاد کنید؟
+
+[داده و صورت پروژه](../exercises/public.md) · [پاسخ](../solutions/public.md)
+
+## محاسبه با دادهٔ کارگاه
+
+در جدول شمارها، آزمون چه سهمی از افراد مرجع مثبت را یافته است؟
+
+[جدول کارگاه](../data/M60_table.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | تعداد مثبت درست | 36 |
+| right | کل موارد مرجع مثبت | 40 |
+
+عدد اول را بر عدد دوم تقسیم کنید. در سطر result، حساسیت در جدول تمرینی را می‌خوانید.
+
+`36 ÷ (40) ≈ 0.9`
+
+شرط، مثبت بودن معیار مرجع است. جایگزینی شمار آزمون‌های مثبت در مخرج معنای سنجه را عوض می‌کند.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 507 · 11  Diagnostic Tests & Disease Screening Studies](https://online.stat.psu.edu/stat507/Lesson11)
+- [STAT 504 · 6  Binary Logistic Regression](https://online.stat.psu.edu/stat504/Lesson06)
+- [STAT 414 · 4  Conditional Probability](https://online.stat.psu.edu/stat414/Lesson04)
+
+راهنمای تکمیلی [Details of calculations for ROC curves. - FAQ 1191 - GraphPad](https://www.graphpad.com/support/faqid/1191/)
+
 </div>

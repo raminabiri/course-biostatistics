@@ -1,0 +1,24 @@
+{
+  "module": "M60",
+  "reviewed_on": "2026-12-19",
+  "videos": [
+    {
+      "lesson": "M60",
+      "software": null,
+      "title": "Biostatistics - All You Need To Know About The ROC Curve",
+      "url": "https://www.youtube.com/watch?v=muTQ8lsTqbA",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    },
+    {
+      "lesson": "M60",
+      "software": null,
+      "title": "ROC Curves & AUC Explained: Sensitivity vs 1-Specificity, Optimal Cutoff | MESS Mini",
+      "url": "https://www.youtube.com/watch?v=BZzSv7c6Eh0",
+      "level": "پیشرفته",
+      "status": "publisher_title_only",
+      "reviewed_on": "2026-12-19"
+    }
+  ]
+}

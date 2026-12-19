@@ -73,3 +73,22 @@ L3: two marked = 0.3
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M10_draws.csv 210 rows
+ draw_id  item_1  item_2  item_3  item_4  marked_count  exactly_two
+       1       1       2       3       4             3            0
+~~~
+
+## محاسبهٔ دستی با دادهٔ M10_draws.csv
+
+~~~text
+python3 python/hand_check.py
+left 63
+right 210
+result 0.3
+~~~

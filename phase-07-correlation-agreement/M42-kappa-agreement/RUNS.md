@@ -59,3 +59,22 @@ L3: [62 37 81] 0.7611111111111112 0.624745466886454 0.64956761896138
 ```
 
 </div>
+
+## شکل خواندن داده
+
+اجرای `python3 figures/read_data.py` از پوشهٔ ماژول، بدون نمونه‌گیری تصادفی. سطر آغازین برای وارسی ورودی آمده است.
+
+~~~text
+M42_multiple.csv 60 rows
+ id  rater_a  rater_b  rater_c
+  1        2        2        2
+~~~
+
+## محاسبهٔ دستی با دادهٔ M42_multiple.csv
+
+~~~text
+python3 python/hand_check.py
+left 44
+right 60
+result 0.7333333333333333
+~~~

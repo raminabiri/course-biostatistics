@@ -90,4 +90,52 @@
 
 [درس پیش](../../../phase-07-correlation-agreement/M41-partial-other-coefficients/lessons/README.md) · [درس بعد](../../../phase-07-correlation-agreement/M43-icc-bland-altman-method-comparison/lessons/README.md)
 
+## محاسبه با دادهٔ کارگاه
+
+بدون تعدیل توافق تصادفی، چند سهم از دو ارزیابی نخست برابرند؟
+
+[جدول کارگاه](../data/M42_multiple.csv) را باز کنید. پیش از اجرای [کد کوتاه](../python/hand_check.py) این دو مقدار را پیدا کنید.
+
+| نام در خروجی | آنچه از جدول می‌خوانیم | مقدار |
+|---|---|---:|
+| left | شمار سطرهای با دو کد برابر | 44 |
+| right | شمار سطرهای ارزیابی‌شده | 60 |
+
+عدد اول را بر عدد دوم تقسیم کنید. در سطر result، توافق خام ارزیاب A و B را می‌خوانید.
+
+`44 ÷ (60) ≈ 0.73333333`
+
+فراوانی زیاد یک رده می‌تواند توافق خام را بالا ببرد. پیش از داوری دربارهٔ کاپا توزیع انتخاب‌های هر ارزیاب را بخوانید.
+
+[تمرین سه‌مرحله‌ای و توضیح به همکار](../exercises/figure.md)
+
+## خواندن شکل کارگاه
+
+خانه‌های روی قطر چه معنایی دارند؟
+
+![جدول رنگی دو ارزیاب](../figures/read_data.png)
+
+**شکل ۱. جدول رنگی دو ارزیاب.** هر سطر و ستون یک ردهٔ ارزیابی است. روی قطر هر دو ارزیاب همان رده را برگزیده‌اند. برای کاپا باید توافقی را که از فراوانی‌های حاشیه‌ای انتظار می‌رود نیز محاسبه کنید.
+
+[دادهٔ ساختگی](../data/M42_multiple.csv) · [کد بازسازی شکل](../figures/read_data.py) · [تمرین توضیح به همکار](../exercises/figure.md)
+
+<details>
+<summary>فیلم‌های تکمیلی این ماژول</summary>
+
+گزینش بر پایهٔ عنوان صفحهٔ ناشر در یوتیوب است. پخش و محتوای کامل وارسی نشده‌اند.
+
+- [Cohen's Kappa (Inter-Rater-Reliability)](https://www.youtube.com/watch?v=z4CiQPV0Mgw) — پیشرفته
+
+- [Cohen's Kappa Inter-rater Reliability Test Tutorial Using SPSS 16](https://www.youtube.com/watch?v=VjbRUWDMtjk) — پیشرفته
+
+</details>
+
+## برای مطالعهٔ بیشتر
+
+فصل‌های پیشنهادی از درس‌نامه‌های گروه آمار دانشگاه ایالتی پنسیلوانیا برای مرور موضوع و پیش‌نیازهای آن انتخاب شده‌اند.
+
+- [STAT 504 · 3  Two-Way Tables: Independence and Association](https://online.stat.psu.edu/stat504/Lesson03)
+- [STAT 504 · 1  Introduction to Discrete Data](https://online.stat.psu.edu/stat504/Lesson01)
+- [STAT 504 · 4  Tests for Ordinal Data and Small Samples](https://online.stat.psu.edu/stat504/Lesson04)
+
 </div>

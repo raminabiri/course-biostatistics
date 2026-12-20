@@ -113,3 +113,43 @@ left 4
 right 10
 result 0.4
 ~~~
+
+## بازسازی فرمول‌ها از سطرهای کارگاه
+
+~~~text
+Rscript --vanilla r/count_check.R
+  group events exposure rate
+1     A     30      300 0.10
+2     B     70      500 0.14
+              Estimate Std. Error    z value     Pr(>|z|)
+(Intercept) -2.3025851  0.1825742 -12.611778 1.818437e-36
+groupB       0.3364722  0.2182179   1.541909 1.230956e-01
+  group exposure events manual
+1     A      100      8   10.0
+2     A      120     12   12.0
+3     A       80     10    8.0
+4     B      200     25   28.0
+5     B      160     22   22.4
+6     B      140     23   19.6
+           rate_ratio            unit_ratio converted.(Intercept)
+                  1.4                 100.0                  10.0
+     converted.groupB
+                  1.4
+           n         zero         mean     variance         size          nb0
+  10.0000000    4.0000000    2.0000000    7.1111111    0.7826087    0.3705570
+    poisson0     poisson1         gate     positive         zip0         zip1
+   0.1353353    0.2706706    0.2500000    0.7500000    0.3515015    0.2030029
+     hurdle1 conditional1      zipmean   hurdlemean
+   0.2347765    0.3130353    1.5000000    1.7347765
+  stratum a b count  r  s  n  e      part
+1      S1 0 0    12 20 20 40 10 0.3757174
+2      S1 0 1     8 20 20 40 10 0.4297032
+3      S1 1 0     8 20 20 40 10 0.4297032
+4      S1 1 1    12 20 20 40 10 0.3757174
+5      S2 0 0    18 30 30 60 15 0.5635760
+6      S2 0 1    12 30 30 60 15 0.6445548
+7      S2 1 0    12 30 30 60 15 0.6445548
+8      S2 1 1    18 30 30 60 15 0.5635760
+    cells      rank        df        G2         p
+8.0000000 6.0000000 2.0000000 4.0271027 0.1335137
+~~~

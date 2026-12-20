@@ -133,3 +133,49 @@ left 1
 right 10
 result 0.1
 ~~~
+
+## بازسازی محاسبات درس
+
+~~~text
+Rscript --vanilla r/risk_table.R
+        O         E         V     chisq         p
+3.0000000 2.1063492 1.2040338 0.6632802 0.4154043
+        logrank   breslow    tarone
+chisq 0.6632802 0.7538462 0.7672178
+p     0.4154043 0.3852612 0.3810791
+     t a b  n          U         V weighted
+[1,] 1 5 5 10  0.5000000 0.2500000        5
+[2,] 2 4 5  9 -0.4444444 0.2469136       -4
+[3,] 3 3 4  7  0.5714286 0.2448980        4
+[4,] 4 2 3  5  0.6000000 0.2400000        3
+[5,] 5 1 2  3 -0.3333333 0.2222222       -1
+    logrank breslow   tarone
+U 0.8936508       7 2.523954
+V 1.2040338      65 8.303175
+Call: survfit(formula = Surv(time, event) ~ group, data = d)
+
+                group=A
+ time n.risk n.event survival std.err lower 95% CI upper 95% CI
+    1      5       1    0.800   0.179       0.5161            1
+    2      4       0    0.800   0.179       0.5161            1
+    3      3       1    0.533   0.248       0.2142            1
+    4      2       1    0.267   0.226       0.0507            1
+    5      1       0    0.267   0.226       0.0507            1
+
+                group=B
+ time n.risk n.event survival std.err lower 95% CI upper 95% CI
+    2      5       1      0.8   0.179       0.5161            1
+    3      4       0      0.8   0.179       0.5161            1
+    4      3       0      0.8   0.179       0.5161            1
+    5      2       1      0.4   0.297       0.0935            1
+    6      1       0      0.4   0.297       0.0935            1
+
+Call: survfit(formula = Surv(time, event) ~ group, data = d)
+
+        n events rmean* se(rmean) median 0.95LCL 0.95UCL
+group=A 5      3    3.4     0.656      4       3      NA
+group=B 5      2    4.4     0.537      5       5      NA
+    * restricted mean with upper limit =  5
+ greenwood         se
+0.06162963 0.24825316
+~~~

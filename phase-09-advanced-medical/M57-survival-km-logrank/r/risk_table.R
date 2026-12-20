@@ -1,0 +1,13 @@
+library(survival)
+source("r/M57_L2.R")
+source("r/M57_L3.R")
+t <- sort(unique(d$time[d$event==1]))
+a <- sapply(t,function(z)sum(d$time>=z & d$group=="A"))
+b <- m[,"n"]-a
+print(cbind(t,a,b,m,weighted=m[,"U"]*a+m[,"U"]*b))
+print(rbind(U=colSums(w*m[,"U"]),V=colSums(w^2*m[,"V"])))
+km <- survfit(Surv(time,event)~group,d)
+print(summary(km,censored=TRUE))
+print(km,rmean=5)
+print(c(greenwood=(4/5*2/3)^2*(1/20+1/6),se=summary(km)$std.err[2]))
+stopifnot(abs(fit$chisq-stat["logrank"])<1e-10)

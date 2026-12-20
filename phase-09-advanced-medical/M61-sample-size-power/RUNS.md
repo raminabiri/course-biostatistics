@@ -107,3 +107,58 @@ left 5
 right 10
 result 0.5
 ~~~
+
+## بازسازی محاسبات درس
+
+~~~text
+Rscript --vanilla r/power_check.R
+        normal     exact ceil_normal ceil_exact
+[1,]  62.79104  63.76561          63         64
+[2,] 174.41955 175.38467         175        176
+  difference sd alpha power
+1          5 10  0.05   0.8
+2          3 10  0.05   0.8
+  z_alpha   z_power     ratio
+1.9599640 0.8416212 2.7777778
+   n total     power
+1 63   126 0.7951683
+2 64   128 0.8014596
+    n total     power
+1 175   350 0.7991335
+2 176   352 0.8013794
+ proportion correlation       anova
+  293.15129    84.92781    31.12903
+[1]  8 10 12
+         p1          p2          p0           u           v           n
+  0.2000000   0.3000000   0.2500000   1.2002279   0.5119382 293.1512855
+      total         rho      fisher       pairs      center     between
+588.0000000   0.3000000   0.3095196  85.0000000  10.0000000   4.0000000
+         sd      within   per_group           N
+  5.0000000  25.0000000  32.0000000  96.0000000
+          n       power
+293.0000000   0.7997966
+         n      power
+294.000000   0.801138
+         n      power
+31.0000000  0.7981908
+        n     power
+32.000000  0.811864
+     events       total equivalence
+   379.3517    950.0000    190.3077
+              q              hr           logHR events_required
+      0.5000000       0.7500000      -0.2876821     380.0000000
+fraction    total
+     0.3   1267.0
+fraction    total
+     0.4    950.0
+fraction    total
+     0.5    760.0
+         margin              sd true_difference           z_one       z_central
+       3.000000       10.000000        0.000000        1.644854        1.281552
+       coverage
+       0.900000
+         n         se      bound      power
+190.000000   1.025978   1.312416   0.799168
+          n          se       bound       power
+191.0000000   1.0232890   1.3168393   0.8018602
+~~~

@@ -90,3 +90,74 @@ left 54.0
 right 50.125
 result 3.875
 ~~~
+
+## بازسازی محاسبات درس
+
+~~~text
+Rscript --vanilla r/independent_check.R
+L1: 1.768441 13.70971
+L2: 1.768441 0.09876122
+L3: 0.04961045 -0.8340007 8.584001
+         n       mean   variance         sd         ss          v
+  8.000000  54.000000  22.000000   4.690416 154.000000   2.750000
+         n       mean   variance         sd         ss          v
+  8.000000  50.125000  16.410714   4.051014 114.875000   2.051339
+
+	Welch Two Sample t-test
+
+data:  a and b
+t = 1.7684, df = 13.71, p-value = 0.09922
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.8340007  8.5840007
+sample estimates:
+mean of x mean of y
+   54.000    50.125
+
+
+	Two Sample t-test
+
+data:  a and b
+t = 1.7684, df = 14, p-value = 0.09876
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.8246477  8.5746477
+sample estimates:
+mean of x mean of y
+   54.000    50.125
+
+
+	Welch Two Sample t-test
+
+data:  a and b
+t = 1.7684, df = 13.71, p-value = 0.04961
+alternative hypothesis: true difference in means is greater than 0
+95 percent confidence interval:
+ 0.009841974         Inf
+sample estimates:
+mean of x mean of y
+   54.000    50.125
+
+
+	Welch Two Sample t-test
+
+data:  b and a
+t = -1.7684, df = 13.71, p-value = 0.09922
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -8.5840007  0.8340007
+sample estimates:
+mean of x mean of y
+   50.125    54.000
+
+                       pooled   student     welch
+ 8.000000  8.000000 19.205357  2.191196  2.191196
+                       pooled   student     welch
+ 5.000000 20.000000 17.382764  2.084632  2.284849
+                       pooled   student     welch
+20.000000  5.000000 21.027950  2.292812  2.093357
+       delta  allocations      extreme            p
+3.875000e+00 1.287000e+04 1.430000e+03 1.111111e-01
+critical     half    alpha
+2.149055 4.709001 0.050000
+~~~

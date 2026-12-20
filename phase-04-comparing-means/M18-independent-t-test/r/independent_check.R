@@ -1,0 +1,18 @@
+source("r/M18_workshop.R")
+d <- read.csv("data/long.csv")
+wide <- read.csv("data/values.csv")
+stopifnot(all(wide$A==a),all(wide$B==b),all(d$value[d$group=="A"]==a),all(d$value[d$group=="B"]==b))
+for (g in list(a,b)) print(c(n=length(g),mean=mean(g),variance=var(g),sd=sd(g),ss=sum((g-mean(g))^2),v=var(g)/length(g)))
+print(w)
+print(s)
+print(t.test(a,b,alternative="greater"))
+print(t.test(b,a))
+for(ns in list(c(8,8),c(5,20),c(20,5))){
+ v <- c(var(a),var(b))
+ pooled <- sum((ns-1)*v)/sum(ns-1)
+ print(c(ns,pooled=pooled,student=sqrt(pooled*sum(1/ns)),welch=sqrt(sum(v/ns))))
+}
+delta <- mean(a)-mean(b)
+perms <- combn(d$value,length(a),function(g) mean(g)-(sum(d$value)-sum(g))/length(b))
+print(c(delta=delta,allocations=length(perms),extreme=sum(abs(perms)>=abs(delta)),p=mean(abs(perms)>=abs(delta))))
+print(c(critical=qt(.975,w$parameter),half=diff(w$conf.int)/2,alpha=.05))

@@ -102,3 +102,47 @@ measurements.csv 25 rows
   id group  value
 A001     A     73
 ~~~
+
+## بازسازی محاسبات درس
+
+~~~text
+Rscript --vanilla r/decision_check.R
+L1: 2 24
+L2: 0.02846992 0.05693985
+L3: -0.1277971 8.127797
+         n        sum       mean         ss         sd     target       diff
+        25       1350         54       2400         10         50          4
+     first     second  first_dev second_dev         se
+        73         39         19        -15          2
+    alpha     level      tail critical1 critical2    margin
+ 0.050000  0.950000  0.025000  1.710882  2.063899  4.127797
+     side
+"greater"
+          t          df           p       lower       upper
+ 2.00000000 24.00000000  0.02846992 50.57823584         Inf
+  side
+"less"
+         t         df          p      lower      upper
+ 2.0000000 24.0000000  0.9715301       -Inf 57.4217642
+       side
+"two.sided"
+          t          df           p       lower       upper
+ 2.00000000 24.00000000  0.05693985 49.87220288 58.12779712
+  left_area  right_area split_after
+ 0.02846992  0.02846992  0.10000000
+         shift   shifted_mean shifted_target
+            50            104            100
+         mu           t           p
+50.00000000  2.00000000  0.05693985
+        mu          t          p
+52.0000000  1.0000000  0.3272869
+mu  t  p
+54  0  1
+          mu            t            p
+60.000000000 -3.000000000  0.006205737
+~~~
+
+~~~text
+python3 figures/interval.py
+49.87220287674395 58.12779712325605 0.049999999999999954 0.049999999999999954
+~~~

@@ -121,3 +121,54 @@ left 59.6
 right 50.8
 result 8.800000000000004
 ~~~
+
+## بازسازی محاسبات درس
+
+~~~text
+Rscript --vanilla r/anova_check.R
+L1:
+            Df Sum Sq Mean Sq F value  Pr(>F)
+group        2  196.9   98.47   10.66 0.00218 **
+Residuals   12  110.8    9.23
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+L2:
+
+	One-way analysis of means (not assuming equal variances)
+
+data:  value and group
+F = 9.2664, num df = 2.0000, denom df = 7.4434, p-value = 0.009547
+
+Brown-Forsythe: 10.66426 0.00472002
+L3 contrast: 8.8
+  Tukey multiple comparisons of means
+    95% family-wise confidence level
+
+Fit: aov(formula = value ~ group, data = d)
+
+$group
+    diff        lwr       upr     p adj
+B-A  3.4 -1.7271129  8.527113 0.2211334
+C-A  8.8  3.6728871 13.927113 0.0016937
+C-B  5.4  0.2728871 10.527113 0.0389065
+
+[1] 0.102249807 0.001900489          NA 0.031507071
+  n    m   s2        ssb  ssw         w     share         v
+A 5 50.8  3.7  82.688889 14.8 1.3513514 0.5662156  2.466667
+B 5 54.2  6.7   2.222222 26.8 0.7462687 0.3126862  4.466667
+C 5 59.6 17.3 112.022222 69.2 0.2890173 0.1210981 11.533333
+          k           N       grand       first    within.A   between.A
+  3.0000000  15.0000000  54.8666667  48.0000000  -2.8000000  -4.0666667
+      total         ssb         ssw         sst         mse           F
+ -6.8666667 196.9333333 110.8000000 307.7333333   9.2333333  10.6642599
+       eta2          wm           h       welch         df2       bf_df
+  0.6399480  52.9287968   0.3582594   9.2663887   7.4433964   8.5761869
+     width.A         SE.A          t.C      raw_p.C     critical
+5.1271129253 1.9218047074 4.5790292667 0.0006334963 3.7729289594
+            A          B
+B 0.102249807         NA
+C 0.001900489 0.03150707
+      A  B  C
+[1,] 48 51 54
+[2,] 53 57 65
+~~~

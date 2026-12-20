@@ -93,3 +93,40 @@ left 0.3
 right 0.2
 result 0.09999999999999998
 ~~~
+
+## بازسازی محاسبات درس
+
+~~~text
+Rscript --vanilla r/effect_check.R
+L1: 0.5 0.4900662
+L2: 0.1 1.5 1.714286
+L3: 64 per group
+   n mean sd   ss
+1 20   54  8 1216
+2 20   50  8 1216
+        df     pooled      delta          d     approx          J    exact_g
+38.0000000  8.0000000  4.0000000  0.5000000  0.9801325  0.9801104  0.4900552
+[1] -1.121357  9.121357
+attr(,"conf.level")
+[1] 0.95
+     event
+group  0  1
+    A 70 30
+    B 80 20
+        pa         pb         rd     points         rr   relative         or
+ 0.3000000  0.2000000  0.1000000 10.0000000  1.5000000 50.0000000  1.7142857
+   reverse
+ 0.6666667
+     effect       alpha      target       exact           n       total
+  0.5000000   0.0500000   0.8000000  63.7656102  64.0000000 128.0000000
+     before       power        loss       enrol
+  0.7951683   0.8014596   0.1500000  76.0000000
+     effect       alpha      target       exact           n       total
+  0.2500000   0.0500000   0.8000000 252.1275018 253.0000000 506.0000000
+     before       power        loss       enrol
+  0.7998008   0.8013584   0.1500000 298.0000000
+        logOR            SE      critical
+    0.5389965     0.3318419     1.9599640     0.8945793     3.2850921
+       odds_a        odds_b alternative_d      retained
+    0.4285714     0.2500000     1.0000000     0.8500000
+~~~

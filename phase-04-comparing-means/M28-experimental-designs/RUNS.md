@@ -102,3 +102,116 @@ left 972.0
 right 15
 result 64.8
 ~~~
+
+## بازسازی محاسبات درس
+
+~~~text
+Rscript --vanilla r/design_check.R
+L1 block:
+Analysis of Variance Table
+
+Response: value
+          Df Sum Sq Mean Sq F value    Pr(>F)
+factor(u)  4 519.07 129.767 29.7176 7.506e-05 ***
+factor(w)  2  78.40  39.200  8.9771  0.009027 **
+Residuals  8  34.93   4.367
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+L1 Latin:
+Analysis of Variance Table
+
+Response: value
+          Df  Sum Sq Mean Sq F value    Pr(>F)
+factor(u)  3  66.687  22.229  7.9037 0.0165908 *
+factor(v)  3  33.688  11.229  3.9926 0.0703467 .
+factor(w)  3 243.187  81.062 28.8222 0.0005829 ***
+Residuals  6  16.875   2.812
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+L2: 9.618182 0.03617481 1.222222
+L3: 2.6 0.0007341631
+L3: period effect and treatment interval
+period
+   1.3
+   2.5 %   97.5 %
+1.467355 3.732645
+   w
+u    0  1  2
+  0 52 57 62
+  1 57 63 62
+  2 62 62 69
+  3 67 68 69
+  4 72 74 76
+
+    0 1 2
+  0 1 1 1
+  1 1 1 1
+  2 1 1 1
+  3 1 1 1
+  4 1 1 1
+     grand        row     method      first prediction   residual        sse
+  64.80000   57.00000   62.00000   52.00000   54.20000   -2.20000   34.93333
+   v
+u   0 1 2 3
+  0 0 1 2 3
+  1 1 2 3 0
+  2 2 3 0 1
+  3 3 0 1 2
+   w
+u    0  1  2  3
+  0 43 48 53 58
+  1 50 51 50 56
+  2 47 54 52 59
+  3 49 57 58 60
+
+    0 1 2 3
+  0 1 1 1 1
+  1 1 1 1 1
+  2 1 1 1 1
+  3 1 1 1 1
+
+    0 1 2 3
+  0 1 1 1 1
+  1 1 1 1 1
+  2 1 1 1 1
+  3 1 1 1 1
+     grand        row     method      first prediction   residual        sse
+   52.8125    50.5000    47.2500    43.0000    43.6250    -0.6250    16.8750
+                    Df Sum Sq Mean Sq
+factor(u)            1 88.167  88.167
+factor(u):factor(v)  4 36.667   9.167
+Residuals           18 77.000   4.278
+   v
+u   0 1 2
+  0 4 4 4
+  1 4 4 4
+  u v value
+1 0 0  42.0
+2 1 0  46.0
+3 0 1  45.0
+4 1 1  47.5
+5 0 2  44.0
+6 1 2  49.0
+  u    value
+1 0 43.66667
+2 1 47.50000
+        t.t       df.df           p
+-3.10131937  4.00000000  0.03617481
+   u v design.0 w.0 value.0 design.1 w.1 value.1 change
+56 0 0    cross   0    32.0    cross   1    36.7    4.7
+58 1 1    cross   1    36.2    cross   0    32.9   -3.3
+60 2 0    cross   0    31.9    cross   1    37.6    5.7
+62 3 1    cross   1    36.1    cross   0    33.8   -2.3
+64 4 0    cross   0    35.3    cross   1    38.5    3.2
+66 5 1    cross   1    36.0    cross   0    34.7   -1.3
+68 6 0    cross   0    35.2    cross   1    39.4    4.2
+70 7 1    cross   1    39.4    cross   0    39.1   -0.3
+72 8 0    cross   0    38.6    cross   1    40.3    1.7
+74 9 1    cross   1    39.3    cross   0    40.0    0.7
+   0    1
+ 3.9 -1.3
+method.0   period       df
+     2.6      1.3      8.0
+  column     labs     rows subjects    level
+   51.50     6.00    24.00    10.00     0.95
+~~~

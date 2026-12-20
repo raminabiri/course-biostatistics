@@ -16,80 +16,80 @@
 
 | رتبه | ماژول | میانگین | کل واژه | صفحه | شکل | فرمول | سطر احتمالی | مقدماتی | متوسط | پیشرفته | تمرین | پاسخ | بی‌پاسخ | فیلم |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | [M76](../phase-11-specialized/M76-cfa-sem/lessons/README.md) | 698.3 | 2095 | 3 | 3 | 0 | 9 | 0 | 0 | 0 | 30 | 30 | 0 | 3 |
-| 2 | [M41](../phase-07-correlation-agreement/M41-partial-other-coefficients/lessons/README.md) | 700.8 | 2803 | 4 | 4 | 0 | 18 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
-| 3 | [M18](../phase-04-comparing-means/M18-independent-t-test/lessons/README.md) | 703.8 | 2815 | 4 | 4 | 0 | 11 | 4 | 4 | 4 | 30 | 30 | 0 | 6 |
-| 4 | [M47](../phase-08-regression/M47-multiple-linear-regression/lessons/README.md) | 707.5 | 2830 | 4 | 4 | 0 | 21 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
-| 5 | [M57](../phase-09-advanced-medical/M57-survival-km-logrank/lessons/README.md) | 710.0 | 2840 | 4 | 4 | 0 | 15 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
-| 6 | [M23](../phase-04-comparing-means/M23-two-way-rm-mixed-anova/lessons/README.md) | 711.2 | 2845 | 4 | 4 | 0 | 17 | 3 | 3 | 3 | 30 | 30 | 0 | 7 |
-| 7 | [M46](../phase-08-regression/M46-simple-linear-regression/lessons/README.md) | 711.2 | 2845 | 4 | 4 | 0 | 26 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
-| 8 | [M64](../phase-09-advanced-medical/M64-bayesian/lessons/README.md) | 716.7 | 2150 | 3 | 3 | 0 | 10 | 0 | 0 | 0 | 30 | 30 | 0 | 4 |
-| 9 | [M24](../phase-04-comparing-means/M24-ancova/lessons/README.md) | 722.8 | 2891 | 4 | 4 | 0 | 22 | 3 | 3 | 3 | 30 | 30 | 0 | 6 |
-| 10 | [M58](../phase-09-advanced-medical/M58-survival-cox-multistate/lessons/README.md) | 723.4 | 3617 | 5 | 5 | 0 | 16 | 5 | 5 | 5 | 30 | 30 | 0 | 2 |
-| 11 | [M63](../phase-09-advanced-medical/M63-bootstrap-permutation/lessons/README.md) | 731.0 | 2193 | 3 | 3 | 0 | 7 | 0 | 0 | 0 | 30 | 30 | 0 | 3 |
-| 12 | [M75](../phase-11-specialized/M75-pca-efa/lessons/README.md) | 732.3 | 2197 | 3 | 3 | 0 | 7 | 0 | 0 | 0 | 30 | 30 | 0 | 3 |
-| 13 | [M16](../phase-03-inference/M16-assumptions-test-selection/lessons/README.md) | 734.2 | 3671 | 5 | 9 | 0 | 17 | 5 | 5 | 5 | 30 | 30 | 0 | 8 |
-| 14 | [M55](../phase-09-advanced-medical/M55-linear-mixed-models/lessons/README.md) | 741.2 | 2965 | 4 | 4 | 0 | 8 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
-| 15 | [M73](../phase-11-specialized/M73-laboratory-methods/lessons/README.md) | 748.8 | 2995 | 4 | 4 | 0 | 10 | 0 | 0 | 0 | 30 | 30 | 0 | 5 |
-| 16 | [M25](../phase-04-comparing-means/M25-hotelling-t2/lessons/README.md) | 752.8 | 3011 | 4 | 4 | 0 | 25 | 4 | 4 | 4 | 30 | 30 | 0 | 6 |
-| 17 | [M80](../phase-11-specialized/M80-microbiome/lessons/README.md) | 755.3 | 2266 | 3 | 3 | 0 | 5 | 0 | 0 | 0 | 30 | 30 | 0 | 2 |
-| 18 | [M81](../phase-11-specialized/M81-prediction-ml/lessons/README.md) | 779.0 | 2337 | 3 | 3 | 0 | 4 | 0 | 0 | 0 | 30 | 30 | 0 | 3 |
-| 19 | [M62](../phase-09-advanced-medical/M62-missing-data-imputation/lessons/README.md) | 790.0 | 3160 | 4 | 4 | 0 | 9 | 2 | 2 | 2 | 30 | 30 | 0 | 2 |
-| 20 | [M34](../phase-06-categorical/M34-one-proportion-goodness-of-fit/lessons/README.md) | 796.5 | 3186 | 4 | 4 | 0 | 14 | 3 | 3 | 3 | 30 | 30 | 0 | 7 |
-| 21 | [M30](../phase-05-nonparametric/M30-sign-wilcoxon-runs/lessons/README.md) | 804.8 | 3219 | 4 | 4 | 0 | 11 | 3 | 3 | 3 | 30 | 30 | 0 | 6 |
-| 22 | [M33](../phase-05-nonparametric/M33-factorial-nonparametric/lessons/README.md) | 810.5 | 3242 | 4 | 5 | 0 | 28 | 3 | 3 | 3 | 30 | 30 | 0 | 7 |
-| 23 | [M70](../phase-10-time-space-surveillance/M70-time-series/lessons/README.md) | 823.0 | 2469 | 3 | 3 | 0 | 7 | 0 | 0 | 0 | 30 | 30 | 0 | 2 |
-| 24 | [M22](../phase-04-comparing-means/M22-repeated-measures-anova/lessons/README.md) | 828.0 | 3312 | 4 | 5 | 0 | 14 | 3 | 3 | 3 | 30 | 30 | 0 | 7 |
-| 25 | [M51](../phase-08-regression/M51-multinomial-ordinal-logistic/lessons/README.md) | 866.7 | 2600 | 3 | 3 | 0 | 10 | 3 | 3 | 3 | 30 | 30 | 0 | 2 |
-| 26 | [M77](../phase-11-specialized/M77-cluster-heatmap/lessons/README.md) | 871.0 | 871 | 1 | 1 | 0 | 4 | 0 | 0 | 0 | 30 | 30 | 0 | 3 |
-| 27 | [M32](../phase-05-nonparametric/M32-kruskal-friedman-k-groups/lessons/README.md) | 882.0 | 3528 | 4 | 4 | 0 | 16 | 3 | 3 | 3 | 30 | 30 | 0 | 8 |
-| 28 | [M12](../phase-02-probability/M12-sampling-distribution-clt/lessons/README.md) | 908.8 | 3635 | 4 | 6 | 0 | 9 | 4 | 4 | 4 | 30 | 30 | 0 | 6 |
-| 29 | [M10](../phase-02-probability/M10-discrete-distributions/lessons/README.md) | 911.0 | 3644 | 4 | 4 | 0 | 31 | 4 | 4 | 4 | 30 | 30 | 0 | 9 |
-| 30 | [M11](../phase-02-probability/M11-continuous-distributions-normality/lessons/README.md) | 953.2 | 3813 | 4 | 6 | 0 | 31 | 4 | 4 | 4 | 30 | 30 | 0 | 7 |
-| 31 | [M78](../phase-11-specialized/M78-discriminant-multivariate/lessons/README.md) | 968.0 | 968 | 1 | 1 | 0 | 3 | 0 | 0 | 0 | 30 | 30 | 0 | 2 |
-| 32 | [M21](../phase-04-comparing-means/M21-two-way-factorial-anova/lessons/README.md) | 981.8 | 3927 | 4 | 4 | 0 | 35 | 4 | 4 | 4 | 30 | 30 | 0 | 5 |
-| 33 | [M65](../phase-09-advanced-medical/M65-mediation-moderation/lessons/README.md) | 1049.0 | 1049 | 1 | 1 | 0 | 4 | 0 | 0 | 0 | 30 | 30 | 0 | 3 |
-| 34 | [M68](../phase-09-advanced-medical/M68-meta-analysis/lessons/README.md) | 1057.0 | 1057 | 1 | 1 | 0 | 7 | 0 | 0 | 0 | 30 | 30 | 0 | 3 |
-| 35 | [M79](../phase-11-specialized/M79-gene-expression-genetics/lessons/README.md) | 1062.0 | 1062 | 1 | 1 | 0 | 3 | 0 | 0 | 0 | 30 | 30 | 0 | 2 |
-| 36 | [M74](../phase-11-specialized/M74-censored-dilution-lab-data/lessons/README.md) | 1067.0 | 1067 | 1 | 1 | 0 | 4 | 0 | 0 | 0 | 30 | 30 | 0 | 2 |
-| 37 | [M67](../phase-09-advanced-medical/M67-clinical-trials/lessons/README.md) | 1075.0 | 1075 | 1 | 1 | 0 | 2 | 0 | 0 | 0 | 30 | 30 | 0 | 3 |
-| 38 | [M72](../phase-10-time-space-surveillance/M72-spatial-regression-spatiotemporal/lessons/README.md) | 1099.0 | 1099 | 1 | 1 | 0 | 5 | 0 | 0 | 0 | 30 | 30 | 0 | 3 |
-| 39 | [M19](../phase-04-comparing-means/M19-paired-t-test/lessons/README.md) | 1108.8 | 4435 | 4 | 6 | 0 | 21 | 4 | 4 | 4 | 30 | 30 | 0 | 5 |
-| 40 | [M71](../phase-10-time-space-surveillance/M71-disease-mapping-spatial-clusters/lessons/README.md) | 1111.0 | 1111 | 1 | 1 | 0 | 3 | 0 | 0 | 0 | 30 | 30 | 0 | 2 |
-| 41 | [M69](../phase-09-advanced-medical/M69-complex-survey/lessons/README.md) | 1136.0 | 1136 | 1 | 1 | 0 | 4 | 0 | 0 | 0 | 30 | 30 | 0 | 3 |
-| 42 | [M17](../phase-04-comparing-means/M17-one-sample-t-z-test/lessons/README.md) | 1168.0 | 4672 | 4 | 4 | 0 | 15 | 0 | 4 | 4 | 30 | 30 | 0 | 7 |
-| 43 | [M66](../phase-09-advanced-medical/M66-causal-inference/lessons/README.md) | 1206.0 | 1206 | 1 | 1 | 0 | 5 | 0 | 0 | 0 | 30 | 30 | 0 | 2 |
-| 44 | [M09](../phase-02-probability/M09-probability-bayes/lessons/README.md) | 1267.5 | 5070 | 4 | 4 | 0 | 43 | 0 | 4 | 4 | 30 | 30 | 0 | 6 |
-| 45 | [M42](../phase-07-correlation-agreement/M42-kappa-agreement/lessons/README.md) | 1271.2 | 5085 | 4 | 4 | 0 | 15 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
-| 46 | [M49](../phase-08-regression/M49-binary-logistic/lessons/README.md) | 1278.0 | 5112 | 4 | 4 | 0 | 25 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
-| 47 | [M82](../phase-12-reporting-capstone/M82-reporting-reproducibility/lessons/README.md) | 1367.0 | 1367 | 1 | 1 | 0 | 5 | 0 | 0 | 0 | 30 | 30 | 0 | 6 |
-| 48 | [M29](../phase-04-comparing-means/M29-equivalence-noninferiority/lessons/README.md) | 1368.5 | 5474 | 4 | 5 | 0 | 18 | 3 | 3 | 3 | 30 | 30 | 0 | 7 |
-| 49 | [M27](../phase-04-comparing-means/M27-mancova/lessons/README.md) | 1428.5 | 5714 | 4 | 6 | 0 | 24 | 3 | 3 | 4 | 30 | 30 | 0 | 7 |
-| 50 | [M38](../phase-06-categorical/M38-cochran-mantel-haenszel/lessons/README.md) | 1441.8 | 5767 | 4 | 4 | 0 | 15 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
-| 51 | [M36](../phase-06-categorical/M36-trend-ordinal-tables/lessons/README.md) | 1467.5 | 5870 | 4 | 4 | 0 | 24 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
-| 52 | [M31](../phase-05-nonparametric/M31-mann-whitney-two-groups/lessons/README.md) | 1476.5 | 5906 | 4 | 9 | 0 | 20 | 3 | 3 | 3 | 30 | 30 | 0 | 6 |
-| 53 | [M45](../phase-07-correlation-agreement/M45-multiple-testing/lessons/README.md) | 1495.8 | 5983 | 4 | 4 | 0 | 15 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
-| 54 | [M08](../phase-01-descriptive/M08-data-visualization/lessons/README.md) | 1544.8 | 6179 | 4 | 14 | 2 | 15 | 4 | 4 | 4 | 30 | 30 | 0 | 4 |
-| 55 | [M44](../phase-07-correlation-agreement/M44-reliability-irt/lessons/README.md) | 1554.8 | 6219 | 4 | 4 | 0 | 18 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
-| 56 | [M43](../phase-07-correlation-agreement/M43-icc-bland-altman-method-comparison/lessons/README.md) | 1577.5 | 6310 | 4 | 4 | 0 | 26 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
-| 57 | [M52](../phase-08-regression/M52-glm-count-loglinear/lessons/README.md) | 1627.2 | 6509 | 4 | 4 | 0 | 20 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
-| 58 | [M59](../phase-09-advanced-medical/M59-competing-risks/lessons/README.md) | 1632.7 | 4898 | 3 | 5 | 0 | 12 | 3 | 3 | 3 | 30 | 30 | 0 | 2 |
-| 59 | [M54](../phase-08-regression/M54-model-selection-validation/lessons/README.md) | 1692.2 | 6769 | 4 | 4 | 0 | 17 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
-| 60 | [M53](../phase-08-regression/M53-nonlinear-dose-response-growth/lessons/README.md) | 1717.0 | 6868 | 4 | 4 | 0 | 27 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
-| 61 | [M40](../phase-07-correlation-agreement/M40-correlation/lessons/README.md) | 1727.8 | 6911 | 4 | 6 | 0 | 16 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
-| 62 | [M20](../phase-04-comparing-means/M20-one-way-anova/lessons/README.md) | 1746.5 | 6986 | 4 | 4 | 0 | 35 | 3 | 3 | 3 | 30 | 30 | 0 | 6 |
-| 63 | [M14](../phase-03-inference/M14-hypothesis-testing/lessons/README.md) | 1766.0 | 7064 | 4 | 6 | 0 | 8 | 4 | 4 | 4 | 30 | 30 | 0 | 8 |
-| 64 | [M37](../phase-06-categorical/M37-mcnemar-cochran-q/lessons/README.md) | 1815.0 | 7260 | 4 | 4 | 0 | 16 | 4 | 4 | 4 | 30 | 30 | 0 | 3 |
-| 65 | [M15](../phase-03-inference/M15-effect-size-power/lessons/README.md) | 1828.2 | 7313 | 4 | 4 | 0 | 30 | 4 | 4 | 4 | 30 | 30 | 0 | 5 |
-| 66 | [M07](../phase-01-descriptive/M07-categorical-frequency-tables/lessons/README.md) | 1835.2 | 7341 | 4 | 4 | 0 | 67 | 0 | 3 | 3 | 30 | 30 | 0 | 4 |
-| 67 | [M26](../phase-04-comparing-means/M26-manova/lessons/README.md) | 1838.5 | 7354 | 4 | 6 | 0 | 18 | 3 | 3 | 3 | 30 | 30 | 0 | 6 |
-| 68 | [M48](../phase-08-regression/M48-splines-robust-quantile/lessons/README.md) | 1869.8 | 7479 | 4 | 6 | 0 | 31 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
-| 69 | [M39](../phase-06-categorical/M39-epidemiologic-measures/lessons/README.md) | 1875.0 | 7500 | 4 | 6 | 0 | 24 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
-| 70 | [M13](../phase-03-inference/M13-estimation-confidence-intervals/lessons/README.md) | 1916.5 | 7666 | 4 | 6 | 0 | 37 | 4 | 4 | 4 | 30 | 30 | 0 | 6 |
-| 71 | [M28](../phase-04-comparing-means/M28-experimental-designs/lessons/README.md) | 1933.0 | 7732 | 4 | 4 | 0 | 18 | 3 | 3 | 3 | 30 | 30 | 0 | 6 |
-| 72 | [M35](../phase-06-categorical/M35-chi-square-fisher/lessons/README.md) | 1941.8 | 7767 | 4 | 6 | 0 | 30 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
-| 73 | [M60](../phase-09-advanced-medical/M60-diagnostic-accuracy-roc/lessons/README.md) | 1980.5 | 7922 | 4 | 6 | 0 | 18 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
-| 74 | [M61](../phase-09-advanced-medical/M61-sample-size-power/lessons/README.md) | 2019.0 | 8076 | 4 | 4 | 0 | 31 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
+| 1 | [M41](../phase-07-correlation-agreement/M41-partial-other-coefficients/lessons/README.md) | 700.8 | 2803 | 4 | 4 | 0 | 18 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
+| 2 | [M18](../phase-04-comparing-means/M18-independent-t-test/lessons/README.md) | 703.8 | 2815 | 4 | 4 | 0 | 11 | 4 | 4 | 4 | 30 | 30 | 0 | 6 |
+| 3 | [M47](../phase-08-regression/M47-multiple-linear-regression/lessons/README.md) | 707.5 | 2830 | 4 | 4 | 0 | 21 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
+| 4 | [M57](../phase-09-advanced-medical/M57-survival-km-logrank/lessons/README.md) | 710.0 | 2840 | 4 | 4 | 0 | 15 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
+| 5 | [M23](../phase-04-comparing-means/M23-two-way-rm-mixed-anova/lessons/README.md) | 711.2 | 2845 | 4 | 4 | 0 | 17 | 3 | 3 | 3 | 30 | 30 | 0 | 7 |
+| 6 | [M46](../phase-08-regression/M46-simple-linear-regression/lessons/README.md) | 711.2 | 2845 | 4 | 4 | 0 | 26 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
+| 7 | [M64](../phase-09-advanced-medical/M64-bayesian/lessons/README.md) | 716.7 | 2150 | 3 | 3 | 0 | 10 | 0 | 0 | 0 | 30 | 30 | 0 | 4 |
+| 8 | [M24](../phase-04-comparing-means/M24-ancova/lessons/README.md) | 722.8 | 2891 | 4 | 4 | 0 | 22 | 3 | 3 | 3 | 30 | 30 | 0 | 6 |
+| 9 | [M58](../phase-09-advanced-medical/M58-survival-cox-multistate/lessons/README.md) | 723.4 | 3617 | 5 | 5 | 0 | 16 | 5 | 5 | 5 | 30 | 30 | 0 | 2 |
+| 10 | [M63](../phase-09-advanced-medical/M63-bootstrap-permutation/lessons/README.md) | 731.0 | 2193 | 3 | 3 | 0 | 7 | 0 | 0 | 0 | 30 | 30 | 0 | 3 |
+| 11 | [M75](../phase-11-specialized/M75-pca-efa/lessons/README.md) | 732.3 | 2197 | 3 | 3 | 0 | 7 | 0 | 0 | 0 | 30 | 30 | 0 | 3 |
+| 12 | [M16](../phase-03-inference/M16-assumptions-test-selection/lessons/README.md) | 734.2 | 3671 | 5 | 9 | 0 | 17 | 5 | 5 | 5 | 30 | 30 | 0 | 8 |
+| 13 | [M55](../phase-09-advanced-medical/M55-linear-mixed-models/lessons/README.md) | 741.2 | 2965 | 4 | 4 | 0 | 8 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
+| 14 | [M73](../phase-11-specialized/M73-laboratory-methods/lessons/README.md) | 748.8 | 2995 | 4 | 4 | 0 | 10 | 0 | 0 | 0 | 30 | 30 | 0 | 5 |
+| 15 | [M25](../phase-04-comparing-means/M25-hotelling-t2/lessons/README.md) | 752.8 | 3011 | 4 | 4 | 0 | 25 | 4 | 4 | 4 | 30 | 30 | 0 | 6 |
+| 16 | [M80](../phase-11-specialized/M80-microbiome/lessons/README.md) | 755.3 | 2266 | 3 | 3 | 0 | 5 | 0 | 0 | 0 | 30 | 30 | 0 | 2 |
+| 17 | [M81](../phase-11-specialized/M81-prediction-ml/lessons/README.md) | 779.0 | 2337 | 3 | 3 | 0 | 4 | 0 | 0 | 0 | 30 | 30 | 0 | 3 |
+| 18 | [M62](../phase-09-advanced-medical/M62-missing-data-imputation/lessons/README.md) | 790.0 | 3160 | 4 | 4 | 0 | 9 | 2 | 2 | 2 | 30 | 30 | 0 | 2 |
+| 19 | [M34](../phase-06-categorical/M34-one-proportion-goodness-of-fit/lessons/README.md) | 796.5 | 3186 | 4 | 4 | 0 | 14 | 3 | 3 | 3 | 30 | 30 | 0 | 7 |
+| 20 | [M30](../phase-05-nonparametric/M30-sign-wilcoxon-runs/lessons/README.md) | 804.8 | 3219 | 4 | 4 | 0 | 11 | 3 | 3 | 3 | 30 | 30 | 0 | 6 |
+| 21 | [M33](../phase-05-nonparametric/M33-factorial-nonparametric/lessons/README.md) | 810.5 | 3242 | 4 | 5 | 0 | 28 | 3 | 3 | 3 | 30 | 30 | 0 | 7 |
+| 22 | [M70](../phase-10-time-space-surveillance/M70-time-series/lessons/README.md) | 823.0 | 2469 | 3 | 3 | 0 | 7 | 0 | 0 | 0 | 30 | 30 | 0 | 2 |
+| 23 | [M22](../phase-04-comparing-means/M22-repeated-measures-anova/lessons/README.md) | 828.0 | 3312 | 4 | 5 | 0 | 14 | 3 | 3 | 3 | 30 | 30 | 0 | 7 |
+| 24 | [M51](../phase-08-regression/M51-multinomial-ordinal-logistic/lessons/README.md) | 866.7 | 2600 | 3 | 3 | 0 | 10 | 3 | 3 | 3 | 30 | 30 | 0 | 2 |
+| 25 | [M77](../phase-11-specialized/M77-cluster-heatmap/lessons/README.md) | 871.0 | 871 | 1 | 1 | 0 | 4 | 0 | 0 | 0 | 30 | 30 | 0 | 3 |
+| 26 | [M32](../phase-05-nonparametric/M32-kruskal-friedman-k-groups/lessons/README.md) | 882.0 | 3528 | 4 | 4 | 0 | 16 | 3 | 3 | 3 | 30 | 30 | 0 | 8 |
+| 27 | [M12](../phase-02-probability/M12-sampling-distribution-clt/lessons/README.md) | 908.8 | 3635 | 4 | 6 | 0 | 9 | 4 | 4 | 4 | 30 | 30 | 0 | 6 |
+| 28 | [M10](../phase-02-probability/M10-discrete-distributions/lessons/README.md) | 911.0 | 3644 | 4 | 4 | 0 | 31 | 4 | 4 | 4 | 30 | 30 | 0 | 9 |
+| 29 | [M11](../phase-02-probability/M11-continuous-distributions-normality/lessons/README.md) | 953.2 | 3813 | 4 | 6 | 0 | 31 | 4 | 4 | 4 | 30 | 30 | 0 | 7 |
+| 30 | [M78](../phase-11-specialized/M78-discriminant-multivariate/lessons/README.md) | 968.0 | 968 | 1 | 1 | 0 | 3 | 0 | 0 | 0 | 30 | 30 | 0 | 2 |
+| 31 | [M21](../phase-04-comparing-means/M21-two-way-factorial-anova/lessons/README.md) | 981.8 | 3927 | 4 | 4 | 0 | 35 | 4 | 4 | 4 | 30 | 30 | 0 | 5 |
+| 32 | [M65](../phase-09-advanced-medical/M65-mediation-moderation/lessons/README.md) | 1049.0 | 1049 | 1 | 1 | 0 | 4 | 0 | 0 | 0 | 30 | 30 | 0 | 3 |
+| 33 | [M68](../phase-09-advanced-medical/M68-meta-analysis/lessons/README.md) | 1057.0 | 1057 | 1 | 1 | 0 | 7 | 0 | 0 | 0 | 30 | 30 | 0 | 3 |
+| 34 | [M79](../phase-11-specialized/M79-gene-expression-genetics/lessons/README.md) | 1062.0 | 1062 | 1 | 1 | 0 | 3 | 0 | 0 | 0 | 30 | 30 | 0 | 2 |
+| 35 | [M74](../phase-11-specialized/M74-censored-dilution-lab-data/lessons/README.md) | 1067.0 | 1067 | 1 | 1 | 0 | 4 | 0 | 0 | 0 | 30 | 30 | 0 | 2 |
+| 36 | [M67](../phase-09-advanced-medical/M67-clinical-trials/lessons/README.md) | 1075.0 | 1075 | 1 | 1 | 0 | 2 | 0 | 0 | 0 | 30 | 30 | 0 | 3 |
+| 37 | [M72](../phase-10-time-space-surveillance/M72-spatial-regression-spatiotemporal/lessons/README.md) | 1099.0 | 1099 | 1 | 1 | 0 | 5 | 0 | 0 | 0 | 30 | 30 | 0 | 3 |
+| 38 | [M19](../phase-04-comparing-means/M19-paired-t-test/lessons/README.md) | 1108.8 | 4435 | 4 | 6 | 0 | 21 | 4 | 4 | 4 | 30 | 30 | 0 | 5 |
+| 39 | [M71](../phase-10-time-space-surveillance/M71-disease-mapping-spatial-clusters/lessons/README.md) | 1111.0 | 1111 | 1 | 1 | 0 | 3 | 0 | 0 | 0 | 30 | 30 | 0 | 2 |
+| 40 | [M69](../phase-09-advanced-medical/M69-complex-survey/lessons/README.md) | 1136.0 | 1136 | 1 | 1 | 0 | 4 | 0 | 0 | 0 | 30 | 30 | 0 | 3 |
+| 41 | [M17](../phase-04-comparing-means/M17-one-sample-t-z-test/lessons/README.md) | 1168.0 | 4672 | 4 | 4 | 0 | 15 | 0 | 4 | 4 | 30 | 30 | 0 | 7 |
+| 42 | [M66](../phase-09-advanced-medical/M66-causal-inference/lessons/README.md) | 1206.0 | 1206 | 1 | 1 | 0 | 5 | 0 | 0 | 0 | 30 | 30 | 0 | 2 |
+| 43 | [M09](../phase-02-probability/M09-probability-bayes/lessons/README.md) | 1267.5 | 5070 | 4 | 4 | 0 | 43 | 0 | 4 | 4 | 30 | 30 | 0 | 6 |
+| 44 | [M42](../phase-07-correlation-agreement/M42-kappa-agreement/lessons/README.md) | 1271.2 | 5085 | 4 | 4 | 0 | 15 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
+| 45 | [M49](../phase-08-regression/M49-binary-logistic/lessons/README.md) | 1278.0 | 5112 | 4 | 4 | 0 | 25 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
+| 46 | [M82](../phase-12-reporting-capstone/M82-reporting-reproducibility/lessons/README.md) | 1367.0 | 1367 | 1 | 1 | 0 | 5 | 0 | 0 | 0 | 30 | 30 | 0 | 6 |
+| 47 | [M29](../phase-04-comparing-means/M29-equivalence-noninferiority/lessons/README.md) | 1368.5 | 5474 | 4 | 5 | 0 | 18 | 3 | 3 | 3 | 30 | 30 | 0 | 7 |
+| 48 | [M27](../phase-04-comparing-means/M27-mancova/lessons/README.md) | 1428.5 | 5714 | 4 | 6 | 0 | 24 | 3 | 3 | 4 | 30 | 30 | 0 | 7 |
+| 49 | [M38](../phase-06-categorical/M38-cochran-mantel-haenszel/lessons/README.md) | 1441.8 | 5767 | 4 | 4 | 0 | 15 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
+| 50 | [M36](../phase-06-categorical/M36-trend-ordinal-tables/lessons/README.md) | 1467.5 | 5870 | 4 | 4 | 0 | 24 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
+| 51 | [M31](../phase-05-nonparametric/M31-mann-whitney-two-groups/lessons/README.md) | 1476.5 | 5906 | 4 | 9 | 0 | 20 | 3 | 3 | 3 | 30 | 30 | 0 | 6 |
+| 52 | [M45](../phase-07-correlation-agreement/M45-multiple-testing/lessons/README.md) | 1495.8 | 5983 | 4 | 4 | 0 | 15 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
+| 53 | [M08](../phase-01-descriptive/M08-data-visualization/lessons/README.md) | 1544.8 | 6179 | 4 | 14 | 2 | 15 | 4 | 4 | 4 | 30 | 30 | 0 | 4 |
+| 54 | [M44](../phase-07-correlation-agreement/M44-reliability-irt/lessons/README.md) | 1554.8 | 6219 | 4 | 4 | 0 | 18 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
+| 55 | [M43](../phase-07-correlation-agreement/M43-icc-bland-altman-method-comparison/lessons/README.md) | 1577.5 | 6310 | 4 | 4 | 0 | 26 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
+| 56 | [M52](../phase-08-regression/M52-glm-count-loglinear/lessons/README.md) | 1627.2 | 6509 | 4 | 4 | 0 | 20 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
+| 57 | [M59](../phase-09-advanced-medical/M59-competing-risks/lessons/README.md) | 1632.7 | 4898 | 3 | 5 | 0 | 12 | 3 | 3 | 3 | 30 | 30 | 0 | 2 |
+| 58 | [M54](../phase-08-regression/M54-model-selection-validation/lessons/README.md) | 1692.2 | 6769 | 4 | 4 | 0 | 17 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
+| 59 | [M53](../phase-08-regression/M53-nonlinear-dose-response-growth/lessons/README.md) | 1717.0 | 6868 | 4 | 4 | 0 | 27 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
+| 60 | [M40](../phase-07-correlation-agreement/M40-correlation/lessons/README.md) | 1727.8 | 6911 | 4 | 6 | 0 | 16 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
+| 61 | [M20](../phase-04-comparing-means/M20-one-way-anova/lessons/README.md) | 1746.5 | 6986 | 4 | 4 | 0 | 35 | 3 | 3 | 3 | 30 | 30 | 0 | 6 |
+| 62 | [M14](../phase-03-inference/M14-hypothesis-testing/lessons/README.md) | 1766.0 | 7064 | 4 | 6 | 0 | 8 | 4 | 4 | 4 | 30 | 30 | 0 | 8 |
+| 63 | [M37](../phase-06-categorical/M37-mcnemar-cochran-q/lessons/README.md) | 1815.0 | 7260 | 4 | 4 | 0 | 16 | 4 | 4 | 4 | 30 | 30 | 0 | 3 |
+| 64 | [M15](../phase-03-inference/M15-effect-size-power/lessons/README.md) | 1828.2 | 7313 | 4 | 4 | 0 | 30 | 4 | 4 | 4 | 30 | 30 | 0 | 5 |
+| 65 | [M07](../phase-01-descriptive/M07-categorical-frequency-tables/lessons/README.md) | 1835.2 | 7341 | 4 | 4 | 0 | 67 | 0 | 3 | 3 | 30 | 30 | 0 | 4 |
+| 66 | [M26](../phase-04-comparing-means/M26-manova/lessons/README.md) | 1838.5 | 7354 | 4 | 6 | 0 | 18 | 3 | 3 | 3 | 30 | 30 | 0 | 6 |
+| 67 | [M48](../phase-08-regression/M48-splines-robust-quantile/lessons/README.md) | 1869.8 | 7479 | 4 | 6 | 0 | 31 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
+| 68 | [M39](../phase-06-categorical/M39-epidemiologic-measures/lessons/README.md) | 1875.0 | 7500 | 4 | 6 | 0 | 24 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
+| 69 | [M13](../phase-03-inference/M13-estimation-confidence-intervals/lessons/README.md) | 1916.5 | 7666 | 4 | 6 | 0 | 37 | 4 | 4 | 4 | 30 | 30 | 0 | 6 |
+| 70 | [M28](../phase-04-comparing-means/M28-experimental-designs/lessons/README.md) | 1933.0 | 7732 | 4 | 4 | 0 | 18 | 3 | 3 | 3 | 30 | 30 | 0 | 6 |
+| 71 | [M35](../phase-06-categorical/M35-chi-square-fisher/lessons/README.md) | 1941.8 | 7767 | 4 | 6 | 0 | 30 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
+| 72 | [M60](../phase-09-advanced-medical/M60-diagnostic-accuracy-roc/lessons/README.md) | 1980.5 | 7922 | 4 | 6 | 0 | 18 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
+| 73 | [M61](../phase-09-advanced-medical/M61-sample-size-power/lessons/README.md) | 2019.0 | 8076 | 4 | 4 | 0 | 31 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
+| 74 | [M76](../phase-11-specialized/M76-cfa-sem/lessons/README.md) | 2019.7 | 6059 | 3 | 3 | 0 | 13 | 3 | 3 | 3 | 30 | 30 | 0 | 3 |
 | 75 | [M56](../phase-09-advanced-medical/M56-glmm-gee/lessons/README.md) | 2040.2 | 8161 | 4 | 4 | 0 | 8 | 4 | 4 | 4 | 30 | 30 | 0 | 2 |
 | 76 | [M50](../phase-08-regression/M50-conditional-logistic/lessons/README.md) | 2048.3 | 6145 | 3 | 5 | 0 | 13 | 3 | 3 | 3 | 30 | 30 | 0 | 2 |
 | 77 | [M01](../phase-00-foundations/M01-data-and-variables/lessons/README.md) | 2071.8 | 10359 | 5 | 5 | 0 | 12 | 4 | 4 | 4 | 30 | 30 | 0 | 23 |
@@ -133,7 +133,6 @@
 | [M55-L1](../phase-09-advanced-medical/M55-linear-mixed-models/lessons/L1.md) | 364 | 1 | 0 | 0 | 1 | 1 | 1 |
 | [M34-L3](../phase-06-categorical/M34-one-proportion-goodness-of-fit/lessons/L3.md) | 365 | 1 | 0 | 1 | 1 | 1 | 1 |
 | [M41-L1](../phase-07-correlation-agreement/M41-partial-other-coefficients/lessons/L1.md) | 365 | 1 | 0 | 3 | 1 | 1 | 1 |
-| [M76-L1](../phase-11-specialized/M76-cfa-sem/lessons/L1.md) | 374 | 1 | 0 | 2 | 0 | 0 | 0 |
 | [M25-L1](../phase-04-comparing-means/M25-hotelling-t2/lessons/L1.md) | 376 | 1 | 0 | 5 | 1 | 1 | 1 |
 | [M73-L2](../phase-11-specialized/M73-laboratory-methods/lessons/L2.md) | 376 | 1 | 0 | 1 | 0 | 0 | 0 |
 | [M41-L2](../phase-07-correlation-agreement/M41-partial-other-coefficients/lessons/L2.md) | 378 | 1 | 0 | 3 | 1 | 1 | 1 |
@@ -142,7 +141,6 @@
 | [M73-L3](../phase-11-specialized/M73-laboratory-methods/lessons/L3.md) | 389 | 1 | 0 | 1 | 0 | 0 | 0 |
 | [M18-L1](../phase-04-comparing-means/M18-independent-t-test/lessons/L1.md) | 390 | 1 | 0 | 1 | 1 | 1 | 1 |
 | [M55-L2](../phase-09-advanced-medical/M55-linear-mixed-models/lessons/L2.md) | 393 | 1 | 0 | 0 | 1 | 1 | 1 |
-| [M76-L2](../phase-11-specialized/M76-cfa-sem/lessons/L2.md) | 396 | 1 | 0 | 1 | 0 | 0 | 0 |
 | [M25-L2](../phase-04-comparing-means/M25-hotelling-t2/lessons/L2.md) | 399 | 1 | 0 | 7 | 1 | 1 | 1 |
 | [M33-L1](../phase-05-nonparametric/M33-factorial-nonparametric/lessons/L1.md) | 408 | 1 | 0 | 4 | 1 | 1 | 1 |
 | [M75-L2](../phase-11-specialized/M75-pca-efa/lessons/L2.md) | 409 | 1 | 0 | 1 | 0 | 0 | 0 |
@@ -297,8 +295,8 @@
 | [M02-L5](../phase-00-foundations/M02-math-prerequisites/lessons/L5-tables-as-matrices.md) | 1318 | 1 | 0 | 21 | 1 | 1 | 1 |
 | [M24-README](../phase-04-comparing-means/M24-ancova/lessons/README.md) | 1319 | 1 | 0 | 10 | 0 | 0 | 0 |
 | [M63-README](../phase-09-advanced-medical/M63-bootstrap-permutation/lessons/README.md) | 1323 | 1 | 0 | 5 | 0 | 0 | 0 |
-| [M76-README](../phase-11-specialized/M76-cfa-sem/lessons/README.md) | 1325 | 1 | 0 | 6 | 0 | 0 | 0 |
 | [M50-L1](../phase-08-regression/M50-conditional-logistic/lessons/L1.md) | 1326 | 1 | 0 | 3 | 1 | 1 | 1 |
+| [M76-L1](../phase-11-specialized/M76-cfa-sem/lessons/L1.md) | 1335 | 1 | 0 | 2 | 1 | 1 | 1 |
 | [M49-L2](../phase-08-regression/M49-binary-logistic/lessons/L2.md) | 1337 | 1 | 0 | 3 | 1 | 1 | 1 |
 | [M75-README](../phase-11-specialized/M75-pca-efa/lessons/README.md) | 1350 | 1 | 0 | 4 | 0 | 0 | 0 |
 | [M61-L3](../phase-09-advanced-medical/M61-sample-size-power/lessons/L3.md) | 1354 | 1 | 0 | 5 | 1 | 1 | 1 |
@@ -307,6 +305,7 @@
 | [M80-README](../phase-11-specialized/M80-microbiome/lessons/README.md) | 1387 | 1 | 0 | 3 | 0 | 0 | 0 |
 | [M22-README](../phase-04-comparing-means/M22-repeated-measures-anova/lessons/README.md) | 1392 | 2 | 0 | 5 | 0 | 0 | 0 |
 | [M05-L3](../phase-01-descriptive/M05-central-tendency-dispersion/lessons/L3-sd-vs-sem.md) | 1417 | 1 | 0 | 20 | 0 | 1 | 1 |
+| [M76-L2](../phase-11-specialized/M76-cfa-sem/lessons/L2.md) | 1417 | 1 | 0 | 3 | 1 | 1 | 1 |
 | [M50-L2](../phase-08-regression/M50-conditional-logistic/lessons/L2.md) | 1439 | 2 | 0 | 2 | 1 | 1 | 1 |
 | [M81-README](../phase-11-specialized/M81-prediction-ml/lessons/README.md) | 1446 | 1 | 0 | 3 | 0 | 0 | 0 |
 | [M03-README](../phase-00-foundations/M03-population-sampling-study-design/lessons/README.md) | 1491 | 1 | 0 | 2 | 0 | 0 | 0 |
@@ -372,6 +371,7 @@
 | [M36-README](../phase-06-categorical/M36-trend-ordinal-tables/lessons/README.md) | 3210 | 1 | 0 | 14 | 1 | 1 | 1 |
 | [M08-README](../phase-01-descriptive/M08-data-visualization/lessons/README.md) | 3246 | 6 | 1 | 8 | 1 | 1 | 1 |
 | [M45-README](../phase-07-correlation-agreement/M45-multiple-testing/lessons/README.md) | 3266 | 1 | 0 | 8 | 1 | 1 | 1 |
+| [M76-README](../phase-11-specialized/M76-cfa-sem/lessons/README.md) | 3307 | 1 | 0 | 8 | 1 | 1 | 1 |
 | [M50-README](../phase-08-regression/M50-conditional-logistic/lessons/README.md) | 3380 | 2 | 0 | 8 | 1 | 1 | 1 |
 | [M44-README](../phase-07-correlation-agreement/M44-reliability-irt/lessons/README.md) | 3395 | 1 | 0 | 10 | 1 | 1 | 1 |
 | [M43-README](../phase-07-correlation-agreement/M43-icc-bland-altman-method-comparison/lessons/README.md) | 3453 | 1 | 0 | 14 | 1 | 1 | 1 |

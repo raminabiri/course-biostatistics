@@ -1,0 +1,21 @@
+source("r/M76_L1.R")
+print(d)
+print(c(unique_first=1-.8^2,path_a=.5,path_b=-.4,indirect=.5*(-.4)))
+source("r/M76_L2.R")
+print(s)
+print(s[1:3,4:6]/cross)
+L <- cbind(c(f,rep(0,3)),c(rep(0,3),a))
+Phi <- matrix(c(1,phi,phi,1),2)
+Theta <- diag(1-rowSums(L^2))
+print(diag(Theta))
+sigma <- L%*%Phi%*%t(L)+Theta
+stopifnot(max(abs(s-sigma))<1e-10)
+if(requireNamespace("lavaan",quietly=TRUE)){
+ print(packageVersion("lavaan"))
+ print(lavaan::lavInspect(fit,"converged"))
+ print(lavaan::fitMeasures(fit,c("npar","df","chisq","srmr","cfi","tli","rmsea")))
+ print(lavaan::lavInspect(fit,"est")$lambda)
+ print(c(nobs=lavaan::lavInspect(fit,"nobs"),entries=sum(lower.tri(s,diag=TRUE)),
+         max_residual=max(abs(s-lavaan::lavInspect(fit,"sigma.hat")))))
+ stopifnot(max(abs(s-lavaan::lavInspect(fit,"sigma.hat")))<1e-5)
+} else message("Optional lavaan checks skipped")

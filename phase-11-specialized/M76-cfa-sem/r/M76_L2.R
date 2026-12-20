@@ -10,7 +10,7 @@ print(list(f=f,a=a,phi=phi))
 if(requireNamespace("lavaan",quietly=TRUE)){
  model<-"fatigue =~ f1 + f2 + f3
 activity =~ a1 + a2 + a3"
- fit<-lavaan::cfa(model,sample.cov=s,sample.nobs=200,std.lv=TRUE,sample.cov.rescale=FALSE)
+ fit<-lavaan::cfa(model,sample.cov=s,sample.nobs=200,std.lv=TRUE,sample.cov.rescale=FALSE,correlation=FALSE)
  stopifnot(lavaan::lavInspect(fit,"converged"))
  print(lavaan::lavInspect(fit,"cor.lv"))
 }

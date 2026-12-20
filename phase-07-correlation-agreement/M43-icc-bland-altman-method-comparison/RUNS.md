@@ -75,3 +75,39 @@ left 44.2
 right 40
 result 4.200000000000003
 ~~~
+
+## بازسازی فرمول‌ها از سطرهای کارگاه
+
+~~~text
+Rscript --vanilla r/agreement_check.R
+L1: 1703.124 835.3345 2.045246 36.76563 0.957738 0.9585648 0.9976011 0.9788441
+L2: 8.343333 2.022497 4.37924 12.30743 0.956841
+L3: 1.063734 2.862202 1.06 3.35
+Analysis of Variance Table
+
+Response: value
+          Df Sum Sq Mean Sq F value    Pr(>F)
+person    23  39172 1703.12  832.72 < 2.2e-16 ***
+method     1    835  835.33  408.43 3.852e-16 ***
+Residuals 23     47    2.05
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+          n           k      person      method       error    absolute
+ 24.0000000   2.0000000 850.5391304  34.7203870   2.0452464   0.9585648
+consistency
+  0.9976011
+         a          b        mid difference          r multiplier     margin
+ 40.000000  44.200000  42.100000   4.200000   0.999504   1.960000   3.964093
+   outside
+  1.000000
+      r_after    bias_after      sd_after         trend
+ 9.995040e-01 -2.960956e-16  2.022497e+00  6.175051e-02
+       a2        b2      rise       run     slope     count   minimum    change
+ 44.00000  50.24000   6.04000   4.00000   1.51000 276.00000   0.51000  10.63734
+    ratio     slope intercept
+ 0.250000  1.064038  2.836034
+    ratio     slope intercept
+ 1.000000  1.063734  2.862202
+    ratio     slope intercept
+ 4.000000  1.063407  2.890374
+~~~

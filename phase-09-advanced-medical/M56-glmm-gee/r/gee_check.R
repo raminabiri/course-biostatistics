@@ -1,0 +1,17 @@
+if(requireNamespace("geepack", quietly=TRUE)){
+  source("r/M56_L2.R")
+  print(packageVersion("geepack"))
+  rho <- unname(fit$geese$alpha)
+  weights <- solve(rho^distance,rep(1,3))
+  weights <- weights/sum(weights)
+  means <- with(d,tapply(completed,list(group,time),mean))
+  p <- drop(means%*%weights)
+  print(c(rho=rho,weights=weights,p,OR=exp(diff(qlogis(p)))))
+  stopifnot(abs(diff(qlogis(p))-coef(fit)[2])<1e-5)
+  counts <- read.csv("data/M56_counts.csv")
+  counts$cluster <- match(counts$id,unique(counts$id))
+  mod <- geepack::geeglm(events~group+offset(log(exposure)),data=counts,id=cluster,
+                        family=poisson(),corstr="independence")
+  print(summary(mod)$coefficients)
+  stopifnot(abs(summary(mod)$coefficients[2,2]-.3227486)<1e-6)
+} else message("geepack unavailable; package-specific checks skipped")

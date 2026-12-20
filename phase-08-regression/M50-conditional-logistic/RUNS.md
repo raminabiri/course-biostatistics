@@ -86,3 +86,40 @@ left 12
 right 4
 result 3.0
 ~~~
+
+## بازسازی فرمول‌ها از سطرهای کارگاه
+
+~~~text
+Rscript --vanilla r/matched_check.R
+      total        same           b           c           n           q
+40.00000000 24.00000000 12.00000000  4.00000000 16.00000000  0.75000000
+         OR    reversed       level       alpha       lower       upper
+ 3.00000000  0.33333333  0.95000000  0.05000000  0.47622918  0.92733796
+     OR_low     OR_high        tail   two_sided
+ 0.90923198 12.76234447  0.03840637  0.07681274
+             coef exp(coef)  se(coef)        z   Pr(>|z|)
+exposure 1.098612         3 0.5773503 1.902852 0.05705982
+            coef exp(coef)  se(coef)        z   Pr(>|z|)
+exposed 1.386294         4 0.6123724 2.263809 0.02358585
+        exp(coef) exp(-coef) lower .95 upper .95
+exposed         4       0.25  1.204502  13.28349
+  set_id case exposed weights      prob
+1      1    1       1       4 0.6666667
+2      1    0       0       1 0.1666667
+3      1    0       0       1 0.1666667
+   set_id case exposed weights      prob
+34     12    1       0       1 0.1666667
+35     12    0       1       4 0.6666667
+36     12    0       0       1 0.1666667
+        cases exposed_cases          null        fitted          beta
+   12.0000000     8.0000000   -13.1833475   -10.4107587     1.3862944
+           OR     null_prob    one_of_two      combined
+    4.0000001     0.3333333     0.1666667     0.3333333
+~~~
+
+## شکل مجموعه‌های همسان
+
+~~~text
+python3 figures/sets.py
+sets, exposed case fraction, odds ratio 12 0.6666666666666666 3.9999999999999996
+~~~

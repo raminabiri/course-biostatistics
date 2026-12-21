@@ -1,0 +1,20 @@
+source("r/M30_workshop.R")
+d <- read.csv("data/practice.csv")
+p <- subset(d,design=="paired")
+x <- p$after-p$before
+r <- rank(abs(x))
+print(cbind(p,delta=x,r,positive=r*(x>0)))
+print(c(median=median(x),marginal=median(p$after)-median(p$before)))
+print(binom.test(sum(x>0),length(x))$conf.int)
+signs <- as.matrix(expand.grid(rep(list(0:1),length(x))))
+w <- drop(signs%*%r)
+print(table(rowSums(signs)))
+print(c(wminus=sum(r[x<0]),expect=mean(w),variance=mean((w-mean(w))^2),lower=sum(w<=8),upper=sum(w>=28)))
+walsh <- outer(x,x,"+")/2
+print(c(count=length(walsh[lower.tri(walsh,diag=TRUE)]),pseudo=median(walsh[lower.tri(walsh,diag=TRUE)])))
+z <- subset(d,design=="runs")$before
+print(rle(z))
+allr <- combn(length(z),sum(z),function(i)count_runs(as.numeric(seq_along(z)%in%i)))
+print(table(allr))
+print(c(average=mean(allr),var=mean((allr-mean(allr))^2),upper=sum(allr>=8),sorted=count_runs(sort(z))))
+stopifnot(abs(2*mean(w<=8)-wilcox.test(x,exact=TRUE)$p.value)<1e-10,abs(2*mean(allr>=8)-runs_test(z)["p"])<1e-10)

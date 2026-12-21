@@ -87,3 +87,48 @@ left 52.0
 right 52
 result 0.0
 ~~~
+
+## بازسازی محاسبات درس
+
+~~~text
+Rscript --vanilla r/signs.R
+data/practice.csv
+L1: positive, negative, zero, left p, two-sided p: 3 5 0 0.3632813 0.7265625
+L2: W+, two-sided p, exact: 8 0.1953125 TRUE
+L3:     runs         p
+8.0000000 0.7835498
+data/extended.csv
+L1: positive, negative, zero, left p, two-sided p: 8 14 2 0.1431394 0.2862787
+L2: W+, two-sided p, exact: 84 0.1661928 FALSE
+L3:        runs            p
+14.000000000  0.001926775
+  design id before after delta r positive
+1 paired  1     51    44    -7 7        0
+2 paired  2     52    55     3 3        3
+3 paired  3     53    51    -2 2        0
+4 paired  4     54    55     1 1        1
+5 paired  5     55    50    -5 5        0
+6 paired  6     56    50    -6 6        0
+7 paired  7     57    61     4 4        4
+8 paired  8     58    50    -8 8        0
+  median marginal
+    -3.5     -4.0
+[1] 0.08523341 0.75513678
+attr(,"conf.level")
+[1] 0.95
+
+ 0  1  2  3  4  5  6  7  8
+ 1  8 28 56 70 56 28  8  1
+  wminus   expect variance    lower    upper
+      28       18       51       25       25
+ count pseudo
+ 36.00  -2.25
+Run Length Encoding
+  lengths: int [1:8] 2 2 1 2 2 1 1 1
+  values : int [1:8] 1 0 1 0 1 0 1 0
+allr
+  2   3   4   5   6   7   8   9  10  11  12
+  2  10  50 100 200 200 200 100  50  10   2
+   average        var      upper     sorted
+  7.000000   2.727273 362.000000   2.000000
+~~~

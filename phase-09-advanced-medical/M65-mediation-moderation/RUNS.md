@@ -69,3 +69,24 @@ left 19
 right 12
 result 7
 ~~~
+
+## بازسازی محاسبات درس
+
+~~~text
+Rscript --vanilla r/contrast.R
+        low        high interaction    indirect       total
+          4           7           3           6          10
+  Tx Z  Y
+1  0 0 10
+2  0 1 12
+3  1 0 14
+4  1 1 19
+(Intercept)          Tx           Z        Tx:Z
+         10           4           2           3
+[1] 0
+(Intercept)          Tx    I(1 - Z) Tx:I(1 - Z)
+         12           7          -2          -3
+[1] 1.400000 1.583333
+       a        b   direct indirect    total
+       3        2        4        6       10
+~~~

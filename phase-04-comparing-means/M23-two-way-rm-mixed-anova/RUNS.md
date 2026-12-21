@@ -100,3 +100,78 @@ left 6.4
 right 4.5
 result 1.9000000000000004
 ~~~
+
+## بازسازی محاسبات درس
+
+~~~text
+Rscript --vanilla r/contrasts.R
+L1: time by condition
+               Df Sum Sq Mean Sq F value Pr(>F)
+time:condition  2  17.85   8.926   4.153 0.0295 *
+Residuals      22  47.28   2.149
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+L2: group 1 minus group 0 change
+
+	Two Sample t-test
+
+data:  wide$change[wide$group == 1] and wide$change[wide$group == 0]
+t = 3.0275, df = 10, p-value = 0.01273
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ 0.9021144 5.9312190
+sample estimates:
+mean of x mean of y
+ 6.916667  3.500000
+
+L3: time by group in condition 0
+           Df Sum Sq Mean Sq F value   Pr(>F)
+time        2 163.18   81.59  30.469 8.49e-07 ***
+group:time  2  17.93    8.97   3.348   0.0557 .
+Residuals  20  53.56    2.68
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+      start middle  end
+ [1,]   4.5    6.4  2.8
+ [2,]  -1.0    1.4  3.8
+ [3,]   4.5    7.4  4.8
+ [4,]  -1.0    2.4  5.8
+ [5,]   4.5    2.9  6.8
+ [6,]  -1.0    3.4  7.8
+ [7,]   4.5    3.9  3.3
+ [8,]   4.5    4.4  4.3
+ [9,]   4.5    4.9 10.8
+[10,]   4.5    5.4  6.3
+[11,]   4.5    5.9  7.3
+[12,]   4.5    6.4  2.8
+   start   middle      end
+3.125000 4.566667 5.550000
+[1]  3.020833 10.083333 12.687500
+       ss       err         F
+35.703889 94.569444  4.152956
+ [1] 6.5 2.0 3.0 4.0 5.0 0.5 9.0 4.5 5.5 6.5 7.5 8.5
+
+	Welch Two Sample t-test
+
+data:  change by group
+t = -3.0275, df = 9.6007, p-value = 0.01331
+alternative hypothesis: true difference in means between group 0 and group 1 is not equal to 0
+95 percent confidence interval:
+ -5.9454655 -0.8878678
+sample estimates:
+mean in group 0 mean in group 1
+       3.500000        6.916667
+
+       0        1
+4.600000 3.041667
+       linear       bend
+[1,] 17.51042  0.4201389
+[2,] 19.10417 34.4513889
+[1] 17.93056 53.55556
+Analysis of Variance Table
+
+Response: I(t0c0 - 2 * t1c0 + t2c0)
+              Df  Sum Sq Mean Sq F value Pr(>F)
+factor(group)  1   2.521  2.5208   0.122 0.7342
+Residuals     10 206.708 20.6708
+~~~

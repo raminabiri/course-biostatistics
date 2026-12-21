@@ -1,0 +1,5 @@
+source("r/M49_L1.R")
+print(d)
+source("r/M49_L2.R")
+source("r/M49_L3.R")
+print(d)

@@ -134,3 +134,29 @@ bin n p O E O-E observed_none expected_none event_term none_term sum
 total 6.485900537371128
 overall observed and expected 140 137.5
 ~~~
+
+## بازسازی محاسبات درس
+
+~~~text
+Rscript --vanilla r/reasoning.R
+(Intercept)     group_b
+ -0.4054651   0.8109302
+  1   2
+0.4 0.6
+[1] 2.25
+  group group_b completed not_completed
+1     A       0         8            12
+2     B       1        12             8
+  bin  n mean_prediction observed expected observed_rate component
+1   1 50            0.15        5      7.5          0.10 0.9803922
+2   2 50            0.25       15     12.5          0.30 0.6666667
+3   3 50            0.35       20     17.5          0.40 0.5494505
+4   4 50            0.55       25     27.5          0.50 0.5050505
+5   5 50            0.65       38     32.5          0.76 2.6593407
+6   6 50            0.80       37     40.0          0.74 1.1250000
+[1] 6.485901
+[1]   0.04545455   0.95454545 441.00000000
+  group group_b completed not_completed
+1     A       0         0            10
+2     B       1        10             0
+~~~

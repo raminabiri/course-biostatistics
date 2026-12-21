@@ -1,0 +1,11 @@
+source("r/M77_L1.R")
+rownames(x) <- d$id
+print(dist(x))
+print(scale(x))
+print(sapply(c("single","average","complete"),function(m)hclust(dist(x),method=m)$height))
+print(tree$merge)
+print(cutree(tree,h=3))
+print(c(total=fit$totss,within=fit$tot.withinss,between=fit$betweenss))
+print(combn(4,2,function(i)kmeans(x,x[i,],algorithm="Lloyd")$tot.withinss))
+print(as.matrix(dist(rbind(x,fit$centers)))[1:4,5:6])
+stopifnot(fit$totss==fit$tot.withinss+fit$betweenss)

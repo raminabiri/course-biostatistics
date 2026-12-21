@@ -69,3 +69,18 @@ left 8
 right 4
 result 4
 ~~~
+
+## بازسازی محاسبات درس
+
+~~~text
+Rscript --vanilla r/reasoning.R
+     raw adjusted       iv      did
+      -2        4        4        3
+  stratum treated_n control_n treated_mean control_mean
+1       0         8         2            8            4
+2       1         2         8           18           14
+       e treated control
+[1,] 0.8      10      10
+[2,] 0.2      10      10
+[1] 10 12 13  9
+~~~

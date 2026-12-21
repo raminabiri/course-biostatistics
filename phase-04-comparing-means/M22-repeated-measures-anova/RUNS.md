@@ -104,3 +104,79 @@ left 45.7
 right 41.2
 result 4.5
 ~~~
+
+## بازسازی محاسبات درس
+
+~~~text
+Rscript --vanilla r/contrasts.R
+L1: Time
+
+Error: id
+          Df Sum Sq Mean Sq F value Pr(>F)
+Residuals 11  951.1   86.46
+
+Error: id:time
+          Df Sum Sq Mean Sq F value  Pr(>F)
+time       2 163.18   81.59   25.11 2.1e-06 ***
+Residuals 22  71.49    3.25
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+L2: GG: 0.9045648 1.80913 19.90043 5.655069e-06
+L3: paired comparisons
+             p_raw       p_holm
+T1-T0 2.758923e-03 5.517847e-03
+T2-T0 2.291386e-05 6.874159e-05
+T2-T1 5.736406e-03 5.736406e-03
+
+	Paired t-test
+
+data:  wide[, i[1]] and wide[, i[2]]
+t = 6.9927, df = 11, p-value = 2.291e-05
+alternative hypothesis: true mean difference is not equal to 0
+95 percent confidence interval:
+ 3.568981 6.847685
+sample estimates:
+mean difference
+       5.208333
+
+       0        1        2
+48.80000 51.17500 54.00833
+     overall individual.1
+    51.32778     43.53333
+   time
+id           0          1          2
+  1  0.1944444 -1.6805556  1.4861111
+  2  1.5277778  0.1527778 -1.6805556
+  3  1.0277778  0.1527778 -1.1805556
+       id      time     error
+951.06556 163.18056  71.48611
+       total partial.time general.time
+1185.7322222    0.6953717    0.1376201
+   T1-T0 T2-T0 T2-T1
+1    0.5   6.5   6.0
+2    1.0   2.0   1.0
+3    1.5   3.0   1.5
+4    2.0   4.0   2.0
+5    2.5   5.0   2.5
+6    3.0   0.5  -2.5
+7    4.5   9.0   4.5
+8   -0.5   4.5   5.0
+9    5.5   5.5   0.0
+10   0.5   6.5   6.0
+11   6.5   7.5   1.0
+12   1.5   8.5   7.0
+   T1-T0    T2-T0    T2-T1
+4.596591 6.657197 8.242424
+           u          v
+u  2.2982955 -0.4576157
+v -0.4576157  4.2004419
+[1] 4.304808 2.193929
+      estimate        se          raw         holm
+T1-T0 2.375000 0.6189097 2.758923e-03 5.517847e-03
+T2-T0 5.208333 0.7448264 2.291386e-05 6.874159e-05
+T2-T1 2.833333 0.8287754 5.736406e-03 5.736406e-03
+                     multiplied     monotone
+T2-T0 2.291386e-05 6.874159e-05 6.874159e-05
+T1-T0 2.758923e-03 5.517847e-03 5.517847e-03
+T2-T1 5.736406e-03 5.736406e-03 5.736406e-03
+~~~

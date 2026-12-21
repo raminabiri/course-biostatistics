@@ -96,3 +96,43 @@ left 0.1
 right 0
 result 0.1
 ~~~
+
+## بازسازی محاسبات درس
+
+~~~text
+Rscript --vanilla r/validation.R
+  id   p y loss soft
+1  1 0.1 0 0.01 0.30
+2  2 0.2 1 0.64 0.35
+3  3 0.8 0 0.64 0.65
+4  4 0.9 1 0.01 0.70
+          auc   brier expected observed
+original 0.75 0.32500        2        2
+soft     0.75 0.25625        2        2
+constant 0.50 0.25000        2        2
+cut  tp  fp  fn  tn
+0.2 2.0 1.0 0.0 1.0
+cut  tp  fp  fn  tn
+0.5 1.0 1.0 1.0 1.0
+cut  tp  fp  fn  tn
+0.9 1.0 0.0 1.0 2.0
+(Intercept)         age      visits
+-7.06435239  0.08294326  0.30941633
+    id center age visits event         lp         p
+61 B01      B  58      1     0 -1.9442270 0.1251842
+62 B02      B  71      2     0 -0.5565483 0.3643465
+63 B03      B  49      3     0 -2.0718837 0.1118598
+               auc     brier expected observed
+reference 0.500000 0.2752778       17       27
+model     0.694725 0.2476454       17       27
+             Estimate Std. Error  z value    Pr(>|z|)
+(Intercept) 0.8775128  0.2866903 3.060839 0.002207177
+             Estimate Std. Error  z value    Pr(>|z|)
+(Intercept) 0.6559617  0.4244030 1.545610 0.122198701
+lp          0.7889933  0.3042738 2.593037 0.009513243
+      delta          se
+-0.02763241  0.02204703
+             2.5%      97.5%
+delta -0.07008265 0.01449275
+auc    0.55997879 0.82014671
+~~~

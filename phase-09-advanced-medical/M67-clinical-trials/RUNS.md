@@ -69,3 +69,19 @@ left 60
 right 100
 result 0.6
 ~~~
+
+## بازسازی محاسبات درس
+
+~~~text
+Rscript --vanilla r/reasoning.R
+          ITT      adherent design_effect
+    0.1000000     0.1541667     1.9500000
+      arm   n success adherent_n adherent_success
+1 program 100      60         80               55
+2 control 100      50         90               48
+      arm   n success adherent_n adherent_success rate  adherent rest
+1 program 100      60         80               55  0.6 0.6875000 0.25
+2 control 100      50         90               48  0.5 0.5333333 0.20
+  se
+0.07
+~~~

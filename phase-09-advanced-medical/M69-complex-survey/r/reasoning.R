@@ -1,0 +1,5 @@
+source("r/M69_L1.R")
+print(d)
+print(psu)
+print(squared)
+print(c(raw=mean(d$y),total=sum(d$weight),events=sum(d$weight*d$y)))

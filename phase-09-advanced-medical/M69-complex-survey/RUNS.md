@@ -69,3 +69,29 @@ left 6
 right 16
 result 0.375
 ~~~
+
+## بازسازی محاسبات درس
+
+~~~text
+Rscript --vanilla r/reasoning.R
+  prevalence           SE DEFF_example  (Intercept)     stratumB
+   0.3750000    0.1976424    1.5625000    0.7500000   -0.5000000
+  stratum psu weight y linearized
+1       A   1      1 1      0.625
+2       A   1      1 1      0.625
+3       A   2      1 0     -0.375
+4       A   2      1 1      0.625
+5       B   1      3 0     -1.125
+6       B   1      3 0     -1.125
+7       B   2      3 1      1.875
+8       B   2      3 0     -1.125
+  stratum psu linearized
+1       A   1       1.25
+2       B   1      -2.25
+3       A   2       0.25
+4       B   2       0.75
+A B
+1 9
+   raw  total events
+   0.5   16.0    6.0
+~~~

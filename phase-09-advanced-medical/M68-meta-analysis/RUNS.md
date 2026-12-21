@@ -71,3 +71,21 @@ left 6
 right 1
 result 5
 ~~~
+
+## بازسازی محاسبات درس
+
+~~~text
+Rscript --vanilla r/reasoning.R
+    common          Q         I2       tau2     random         SE
+ 3.0000000 14.0000000  0.8571429  6.0000000  3.0000000  1.5275252
+  study effect se
+1     A      1  1
+2     B      2  1
+3     C      6  1
+     w        wr contribution omit
+[1,] 1 0.1428571            4  4.0
+[2,] 1 0.1428571            1  3.5
+[3,] 1 0.1428571            9  1.5
+ seCommon        df
+0.5773503 2.0000000
+~~~

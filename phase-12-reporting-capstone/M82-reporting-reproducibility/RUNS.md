@@ -70,3 +70,17 @@ left 3
 right 6
 result 0.5
 ~~~
+
+## بازسازی محاسبات درس
+
+~~~text
+Rscript --vanilla r/reasoning.R
+  program   control
+0.5000000 0.1666667
+[1] 0.3333333
+      arm n improved
+1 program 6        3
+2 control 6        1
+available       low      high
+0.6000000 0.3333333 0.5000000
+~~~

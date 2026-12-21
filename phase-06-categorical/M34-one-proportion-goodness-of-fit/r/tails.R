@@ -1,0 +1,13 @@
+source("r/M34_workshop.R")
+m <- dbinom(0:n,n,.5)
+print(c(mass=m[k+1],strict=sum(m[(0:n)>k]),inclusive=sum(m[(0:n)>=k]),left=sum(m[(0:n)<=n-k])))
+print(cbind(k=0:10,mass=dbinom(0:10,10,.3)))
+print(c(se0=sqrt(.5*.5/n),sehat=sqrt(k/n*(1-k/n)/n),z_cc=z_cc))
+q <- qnorm(.975)
+ph <- k/n
+mid <- (ph+q^2/(2*n))/(1+q^2/n)
+half <- q*sqrt(ph*(1-ph)/n+q^2/(4*n^2))/(1+q^2/n)
+print(c(mid=mid,half=half,lower=mid-half,upper=mid+half))
+print(cbind(obs,expected,resid=gof$residuals,component=gof$residuals^2))
+print(c(patterns=choose(n+2,2),mass=dmultinom(obs,prob=p)))
+stopifnot(max(abs(c(mid-half,mid+half)-prop.test(k,n,correct=FALSE)$conf.int))<1e-10)

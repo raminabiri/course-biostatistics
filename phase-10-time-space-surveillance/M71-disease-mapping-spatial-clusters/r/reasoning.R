@@ -1,0 +1,5 @@
+source("r/M71_L1.R")
+print(d)
+print(w)
+print(z)
+print(c(cross=sum(w*outer(z,z)),ss=sum(z^2),edges=sum(w)))

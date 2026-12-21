@@ -73,3 +73,28 @@ left 5
 right 1
 result 5.0
 ~~~
+
+## بازسازی محاسبات درس
+
+~~~text
+Rscript --vanilla r/reasoning.R
+  area sir   smooth
+1    A   1 1.000000
+2    B   2 1.500000
+3    C   4 1.857143
+4    D   5 1.666667
+[1] 0.4
+  area x observed expected
+1    A 1       10       10
+2    B 2       10        5
+3    C 3        8        2
+4    D 4        5        1
+     [,1] [,2] [,3] [,4]
+[1,]    0    1    0    0
+[2,]    1    0    1    0
+[3,]    0    1    0    1
+[4,]    0    0    1    0
+[1] -2 -1  1  2
+cross    ss edges
+    6    10     6
+~~~

@@ -97,3 +97,94 @@ left 26.0
 right 37.53787878787879
 result 0.6926337033299697
 ~~~
+
+## بازسازی محاسبات درس
+
+~~~text
+Rscript --vanilla r/decisions.R
+      rank          p          q  a  b
+ [1,]    1 0.04166667 -1.7316644 48 43
+ [2,]    2 0.12500000 -1.1503494 50 44
+ [3,]    3 0.20833333 -0.8122178 51 46
+ [4,]    4 0.29166667 -0.5485223 51 47
+ [5,]    5 0.37500000 -0.3186394 52 48
+ [6,]    6 0.45833333 -0.1046335 53 49
+ [7,]    7 0.54166667  0.1046335 53 51
+ [8,]    8 0.62500000  0.3186394 54 53
+ [9,]    9 0.70833333  0.5485223 55 54
+[10,]   10 0.79166667  0.8122178 56 56
+[11,]   11 0.87500000  1.1503494 57 59
+[12,]   12 0.95833333  1.7316644 68 63
+               A         B
+mean   54.000000 51.083333
+median 53.000000 50.000000
+var    26.000000 37.537879
+sd      5.099020  6.126816
+aad     3.166667  4.916667
+mad     2.000000  4.000000
+Analysis of Variance Table
+
+Response: values
+          Df  Sum Sq Mean Sq F value Pr(>F)
+ind        1  18.375  18.375   1.285 0.2692
+Residuals 22 314.583  14.299
+
+	Bartlett test of homogeneity of variances
+
+data:  d
+Bartlett's K-squared = 0.35281, df = 1, p-value = 0.5525
+
+
+	Welch Two Sample t-test
+
+data:  a and b
+t = 1.2675, df = 21.298, p-value = 0.2186
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -1.864556  7.697889
+sample estimates:
+mean of x mean of y
+ 54.00000  51.08333
+
+    index    absdev         Z
+12.000000 14.000000  2.745626
+      excluded     mean median
+ [1,]       48 54.54545     53
+ [2,]       50 54.36364     53
+ [3,]       51 54.27273     53
+ [4,]       51 54.27273     53
+ [5,]       52 54.18182     53
+ [6,]       53 54.09091     53
+ [7,]       53 54.09091     53
+ [8,]       54 54.00000     53
+ [9,]       55 53.90909     53
+[10,]       56 53.81818     53
+[11,]       57 53.72727     53
+[12,]       68 52.72727     53
+
+	Welch Two Sample t-test
+
+data:  a[-i] and b
+t = 0.84506, df = 15.356, p-value = 0.411
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -2.494108  5.781987
+sample estimates:
+mean of x mean of y
+ 52.72727  51.08333
+
+       pair    reversed independent
+   2.466441   10.672465    2.301048
+
+	One Sample t-test
+
+data:  c(2, -1, 3)
+t = 1.1094, df = 2, p-value = 0.3828
+alternative hypothesis: true mean is not equal to 0
+95 percent confidence interval:
+ -3.837812  6.504478
+sample estimates:
+mean of x
+ 1.333333
+
+~~~

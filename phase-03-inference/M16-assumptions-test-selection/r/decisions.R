@@ -1,0 +1,16 @@
+d <- read.csv("data/M16_groups.csv")
+a <- d$A
+b <- d$B
+print(cbind(rank=seq_along(a),p=ppoints(length(a)),q=qnorm(ppoints(length(a))),a=sort(a),b=sort(b)))
+print(sapply(d,function(x)c(mean=mean(x),median=median(x),var=var(x),sd=sd(x),aad=mean(abs(x-median(x))),mad=mad(x,constant=1))))
+dev <- stack(lapply(d,function(x)abs(x-median(x))))
+print(anova(lm(values~ind,dev)))
+print(bartlett.test(d))
+print(t.test(a,b))
+i <- which.max(a)
+print(c(index=i,absdev=a[i]-mean(a),Z=(a[i]-mean(a))/sd(a)))
+print(cbind(excluded=a,mean=sapply(seq_along(a),function(i)mean(a[-i])),median=sapply(seq_along(a),function(i)median(a[-i]))))
+print(t.test(a[-i],b))
+print(c(pair=sd(a-b),reversed=sd(a-rev(b)),independent=sqrt(var(a)/length(a)+var(b)/length(b))))
+print(t.test(c(2,-1,3)))
+stopifnot(isTRUE(all.equal(t.test(a,b)$statistic,t.test(a,rev(b))$statistic)),sd(a-b)!=sd(a-rev(b)))

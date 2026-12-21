@@ -120,3 +120,60 @@ left 30
 right 3
 result 10.0
 ~~~
+
+## بازسازی محاسبات درس
+
+~~~text
+Rscript --vanilla r/shrinkage.R
+(Intercept)        time
+  34.583333    1.916667
+id = pdLogChol(1)
+            Variance    StdDev
+(Intercept) 353.5146260 18.8019846
+Residual      0.3560606  0.5967081
+   weight       icc
+0.9996644 0.9989938
+  id time  y population individual
+1  1    0 10   34.58333   9.758335
+2  1    1 12   36.50000  11.675001
+3  1    2 13   38.41667  13.591668
+         raw     shrunk
+1 -24.833333 -24.824999
+2 -14.833333 -14.828355
+3  -5.166667  -5.164933
+4   4.166667   4.165268
+5  14.833333  14.828355
+6  25.833333  25.824663
+1.time 2.time 3.time 4.time 5.time 6.time
+   1.5    2.0    2.0    2.0    1.5    2.5
+      slope    variance       noise         net
+ 1.91666667  0.14166667  0.17803030 -0.03636363
+(Intercept)           t
+  36.500000    1.916667
+id = pdDiag(t)
+            Variance     StdDev
+(Intercept) 3.535146e+02 1.880199e+01
+t           1.634480e-09 4.042870e-05
+Residual    3.560606e-01 5.967081e-01
+[1] "optim problem, convergence error code = 1\n  message = "
+            Value Std.Error DF   t-value      p-value
+(Intercept)    12  1.999990  8 6.0000300 0.0003233824
+groupB          2  2.828413  2 0.7071103 0.5527846168
+class_id = pdLogChol(1)
+            Variance StdDev
+(Intercept) 7.666586 2.768860
+Residual    1.000002 1.000001
+  class_id group  y
+1        1     A 10
+2        2     A 14
+3        3     B 12
+4        4     B 16
+            Estimate Std. Error   t value   Pr(>|t|)
+(Intercept)       12   2.000000 6.0000000 0.02667147
+groupB             2   2.828427 0.7071068 0.55278640
+            Estimate Std. Error  t value     Pr(>|t|)
+(Intercept)       12  0.9660918 12.42118 2.110662e-07
+groupB             2  1.3662601  1.46385 1.739484e-01
+      icc      deff        se
+0.8846141 2.7692282 2.8284130
+~~~

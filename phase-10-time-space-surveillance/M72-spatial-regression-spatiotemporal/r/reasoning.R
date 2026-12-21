@@ -1,0 +1,5 @@
+source("r/M72_L1.R")
+print(d)
+print(w)
+print(solve(diag(3)-.5*w))
+print(cbind(d,smooth))

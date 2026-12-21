@@ -1,0 +1,5 @@
+source("r/M42_workshop.R")
+print(tab)
+print(e)
+print(head(v))
+print(c(cf,cg))

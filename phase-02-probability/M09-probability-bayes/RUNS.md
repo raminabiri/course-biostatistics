@@ -103,3 +103,19 @@ left 90
 right 180
 result 0.5
 ~~~
+
+## بازسازی محاسبات درس
+
+~~~text
+Rscript --vanilla r/reasoning.R
+
+              1    2    3    4
+  baseline   90   10   90  810
+  low        90   10  990 8910
+      union.4 sensitivity.1    ppv_base.1     ppv_low.1
+   0.19000000    0.90000000    0.50000000    0.08333333
+
+               1     2     3     4
+  baseline 0.090 0.010 0.090 0.810
+  low      0.009 0.001 0.099 0.891
+~~~

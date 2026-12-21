@@ -109,3 +109,59 @@ left 5
 right 2
 result 3
 ~~~
+
+## بازسازی محاسبات درس
+
+~~~text
+Rscript --vanilla r/scales.R
+  slope unknown     LOD     LOQ
+   3.00    3.50    0.33    1.00
+               mean   sd   cv
+ 9.8 10.0 10.2 10.0  0.2  2.0
+ a.(Intercept)            b.x     assumed_sd unknown_signal        wrong.x
+      2.000000       3.000000       0.300000      12.500000       4.166667
+        step.x         center             xx
+      0.100000       2.500000      17.500000
+      AUC      Cmax      Tmax half_life
+     14.5       8.0       1.0       1.0
+     hour linear    mixed cumulative
+[1,]    1    4.0 4.000000        4.0
+[2,]    2    6.0 5.770780       10.0
+[3,]    3    3.0 2.885390       13.0
+[4,]    4    1.5 1.442695       14.5
+    lambda      mixed       tail      total
+ 0.6931472 14.0988653  1.4426950 15.9426950
+comparison    control
+         3          5
+delta_delta       ratio
+         -2           4
+  sample      group target reference delta
+1     A1    control     25        20     5
+2     A2    control     26        20     6
+3     A3    control     24        20     4
+4     B1 comparison     23        20     3
+5     B2 comparison     24        20     4
+6     B3 comparison     22        20     2
+
+	Welch Two Sample t-test
+
+data:  diffs$comparison and diffs$control
+t = -2.4495, df = 4, p-value = 0.07048
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -4.2669579  0.2669579
+sample estimates:
+mean of x mean of y
+        3         5
+
+[1]  0.8310701 19.2522871
+[1] 2 8
+$comparison
+arithmetic  geometric
+ 0.1458333  0.1250000
+
+$control
+arithmetic  geometric
+0.03645833 0.03125000
+
+~~~

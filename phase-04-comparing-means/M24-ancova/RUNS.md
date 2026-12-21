@@ -115,3 +115,92 @@ left 20.0
 right -0.2
 result 19.8
 ~~~
+
+## بازسازی محاسبات درس
+
+~~~text
+Rscript --vanilla r/adjusted.R
+L1: adjusted means at baseline 24
+       1        2
+48.94286 51.28571
+    2.5 %    97.5 %
+0.6718151 4.0138992
+Analysis of Variance Table
+
+Model 1: value ~ a + x
+Model 2: value ~ a * x
+  Res.Df    RSS Df  Sum of Sq  F Pr(>F)
+1      9 10.971
+2      8 10.971  1 1.7764e-15  0      1
+L2: A by B, then comparison of slopes
+Analysis of Variance Table
+
+Model 1: value ~ a + b + x
+Model 2: value ~ a * b + x
+  Res.Df    RSS Df Sum of Sq      F Pr(>F)
+1     20 23.158
+2     19 21.943  1     1.215 1.0521 0.3179
+Analysis of Variance Table
+
+Model 1: value ~ a * b + x
+Model 2: value ~ a * b * x
+  Res.Df    RSS Df Sum of Sq  F Pr(>F)
+1     19 21.943
+2     16 21.943  3         0  0      1
+L3: difference in change adjusted at baseline 24
+Analysis of Variance Table
+
+Model 1: change ~ x
+Model 2: change ~ x + a
+  Res.Df    RSS Df Sum of Sq      F Pr(>F)
+1     10 22.289
+2      9 17.638  1    4.6509 2.3732 0.1578
+       a
+1.442857
+     2.5 %     97.5 %
+-0.6759022  3.5616165
+  a baseline value
+1 0     22.5  46.5
+2 1     24.5  52.1
+             Estimate Std. Error   t value     Pr(>|t|)
+(Intercept) 48.942857  0.5306053 92.239674 1.048896e-14
+a            2.342857  0.7386941  3.171620 1.133641e-02
+x            1.628571  0.1866278  8.726307 1.098413e-05
+  a b x      fit
+1 0 0 0 48.94286
+2 1 0 0 51.28571
+3 0 1 0 52.77143
+4 1 1 0 56.01429
+(Intercept)           a           b           x         a:b
+  48.942857    2.342857    3.828571    1.628571    0.900000
+     2.5 %     97.5 %
+-0.9365315  2.7365315
+  (Intercept)             a             b             x           a:b
+ 4.894286e+01  2.342857e+00  3.828571e+00  1.628571e+00  9.000000e-01
+          a:x           b:x         a:b:x
+ 8.087797e-15  8.959358e-15 -7.131530e-15
+     x extra
+[1,] 0   0.0
+[2,] 1   0.4
+        b    effect        se
+0.0000000 2.3428571 0.6715325
+        b    effect        se
+1.0000000 3.2428571 0.6715325
+  a baseline change  x  end
+1 0       20   -0.2 -4 19.8
+2 0       21    2.1 -3 23.1
+3 0       22    1.4 -2 23.4
+4 0       23    3.7 -1 26.7
+5 0       24    0.0  0 24.0
+6 0       25    3.3  1 28.3
+(Intercept)           a
+   1.716667    2.100000
+               change       end
+(Intercept) 2.2095238 26.209524
+x           0.3285714  1.328571
+a           1.4428571  1.442857
+                 2.5 %    97.5 %
+(Intercept) 24.6876152 27.731432
+x            0.7932762  1.863867
+a           -0.6759022  3.561617
+~~~

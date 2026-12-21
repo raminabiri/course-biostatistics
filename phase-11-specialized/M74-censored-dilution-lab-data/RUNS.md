@@ -69,3 +69,22 @@ left 4
 right 2
 result 2
 ~~~
+
+## بازسازی محاسبات درس
+
+~~~text
+Rscript --vanilla r/reasoning.R
+   lower    upper GM_upper    above
+3.500000 5.500000 4.756828 0.500000
+  id     kind lower upper
+1  1     left     0     2
+2  2 interval     2     4
+3  3 interval     4     8
+4  4    exact     8     8
+  k min max
+4.0 0.5 0.5
+   k  min  max
+6.00 0.25 0.50
+  k min max
+  8   0   0
+~~~

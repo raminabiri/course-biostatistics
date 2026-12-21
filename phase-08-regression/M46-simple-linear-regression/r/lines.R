@@ -1,0 +1,20 @@
+source("r/M46_workshop.R")
+x <- a$minutes
+y <- a$score
+n <- length(x)
+xx <- sum((x-mean(x))^2)
+xy <- sum((x-mean(x))*(y-mean(y)))
+yy <- sum((y-mean(y))^2)
+s <- sigma(m)
+print(c(n=n,x=mean(x),y=mean(y),xx=xx,xy=xy,yy=yy,sse=deviance(m),s=s,df=n-2,critical=qt(.975,n-2)))
+print(cbind(a,fit=fitted(m),error=resid(m))[c(1,6,12),])
+grid <- data.frame(minutes=c(5,15,16,27))
+h <- 1/n+(grid$minutes-mean(x))^2/xx
+pi <- predict(m,grid,interval="prediction")
+print(cbind(grid,h,se=s*sqrt(h),future=s*sqrt(1+h),predict(m,grid,interval="confidence"),pi[,2:3]))
+m2 <- lm(score~I(minutes-15)*group,d)
+print(coef(summary(m2)))
+print(confint(m2))
+print(coef(lm(score~minutes,subset(d,group=="B"))))
+print(anova(lm(score~minutes+group,d),m2))
+stopifnot(abs(xy/xx-coef(m)[2])<1e-8,max(abs((pi[,3]-pi[,1])-qt(.975,n-2)*s*sqrt(1+h)))<1e-8)

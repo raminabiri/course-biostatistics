@@ -13,7 +13,7 @@ sex
 Female             7           13
 Male               4            6
 ```
-**جواب: ۷.** (ستون‌ها الفبایی مرتب شده‌اند، چون برای `cipro_res` ترتیب `categories` تعیین نکردیم. تمرین اضافه: با `pd.Categorical(..., categories=["Susceptible", "Resistant"])` ترتیب را درست کنید.)
+**پاسخ: ۷.** (ستون‌ها الفبایی مرتب شده‌اند، چون برای `cipro_res` ترتیب `categories` تعیین نکردیم. تمرین اضافه: با `pd.Categorical(..., categories=["Susceptible", "Resistant"])` ترتیب را درست کنید.)
 
 [بازگشت به تمرین‌ها](../python/README.md)
 

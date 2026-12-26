@@ -12,17 +12,50 @@
 
 برنامهٔ **آمار پزشکی و زیستی** با Tauri 2 و React ساخته می‌شود. در فهرست کناری می‌توانید فاز، ماژول و بخش درس را باز کنید. راهنماهای نرم‌افزار، تمرین‌ها، پاسخ‌ها و واژه‌نامه از همان محتوای مخزن خوانده می‌شوند و فایل‌های همراه درس داخل بسته قرار می‌گیرند.
 
-### دانلود و ساخت
+### نصب برنامه
 
-فایل‌های نصب منتشرشده، در صورت وجود، در بخش [Releases](https://github.com/raminabiri/course-biostatistics/releases) قرار می‌گیرند. برای ساخت از روی کد، مخزن را از **Code → Download ZIP** دریافت یا آن را clone کنید. Node.js سازگار با Vite، Rust و [پیش‌نیازهای Tauri برای سیستم‌عامل خود](https://v2.tauri.app/start/prerequisites/) را نصب کنید و از ریشهٔ مخزن اجرا کنید:
+فایل نصب را از صفحهٔ [Releases](https://github.com/raminabiri/course-biostatistics/releases/latest)، بخش **Assets**، دانلود کنید. نصب Node یا Rust لازم نیست.
+
+#### ویندوز ۱۰ و ۱۱
+1. فایلی را دانلود کنید که به `x64-setup.exe` ختم می‌شود.
+2. آن را اجرا کنید.
+3. اگر پیام SmartScreen آمد: **More info** و سپس **Run anyway**.
+
+#### لینوکس (Ubuntu 22.04 و بالاتر، Debian)
+فایل `amd64.deb` را دانلود کنید و در ترمینال بزنید:
+
+```bash
+sudo apt install ~/Downloads/*Biostatistics*amd64.deb
+```
+
+برای توزیع‌های دیگر از فایل `.AppImage` (پس از `chmod +x`) یا `.rpm` استفاده کنید.
+
+#### مک (Intel و Apple Silicon)
+1. فایل `universal.dmg` را دانلود و باز کنید.
+2. برنامه را به پوشهٔ **Applications** بکشید.
+3. برنامه امضای Apple ندارد. اگر مک آن را باز نکرد یا پیام «damaged» داد، در Terminal بزنید:
+
+```bash
+xattr -cr "/Applications/Biostatistics Course.app"
+```
+
+#### آیفون و آیپد (iOS)
+نسخهٔ نصبی iOS نداریم؛ از نسخهٔ وب استفاده کنید:
+
+1. در Safari نشانی <https://raminabiri.github.io/course-biostatistics/> را باز کنید.
+2. دکمهٔ **Share** و سپس **Add to Home Screen** را بزنید.
+
+این نسخه به اینترنت نیاز دارد و روی هر مرورگری (از جمله Android) هم کار می‌کند.
+
+### ساخت از روی کد
+
+[پیش‌نیازهای Tauri](https://v2.tauri.app/start/prerequisites/)، Node.js 22 و Rust را نصب کنید و از ریشهٔ مخزن اجرا کنید:
 
 ```bash
 cd desktop
 npm ci
 npm run tauri build
 ```
-
-خروجی نصب در `desktop/src-tauri/target/release/bundle/` ساخته می‌شود. برای اجرای توسعه از `npm run tauri dev` و برای بررسی نمای React در مرورگر از `npm run dev` در پوشهٔ `desktop` استفاده کنید.
 
 ### دریافت و بازسازی آیکون
 

@@ -1,6 +1,6 @@
 # Lesson rewrite rules
 
-Model lesson: `phase-00-foundations/M01-data-and-variables/lessons/L1-data-observation-variable.md`.
+Model lesson: `phase-00-biostatistics-basics/M01-data-and-variables/lessons/L1-data-observation-variable.md`.
 For lesson text these rules override WRITING_STYLE.md and the lesson format in SYLLABUS.md.
 
 ## Structure (Persian, inside `<div dir="rtl">`)

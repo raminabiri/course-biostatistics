@@ -2,7 +2,7 @@
 
 # M45 — آزمون‌های متعدد
 
-اگر هنوز با «آزمون فرضیه» آشنا نیستید، نخست [M14](../../phase-03-inference/M14-hypothesis-testing/lessons/README.md) را بخوانید.
+اگر هنوز با «آزمون فرضیه» آشنا نیستید، نخست [M14](../../phase-03-statistical-inference/M14-hypothesis-testing/lessons/README.md) را بخوانید.
 
 - [درس 1 — خانوادهٔ آزمون‌ها، بونفرونی و شیداک](lessons/README.md#lesson-1)
 - [درس 2 — هولم و هوخبرگ](lessons/README.md#lesson-2)

@@ -175,7 +175,7 @@ FDR=۵٪ تضمین نمی‌کند در یک اجرای خاص دقیقاً ۵�
 
 [فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
 
-[درس پیش](../../../phase-07-correlation-agreement/M44-reliability-irt/lessons/README.md) · [درس بعد](../../../phase-08-regression/M46-simple-linear-regression/lessons/README.md)
+[درس پیش](../../../phase-07-correlation-agreement/M44-reliability-irt/lessons/README.md) · [درس بعد](../../../phase-08-regression-modeling/M46-simple-linear-regression/lessons/README.md)
 
 ## محاسبه با دادهٔ کارگاه
 

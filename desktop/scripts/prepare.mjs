@@ -12,7 +12,7 @@ const phases = (await readdir(root, folderOptions))
   .map(entry => entry.name).sort((a, b) => Number(a.split('-')[1]) - Number(b.split('-')[1]));
 const syllabus = await readFile(join(root, 'SYLLABUS.md'), 'utf8');
 const titles = new Map([...syllabus.matchAll(/^\|\s*((?:M|P)\d+)\s*\|\s*\*\*(.*?)\*\*/gm)].map(([, id, title]) => [id, title]));
-const phaseTitles = new Map([...syllabus.matchAll(/^## فاز\s+(\d+)\s+—\s+(.*)$/gm)].map(([, number, title]) => [Number(number), title]));
+const phaseTitles = new Map([...syllabus.matchAll(/^## فاز\s+([0-9۰-۹]+)\s+—\s+(.*)$/gm)].map(([, number, title]) => [Number(number.replace(/[۰-۹]/g, d => '۰۱۲۳۴۵۶۷۸۹'.indexOf(d))), title]));
 const manifest = [];
 for (const phase of phases) {
   await cp(join(root, phase), join(output, phase), { recursive: true, filter: path => !/^(?:\.|__pycache__$)/.test(basename(path)) });
@@ -25,7 +25,8 @@ for (const phase of phases) {
       if (error.code === 'ENOENT') return [];
       throw error;
     });
-    const lessons = (files.includes('README.md') ? ['README.md'] : files.filter(file => /^L\d.*\.md$/.test(file)).sort());
+    const numbered = files.filter(file => /^L\d.*\.md$/.test(file)).sort();
+    const lessons = files.includes('advanced') ? [...numbered, `advanced/${id}-advanced.md`] : files.includes('README.md') ? ['README.md'] : numbered;
     const pages = [];
     for (const file of lessons) {
       const path = `${directory}/lessons/${file}`;

@@ -180,7 +180,7 @@ r بالا رابطهٔ علّی، توافق دو روش یا خطی بودن �
 
 [فایل‌ها، راهنمای هر بخش در پنج برنامه و خروجی واقعی R و Python](../RUNS.md)
 
-[درس پیش](../../../phase-06-categorical/M39-epidemiologic-measures/lessons/README.md) · [درس بعد](../../../phase-07-correlation-agreement/M41-partial-other-coefficients/lessons/README.md)
+[درس پیش](../../../phase-06-categorical-data/M39-epidemiologic-measures/lessons/README.md) · [درس بعد](../../../phase-07-correlation-agreement/M41-partial-other-coefficients/lessons/README.md)
 
 ## محاسبه با دادهٔ کارگاه
 

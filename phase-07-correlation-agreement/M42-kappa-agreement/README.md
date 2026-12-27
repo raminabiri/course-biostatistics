@@ -2,7 +2,7 @@
 
 # M42 — توافق برای دادهٔ طبقه‌ای
 
-اگر هنوز با «جدول‌های ۲×۲ و r×c (مستقل)» آشنا نیستید، نخست [M35](../../phase-06-categorical/M35-chi-square-fisher/lessons/README.md) را بخوانید.
+اگر هنوز با «جدول‌های ۲×۲ و r×c (مستقل)» آشنا نیستید، نخست [M35](../../phase-06-categorical-data/M35-chi-square-fisher/lessons/README.md) را بخوانید.
 
 - [درس 1 — درصد توافق و کاپای کوهن](lessons/README.md#lesson-1)
 - [درس 2 — کاپای وزنی برای رده‌های مرتب](lessons/README.md#lesson-2)

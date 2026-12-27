@@ -51,9 +51,10 @@ function Reader() {
     const controller = new AbortController();
     setError('');
     fetch(fileUrl(route.path), { signal: controller.signal }).then(response => {
-      if (!response.ok || response.headers.get('content-type')?.includes('text/html')) throw Error();
+      if (!response.ok) throw Error();
       return response.text();
-    }).then(text => setPage({ path: route.path, text }))
+    }).then(text => { if (/^\s*<!doctype html/i.test(text)) throw Error(); return text; })
+      .then(text => setPage({ path: route.path, text }))
       .catch(e => { if (e.name !== 'AbortError') setError('این صفحه در بستهٔ دوره پیدا نشد.'); });
     return () => controller.abort();
   }, [route.path]);
@@ -122,7 +123,7 @@ function Reader() {
         <summary>{phase.title}</summary>
         {phase.chapters.map(item => {
           const selected = item === chapter;
-          const sections = outlines[item.id]?.length ? outlines[item.id] : item.pages.length > 1 ? item.pages : [];
+          const sections = item.pages.length > 1 ? item.pages : outlines[item.id] || [];
           return <div className="chapter" key={item.id}>
             <a className={selected ? 'current' : ''} aria-current={selected ? 'location' : undefined} href={href(item.pages[0].path)}><b dir="ltr">{item.id}</b> {item.title}</a>
             {selected && sections.map(section => <a key={section.path + section.anchor} className={'section' + (route.path === section.path && route.anchor === (section.anchor || '') ? ' current' : '')} href={href(section.path, section.anchor)}>{section.title}</a>)}

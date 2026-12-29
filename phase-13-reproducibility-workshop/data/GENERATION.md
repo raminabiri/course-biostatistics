@@ -1,0 +1,1 @@
+Synthetic outcomes use `risk = logistic(-3 + .026*(age-50) + 1.2*arm + 2.6*score + .35*(external))` with deterministic pseudo-uniform `u=((i*73+17)%997)/997` and outcome `u<risk`. Set outcome blank when `i%19==0`. These deterministic pseudo-uniform values are **not genuine random samples**; use only for teaching audits, not statistical simulation research.

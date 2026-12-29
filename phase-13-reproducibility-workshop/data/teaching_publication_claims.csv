@@ -1,0 +1,5 @@
+metric,reported,definition
+risk_intervention,0.36,18/50
+risk_control,0.24,12/50
+risk_difference,0.14,intervention minus control; intentional reporting discrepancy
+risk_ratio,1.50,intervention over control

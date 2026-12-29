@@ -21,6 +21,9 @@
 - [مولد قابل بازتولید Python با seed مشخص](scripts/generate_phase10.py)
 - [کنترل عددی Python](scripts/validate_phase10.py)
 - [گزارش ممیزی اولیه](REWRITE_AUDIT.md)
+- [گزارش نهایی کنترل کیفیت، شواهد آزمون و موارد باز (QUALITY_CONTROL_REPORT)](QUALITY_CONTROL_REPORT.md)
+- [اجرای آموزشی Gaussian SAR، CAR شرطی و GWR با Python](scripts/advanced_spatial_demo.py)
+
 - [نقشه مصنوعی SIR در M71](M71-disease-mapping-spatial-clusters/figures/synthetic_SIR_grid.svg)
 - [نقشه مصنوعی نسبت شمار در ماه‌های ۱۹–۲۴ در M72](M72-spatial-regression-spatiotemporal/figures/synthetic_outbreak_period_grid.svg)
 

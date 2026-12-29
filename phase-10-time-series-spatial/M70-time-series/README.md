@@ -14,4 +14,15 @@
 
 [منشأ داده‌های کارگاه](data/SOURCES.md) · [درس یکپارچه](lessons/README.md)
 
+
+
+## مکمل بازنویسی جامع ۲۰۲۶
+
+- [فصل عمیق M70](lessons/ADVANCED-REWRITE.md)
+- [کارگاه‌های 70.1 (۱۵ تمرین)](exercises/L1-software.md)
+- [کارگاه‌های 70.2 (۱۵ تمرین)](exercises/L2-software.md)
+- [داده ۷۲ماهه جدید](data/M70_monthly72_synthetic.csv)
+
+[نمایه کامل فاز ۱۰](../README.md) · [منشأ و Codebook داده‌ها](../DATA_PROVENANCE.md) · [منابع رسمی](../references/VERIFIED_RESOURCES.md)
+
 </div>

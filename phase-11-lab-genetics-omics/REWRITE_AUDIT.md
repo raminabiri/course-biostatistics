@@ -46,7 +46,7 @@ Existing M73-L1 exercise file contained only E01–E10, despite an existing comp
 These are capability categories, not claimed locally tested version-specific software features. Verify current versions and documentation before publishing workflows.
 
 ## Deliverables and gate
-- M73-L1 extension: 30 numbered general exercises and complete solutions, 5 platform tracks with 3 answered tasks each, reproducible small calibration dataset, Python validation.
+- M73-L1 extension: 30 numbered general exercises and complete solutions, five platform tracks with three answered tasks each in `M73-laboratory-methods/PRACTICAL_REWRITE_L1.md`, reusing the existing six-row synthetic calibration CSV. Local Python standard-library numeric cross-checks: regression slope=3, intercept=2; sample SD for 9.8/10/10.2=0.2; inverse calibration SE m=1 is 0.1106259248 and m=4 is 0.0688338234. R, SPSS, Excel, and Prism direct execution has **not** been verified by this rewrite.
 - All other lessons and modules remain in original form for now. **Phase 11 is NOT complete**; do not merge on this audit alone.
 - Required next gate: inspect every remaining original file, build per-lesson coverage matrix, add each >=30+15 requirement, test R and Python with recorded environments, verify manuals for proprietary software, review scientific references and URLs, cross-check all outcomes.
 

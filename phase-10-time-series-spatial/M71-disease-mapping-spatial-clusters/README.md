@@ -12,4 +12,15 @@
 
 [منشأ داده‌های کارگاه](data/SOURCES.md) · [درس یکپارچه](lessons/README.md)
 
+
+
+## مکمل بازنویسی جامع ۲۰۲۶
+
+- [فصل عمیق M71](lessons/ADVANCED-REWRITE.md)
+- [۱۵ تمرین نرم‌افزاری پاسخ‌دار](exercises/L1-software.md)
+- [داده شبکه ۱۶ منطقه](data/M71_grid16_synthetic.csv)
+- [شکل SIR داده‌محور](figures/synthetic_SIR_grid.svg)
+
+[نمایه کامل فاز ۱۰](../README.md) · [منشأ و Codebook داده‌ها](../DATA_PROVENANCE.md) · [منابع رسمی](../references/VERIFIED_RESOURCES.md)
+
 </div>

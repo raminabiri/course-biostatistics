@@ -25,4 +25,9 @@
 
 [نمایه کامل فاز ۱۰](../README.md) · [منشأ و Codebook داده‌ها](../DATA_PROVENANCE.md) · [منابع رسمی](../references/VERIFIED_RESOURCES.md)
 
+
+## کارگاه استنباط پژوهشی و پیش‌بینی
+- [درس تکمیلی 70.1 و 70.2 همراه ۱۲ تمرین solved](lessons/RESEARCH-LAB.md)
+- [کد Python اجراشده](../scripts/m70_inference_forecast_lab.py) · [پیش‌بینی rolling](data/rolling_forecasts.csv) · [R پایه (اجرا نشده)](../scripts/phase10_validation_companion.R)
+
 </div>

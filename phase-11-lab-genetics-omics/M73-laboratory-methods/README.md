@@ -16,4 +16,14 @@
 
 [منشأ داده‌های کارگاه](data/SOURCES.md) · [درس یکپارچه](lessons/README.md)
 
+## درس‌نامه‌های مستقل تکمیل‌شده
+
+| درس | درس‌نامه | تمرین عمومی | پاسخ | کارگاه پنج نرم‌افزار |
+|---|---|---|---|---|
+| ۷۳.۱ | [متن](lessons/L1.md) | [۳۰](exercises/L1.md) | [پاسخ](solutions/L1.md) | [۱۵ تمرین](PRACTICAL_REWRITE_L1.md) |
+| ۷۳.۲ | [متن](lessons/L2.md) | [۳۰](exercises/L2.md) | [پاسخ](solutions/L2.md) | [۱۵ تمرین](PRACTICAL_REWRITE_L2.md) |
+| ۷۳.۳ | [متن](lessons/L3.md) | [۳۰](exercises/L3.md) | [پاسخ](solutions/L3.md) | [۱۵ تمرین](PRACTICAL_REWRITE_L3.md) |
+
+[آزمون عددی Python](python/rewrite_checks.py) · [گزارش QC](REWRITE_QA.md)
+
 </div>

@@ -116,3 +116,26 @@ Do not merge the branch into main until these gates are addressed and a reviewer
 
 ## ۵. دروازه‌های باز
 **تکمیل و انتشار نهایی هنوز تأیید نشده است.** Excel، SPSS و Prism بومی اجرا نشده‌اند؛ R/INLA و بسته‌های spdep/spatialreg آزمون نشده‌اند. مدل Bayesian کامل CAR/BYM2 (posterior و predictive check)، GWR بلوکی، مدل فضایی–زمانی سلسله‌مراتبی کامل با AR1 و تعامل، scan کالیبره‌شده چندسناریویی با baseline برآوردی، و پیش‌بینی در داده خارجی نیاز به اعتبارسنجی دارند. بررسی ویدئوها در حد URL/metadata بوده و همه ویدئوها پخش/بازبینی نشده‌اند. نسخه فعلی همه موضوعات اصلی را پوشش می‌دهد اما ادعای بازنویسی خط‌به‌خط و آزمایش همه مسیرهای نرم‌افزاری صحیح نیست. شاخه main تا پذیرش مستقل و اجازه صریح ادغام محافظت شود.
+
+---
+
+# گزارش کنترل کیفیت مرحله سوم — ۲۰۲۶-۱۲-۳۰
+
+این الحاقیه وضعیت فعلی دروازه‌های باز مرحله دوم را به‌روز می‌کند. هیچ تغییری در main یا فاز دیگری صورت نگرفته است. چهار درس اولیه محفوظ‌اند؛ ۱۲ تمرین حل‌شده M70 (۶+۶) و ۱۰ تمرین حل‌شده M72 اضافه شد. مجموع کنونی ۱۲۰ اصلی +۴۰ تکمیلی عمومی +۶۰ نرم‌افزاری = ۲۲۰. این شمارش ادعای peer review مستقل همه تمرین‌ها نیست.
+
+## اجرای واقعی و بازتولید
+- [M70 inference/forecast](scripts/m70_inference_forecast_lab.py)، [GWR nested CV](scripts/gwr_blocked_cv.py)، [BYM2 MCMC](scripts/bym2_mcmc_lab.py)، [Scan multi-scenario](scripts/scan_calibration_lab.py) پس از commit دوباره از GitHub خوانده و اجرا شدند؛ exit موفق. چهار CSV تازه با cmp دقیقاً برابر فایل‌های ثبت‌شده بودند.
+- [نقشه posterior RR و interval width](M71-disease-mapping-spatial-clusters/figures/bym2_posterior_grid.svg) از جدول posterior تولید، PNG پیش‌نمایش بصری بررسی و SVG ثبت‌شده و بازتولیدشده با XML parser کنترل شدند. [کد نقشه](scripts/plot_bym2_posterior.py) نیز از GitHub خوانده و اجرا شد. شبکه مصنوعی است، نه نقشه جغرافیایی واقعی.
+- [R companion](scripts/phase10_validation_companion.R) برای M70/HAC/Poisson/rolling و GWR nested نوشته شد؛ Rscript موجود نیست و اجرا نشده است. Excel/SPSS/Prism نیز اجرا نشده‌اند.
+
+## یافته‌های M70
+OLS اثر فوری −3.594، CI95% تقریبی −8.165 تا .976؛ HAC4 همان ضریب و CI −7.027 تا −.161؛ GLS AR1 rho=.029739 و CI −8.094 تا .887. این اختلاف نشان‌دهنده حساسیت استنباط به covariance است، نه گزینش روش طبق p. Poisson offset RR=.873986 (CI .728320–1.048785) و Pearson dispersion .912984. Rolling یک‌گام ۳۶ ماه: naive MAE=5.388889، seasonal naive MAE=5.416667، ARIMA110 شرطی RMSE=6.824004 و MAE=5.434882. پیش‌بینی conditional LS و بدون interval؛ به‌عنوان Kalman exact ML ادعا نشده. [درس](M70-time-series/lessons/RESEARCH-LAB.md)، [جدول forecast](M70-time-series/data/rolling_forecasts.csv).
+
+## یافته‌های M72/M71
+- Nested 4-quadrant CV: GWR RMSE=.321803 و MAE=.253267؛ global RMSE=.258652 و MAE=.208946. فقط ۱۶ ناحیه، بدون buffer و بدون داده خارجی.
+- BYM2 Poisson با sigma و phi نمونه‌گیری‌شده: 4×20000 retained draws، 4×5000 warmup؛ rank/folded Rhat max=1.004599، classical max=1.004645، approximate ESS min=1638.54. sigma median=.1019 (CrI .0050–.3293) و phi median=.5026 (CrI .0252–.9756). PPC total observed 197، predictive 95% [160,237]، tail fraction .49836؛ discrepancy Pearson .54494. phi ضعیف شناسایی شده؛ prior ساده و نه PC؛ MC diagnostics مستقل با ArviZ/INLA، trace و rank-based tail ESS و prior sensitivity هنوز لازم.
+- Scan: ۳۰۰۰ trajectory calibration و ۸۰۰۰ evaluation مستقل، ۴۱ ناحیه کاندید و ۲۴ ماه. نرخ any false alarm در null Poisson: pointwise 55.4% و horizon 5.1% (Wilson 3.90–6.64%). در null NB cutoff Poisson horizon: 99.3%؛ با NB-calibration: 5.0%. در سناریوی reporting shift: 100% هشدار. تشخیص در بازه رخداد focal RR1.4 با horizon 83.4% و delay شرطی 1.2722 ماه؛ این تشخیص زمانی است و localization را تأیید نمی‌کند. مدل null NB k=10 معلوم، وابستگی سلولی لحاظ نشده، baseline برآوردی از آموزش است.
+- [درس پژوهشی](M72-spatial-regression-spatiotemporal/lessons/VALIDATION-LAB.md) · [جدول Scan](M72-spatial-regression-spatiotemporal/data/scan_scenario_results.csv) · [BYM2 posterior](M71-disease-mapping-spatial-clusters/data/bym2_posterior_summary.csv) · [جدول GWR](M71-disease-mapping-spatial-clusters/data/gwr_blocked_cv.csv).
+
+## دروازه‌های باقی‌مانده (جایگزین وضعیت مرحله دوم)
+در سطح مثال آموزشی مصنوعی: posterior BYM2 شامل hyperparameter و PPC، GWR بلوکی و scan چندسناریویی اکنون **اجرا شده‌اند**. اما برای تکمیل نهایی: R/INLA، Excel، SPSS و Prism بومی در دسترس نبودند؛ مدل کامل بیزی فضایی–زمانی (AR1/hyperparameter sampled)، حساسیت prior و اعتبارسنجی مستقل posterior، داده مکانی خارجی معتبر، مدل پیچیده‌تر تأخیر/وابستگی/overdispersion برآوردشده، localization scan و پوشش interval forecast، بازبینی ویدئوها و peer review کل محتوا همچنان بازند. نتیجه فعلی برای آموزش معتبرتر شده است، نه برای سامانه عملیاتی بالینی یا ادعای تکمیل ۱۰۰٪.

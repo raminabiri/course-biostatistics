@@ -1,0 +1,103 @@
+path_on_main	blob_sha	bytes	verification_status
+M70-time-series/README.md	45eb24d73207c893584e46b07de4c73edcc04cbd	627	fetched full UTF-8; not independent line-by-line validation
+M70-time-series/RUNS.md	1ba34f34ac669cdcb7d0b395dd860f385c6418aa	6688	fetched full UTF-8; not independent line-by-line validation
+M70-time-series/VALIDATION.md	114d867067616b5f2012f88eb1663e3480f509ce	433	fetched full UTF-8; not independent line-by-line validation
+M70-time-series/data/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	empty placeholder (tree size 0)
+M70-time-series/data/M70_L1.csv	33eeb34aa985b0924bd770f6d518650a74ef3d51	133	fetched full UTF-8; not independent line-by-line validation
+M70-time-series/data/M70_L2.csv	e6164a5ee7c05c017be9b3e002aec3fdea35d875	80	fetched full UTF-8; not independent line-by-line validation
+M70-time-series/data/SOURCES.md	1e53219eb5bdd6fa9505a64fae109d300ed97e06	158	fetched full UTF-8; not independent line-by-line validation
+M70-time-series/excel/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	empty placeholder (tree size 0)
+M70-time-series/excel/L01.md	682b52b7a9ca825caee730bf36c64221352e3b58	1163	fetched full UTF-8; not independent line-by-line validation
+M70-time-series/excel/L02.md	d16dd28f515f3d70f27b03e3b4b2dfa9cc10f742	1096	fetched full UTF-8; not independent line-by-line validation
+M70-time-series/exercises/L1.md	02ea1091d4c14bff431be0d8f0e1c9e57e7143aa	2736	fetched full UTF-8; not independent line-by-line validation
+M70-time-series/exercises/L2.md	671c3f2780182c4c77327f50d730dc2f1bdcb80a	2760	fetched full UTF-8; not independent line-by-line validation
+M70-time-series/exercises/figure.md	7f291c142f82a7fb4289a5a7485ce4227583f3f8	1327	fetched full UTF-8; not independent line-by-line validation
+M70-time-series/figures/read_data.png	67bfde1c975be47839936dc6e02e84af2f0b7ebf	36349	downloaded, decoded, visually inspected
+M70-time-series/figures/read_data.py	02cfeefb75281ddee54f18e89cf68694b3461f01	878	fetched and executed successfully
+M70-time-series/figures/read_data.svg	f078b123ba8e19dd40bd7c654f57095a147a9bda	19402	fetched as XML; matching PNG reviewed
+M70-time-series/lessons/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	empty placeholder (tree size 0)
+M70-time-series/lessons/L1.md	1b7ca894ab5081dfd80afc859ac8cb76e17abc7c	13431	fetched full UTF-8; not independent line-by-line validation
+M70-time-series/lessons/L2.md	ee6a8c5bf6638e3262b86cf50e71b0251c970747	13688	fetched full UTF-8; not independent line-by-line validation
+M70-time-series/lessons/README.md	bbdd4ac73e972dd32df696c7ad9099b6b201e5f7	32134	fetched full UTF-8; not independent line-by-line validation
+M70-time-series/prism/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	empty placeholder (tree size 0)
+M70-time-series/prism/L01.md	2216cc1ff50a389c84c8a09aa18aedf595888c87	1215	fetched full UTF-8; not independent line-by-line validation
+M70-time-series/prism/L02.md	5b6e0df51fb3f632874322357a5484e1ffb60358	1272	fetched full UTF-8; not independent line-by-line validation
+M70-time-series/python/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	empty placeholder (tree size 0)
+M70-time-series/python/L01.md	9f69d2c7c1155ffb7b3b5fee6cb94945a990e433	964	fetched full UTF-8; not independent line-by-line validation
+M70-time-series/python/L02.md	7b4b73d5bfe023c700df9f9f6bd15a9d852569c4	915	fetched full UTF-8; not independent line-by-line validation
+M70-time-series/python/M70_L1.py	813e962edfe0940e29a9e303ca1baa05d96062e6	606	fetched and executed successfully
+M70-time-series/python/M70_L2.py	2e084da3f49616f9c244f316394a295e641909cd	594	fetched and executed successfully
+M70-time-series/python/hand_check.py	3bf5ddeba821e56b59c2387fd9d425af0133e1ac	533	fetched and executed successfully
+M70-time-series/r/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	empty placeholder (tree size 0)
+M70-time-series/r/L01.md	39b6bb984461bb5e3f3ee386c14aa689243958ee	894	fetched full UTF-8; not independent line-by-line validation
+M70-time-series/r/L02.md	eca044ddf971597bc6d06cfb274d7339fe7dde18	1079	fetched full UTF-8; not independent line-by-line validation
+M70-time-series/r/M70_L1.R	175169be92c2b3344f91f35c4a4f51b3c3544920	205	fetched; R not available
+M70-time-series/r/M70_L2.R	096bb14d5efdaa0f8f8362807a901b85f2f4f42d	391	fetched; R not available
+M70-time-series/r/origins.R	af273e54ae299fcddcf409a6a58b9f2fd78ba0ef	808	fetched; R not available
+M70-time-series/references/software-videos.json	3706ffb42d486311391e140c7d9625c7ece5ce8c	717	fetched full UTF-8; not independent line-by-line validation
+M70-time-series/solutions/L1.md	6ce4f959b406c16c2d8d0b5fbe6150b3dd66b713	2414	fetched full UTF-8; not independent line-by-line validation
+M70-time-series/solutions/L2.md	d3e822f99f61d0be6ff7ec3fa9dfb7a98792f6fe	2212	fetched full UTF-8; not independent line-by-line validation
+M70-time-series/solutions/figure.md	be66a7727bb8555d6d59c7564b6be8a9f64304ad	1307	fetched full UTF-8; not independent line-by-line validation
+M70-time-series/spss/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	empty placeholder (tree size 0)
+M70-time-series/spss/L01.md	291c5a29d28ff955eb865cef610791614c85cbbf	1107	fetched full UTF-8; not independent line-by-line validation
+M70-time-series/spss/L02.md	bbcfd8319e258e3b82e7a4cd127b83615a5dbfcf	1332	fetched full UTF-8; not independent line-by-line validation
+M71-disease-mapping-spatial-clusters/README.md	8e3b49a239cf4e87d07faeceb5877277dc0694a7	548	fetched full UTF-8; not independent line-by-line validation
+M71-disease-mapping-spatial-clusters/RUNS.md	e71300232536dbcc5f5f87a88b3f553dbe7668b5	5032	fetched full UTF-8; not independent line-by-line validation
+M71-disease-mapping-spatial-clusters/VALIDATION.md	ddf0f5070b2d746e368a2f974ba9e15aa7e53998	336	fetched full UTF-8; not independent line-by-line validation
+M71-disease-mapping-spatial-clusters/data/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	empty placeholder (tree size 0)
+M71-disease-mapping-spatial-clusters/data/M71_L1.csv	2c754a4d0345169d9b255cf7d54038efee671433	60	fetched full UTF-8; not independent line-by-line validation
+M71-disease-mapping-spatial-clusters/data/SOURCES.md	a19efa9e306d97432af3f8a210cc0a116e0d37bf	118	fetched full UTF-8; not independent line-by-line validation
+M71-disease-mapping-spatial-clusters/excel/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	empty placeholder (tree size 0)
+M71-disease-mapping-spatial-clusters/excel/L01.md	ad8f14ef59056c6eb1df266238551a3320d6d167	968	fetched full UTF-8; not independent line-by-line validation
+M71-disease-mapping-spatial-clusters/exercises/L1.md	1abec671b383ca038c92fefa952bc16ef8f2e025	5241	fetched full UTF-8; not independent line-by-line validation
+M71-disease-mapping-spatial-clusters/exercises/figure.md	180cce1b399b0a02a8962562010a24f093fec92e	1358	fetched full UTF-8; not independent line-by-line validation
+M71-disease-mapping-spatial-clusters/figures/read_data.png	659774717b8ec7770113fcc2b9ab06af391d71de	16034	downloaded, decoded, visually inspected
+M71-disease-mapping-spatial-clusters/figures/read_data.py	d71d1099c03d55cf5beab1c021dd305b5b6231d5	829	fetched and executed successfully
+M71-disease-mapping-spatial-clusters/figures/read_data.svg	49f4180ecd0b003419208e316f4ee394c6ead203	21326	fetched as XML; matching PNG reviewed
+M71-disease-mapping-spatial-clusters/lessons/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	empty placeholder (tree size 0)
+M71-disease-mapping-spatial-clusters/lessons/README.md	8be4ceebb68e6a84cf7c2dee7b4a8320423ad5e4	15895	fetched full UTF-8; not independent line-by-line validation
+M71-disease-mapping-spatial-clusters/prism/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	empty placeholder (tree size 0)
+M71-disease-mapping-spatial-clusters/prism/L01.md	d77b471bc9f9be31439bf6b493b363c35ebaee4c	1100	fetched full UTF-8; not independent line-by-line validation
+M71-disease-mapping-spatial-clusters/python/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	empty placeholder (tree size 0)
+M71-disease-mapping-spatial-clusters/python/L01.md	eee411dc2a81a9ec469271f9d317aad8640ac7bc	858	fetched full UTF-8; not independent line-by-line validation
+M71-disease-mapping-spatial-clusters/python/M71_L1.py	4adec30e434af83cf8195d2a284ed5231d4003c0	600	fetched and executed successfully
+M71-disease-mapping-spatial-clusters/python/hand_check.py	6af0ca08890244efa49048c1fb28035410c5070e	458	fetched and executed successfully
+M71-disease-mapping-spatial-clusters/r/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	empty placeholder (tree size 0)
+M71-disease-mapping-spatial-clusters/r/L01.md	07e53b2ba1433a0483c227f90eaf350dae8bdbfc	860	fetched full UTF-8; not independent line-by-line validation
+M71-disease-mapping-spatial-clusters/r/M71_L1.R	31d820e9fa975515548f9918efb0a42152dbc427	314	fetched; R not available
+M71-disease-mapping-spatial-clusters/r/reasoning.R	e7bf92e20f82a687277d37b134974fa075935d47	107	fetched; R not available
+M71-disease-mapping-spatial-clusters/references/software-videos.json	c0c76e56e666950b76554b68506f2455b63db201	701	fetched full UTF-8; not independent line-by-line validation
+M71-disease-mapping-spatial-clusters/solutions/L1.md	4d8843dab4e3fc85820ed0e2d2b5de7756d59212	4589	fetched full UTF-8; not independent line-by-line validation
+M71-disease-mapping-spatial-clusters/solutions/figure.md	e5c0c578d9dd5f7dcdee40b91d34f7ce2a127d19	1163	fetched full UTF-8; not independent line-by-line validation
+M71-disease-mapping-spatial-clusters/spss/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	empty placeholder (tree size 0)
+M71-disease-mapping-spatial-clusters/spss/L01.md	d53f9c12c7d4e992242193d358ebdad1997dfb60	1214	fetched full UTF-8; not independent line-by-line validation
+M72-spatial-regression-spatiotemporal/README.md	4a453ddff9d8448c6ed4bd404e243306949dbf9d	481	fetched full UTF-8; not independent line-by-line validation
+M72-spatial-regression-spatiotemporal/RUNS.md	d2f634dc674a7f1837dfcb2e4e9e9401da4da3f3	4963	fetched full UTF-8; not independent line-by-line validation
+M72-spatial-regression-spatiotemporal/VALIDATION.md	ddf9cd16d4608ebd7dfef1c41c4ae39b8df23132	391	fetched full UTF-8; not independent line-by-line validation
+M72-spatial-regression-spatiotemporal/data/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	empty placeholder (tree size 0)
+M72-spatial-regression-spatiotemporal/data/M72_L1.csv	529e1c46986ca1c863c0a8395d6ffc1621f29674	34	fetched full UTF-8; not independent line-by-line validation
+M72-spatial-regression-spatiotemporal/data/SOURCES.md	36e9fa9b726d2eb48cff92f781c4f489c7dbddbb	118	fetched full UTF-8; not independent line-by-line validation
+M72-spatial-regression-spatiotemporal/excel/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	empty placeholder (tree size 0)
+M72-spatial-regression-spatiotemporal/excel/L01.md	e4da11f261efd2b32ff846a19bd6d27157d909a2	1096	fetched full UTF-8; not independent line-by-line validation
+M72-spatial-regression-spatiotemporal/exercises/L1.md	f7465b327772934934f2eb4557183e63a31db855	5084	fetched full UTF-8; not independent line-by-line validation
+M72-spatial-regression-spatiotemporal/exercises/figure.md	69eddd967d1b7c08ecaa912aca9a4712a3f6f162	1370	fetched full UTF-8; not independent line-by-line validation
+M72-spatial-regression-spatiotemporal/figures/read_data.png	b9e21390b096e4837b4b01994a94182bba9130d8	32877	downloaded, decoded, visually inspected
+M72-spatial-regression-spatiotemporal/figures/read_data.py	56b3af8dc63710930ae17dcfd917a9fe662fd6e4	814	fetched and executed successfully
+M72-spatial-regression-spatiotemporal/figures/read_data.svg	42a871ebaeee4d56753fde65010bf659c376d2ec	21941	fetched as XML; matching PNG reviewed
+M72-spatial-regression-spatiotemporal/lessons/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	empty placeholder (tree size 0)
+M72-spatial-regression-spatiotemporal/lessons/README.md	7e9f99dbcfd274793448f2eb1ba5b4dbd4406b65	16004	fetched full UTF-8; not independent line-by-line validation
+M72-spatial-regression-spatiotemporal/prism/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	empty placeholder (tree size 0)
+M72-spatial-regression-spatiotemporal/prism/L01.md	da28fcc20dda3a6d35733ef03ce5019d6ab84894	1228	fetched full UTF-8; not independent line-by-line validation
+M72-spatial-regression-spatiotemporal/python/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	empty placeholder (tree size 0)
+M72-spatial-regression-spatiotemporal/python/L01.md	276563486b8cd4148ea655830836f4d89daba6c6	1010	fetched full UTF-8; not independent line-by-line validation
+M72-spatial-regression-spatiotemporal/python/M72_L1.py	ada7f2bd382653757ec897556d6305bf535af760	399	fetched and executed successfully
+M72-spatial-regression-spatiotemporal/python/hand_check.py	5b43599efdea465a0f3627ec1625da001a8b11b7	456	fetched and executed successfully
+M72-spatial-regression-spatiotemporal/r/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	empty placeholder (tree size 0)
+M72-spatial-regression-spatiotemporal/r/L01.md	64049afb837021d83c4d575d34a6e928fcd1a53e	958	fetched full UTF-8; not independent line-by-line validation
+M72-spatial-regression-spatiotemporal/r/M72_L1.R	1500ec08abd82222414bb3624e83054017aeb1ee	305	fetched; R not available
+M72-spatial-regression-spatiotemporal/r/reasoning.R	6a30fb3bb00c1e924dac95b0ae0c75108de1e5bc	89	fetched; R not available
+M72-spatial-regression-spatiotemporal/references/software-videos.json	f046b5db200a2897b612c88dee3ebaad4d49c050	638	fetched full UTF-8; not independent line-by-line validation
+M72-spatial-regression-spatiotemporal/solutions/L1.md	b358f180b00bcc0685f0cb36e9a23bc58c53a46e	4687	fetched full UTF-8; not independent line-by-line validation
+M72-spatial-regression-spatiotemporal/solutions/figure.md	3acc1e6d7540b1357bcc3c457df3f890f8d0d4d2	1193	fetched full UTF-8; not independent line-by-line validation
+M72-spatial-regression-spatiotemporal/spss/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	empty placeholder (tree size 0)
+M72-spatial-regression-spatiotemporal/spss/L01.md	4f569e86f20bd87db80e83e1b7067bd5f4a7ea92	1359	fetched full UTF-8; not independent line-by-line validation

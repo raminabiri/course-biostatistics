@@ -1,0 +1,9 @@
+     size  count  sum
+arm                  
+0       8      6  1.0
+1       8      6  3.0
+RD=0.333333; RR=3.000000; OR=5.000000; Newcombe CI=(-0.171704,0.674283); Fisher p=0.545455
+RD missing-outcome bounds: 0.000000, 0.500000
+Crossovers: 2 Adverse events: {0: 1, 1: 2}
+Crude cohort RR=1.500000; RD=0.187500
+Standardized risks {0: 0.48000000000000004, 1: 0.41666666666666663}; RR=0.868056; RD=-0.063333

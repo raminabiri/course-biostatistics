@@ -1,0 +1,11 @@
+scenario,cutoff_model,n,any_alarm,pre_event_alarm,detection,localized_hit,mean_precision_given_detect,mean_recall_given_detect,mean_jaccard_given_detect,mean_delay_given_detect
+pois_null,poisson_cal,1000,0.032,0.009,,,,,,
+pois_null,dependent_delay_cal,1000,0,0,,,,,,
+dep_null,poisson_cal,1000,0.954,0.637,,,,,,
+dep_null,dependent_delay_cal,1000,0.051,0.014,,,,,,
+dep_delay_shift,poisson_cal,1000,0.944,0.633,,,,,,
+dep_delay_shift,dependent_delay_cal,1000,0.048,0.012,,,,,,
+pois_focal,poisson_cal,1000,0.999,0.006,0.999,0.963,0.95695696,0.95545546,0.93146718,0.47047047
+pois_focal,dependent_delay_cal,1000,0,0,0,0,,,,
+dep_focal,poisson_cal,1000,0.994,0.636,0.952,0.495,0.64054622,0.59847689,0.50671519,0.45693277
+dep_focal,dependent_delay_cal,1000,0.259,0.008,0.231,0.207,0.85584416,0.88636364,0.82075861,1.6839827

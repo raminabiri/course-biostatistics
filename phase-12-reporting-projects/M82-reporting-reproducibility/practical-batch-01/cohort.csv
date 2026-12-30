@@ -1,0 +1,5 @@
+age_stratum,exposed,n,events
+old,1,12,8
+old,0,4,3
+young,1,4,1
+young,0,20,6

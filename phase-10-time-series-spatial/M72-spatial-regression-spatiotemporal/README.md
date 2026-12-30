@@ -33,4 +33,10 @@
 
 - [Poisson CAR–AR1 مد شرطی با ارزیابی متحرک (Python اجراشده)](../scripts/spatiotemporal_map_lab.py)
 
+
+## اعتبارسنجی پژوهشی پیشرفته
+- [کارگاه ۱۰ تمرین تکمیلی: BYM2 MCMC، GWR nested و Scan](lessons/VALIDATION-LAB.md)
+- [کد Scan چندسناریویی](../scripts/scan_calibration_lab.py) · [۸ سناریو، ۱۸ ترکیب آستانه](data/scan_scenario_results.csv)
+- [کد BYM2 مستقل Python](../scripts/bym2_mcmc_lab.py) · [کد GWR بلوکی](../scripts/gwr_blocked_cv.py)
+
 </div>

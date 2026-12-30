@@ -1,0 +1,3 @@
+scenario,eventsA,nA,eventsB,nB
+moderate,30,100,20,100
+boundary,0,20,3,20

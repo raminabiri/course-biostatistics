@@ -309,5 +309,6 @@ SE برابر ۲ و ضریب t با ۲۴ درجهٔ آزادی ۲٫۰۶۴ است
 
 - [13.1 — کارگاه تکمیلی میانگین](L1-advanced-workshop.md) · [۳۰ تمرین](../exercises/L1-advanced.md) · [پاسخ‌ها](../solutions/L1-advanced.md)
 - [13.2 — درس تکمیلی نسبت](L2.md) · [۳۰ تمرین](../exercises/L2-advanced.md) · [پاسخ‌ها](../solutions/L2-advanced.md)
+- [13.3 — درس تکمیلی اختلاف](L3.md) · [۳۰ تمرین](../exercises/L3-advanced.md) · [پاسخ‌ها](../solutions/L3-advanced.md)
 
 </div>

@@ -23,4 +23,12 @@
 
 [نمایه کامل فاز ۱۰](../README.md) · [منشأ و Codebook داده‌ها](../DATA_PROVENANCE.md) · [منابع رسمی](../references/VERIFIED_RESOURCES.md)
 
+
+## کارگاه پژوهشی تکمیلی ۳۰ دسامبر
+
+- [SAR/SEM/CAR/BYM2/GWR و آشکارسازی آینده‌نگر](lessons/RESEARCH-LAB.md)
+- [پاسخ‌نامه تشریحی گسترش‌یافته، ۳۰ سؤال](solutions/L1.md)
+- [امتیازهای آزمون آینده‌نگر](data/prospective_scores.csv) · [نقشه مصنوعی ماه ۱۹](figures/prospective_month19.svg)
+- [Python اجراشده](../scripts/phase10_advanced_lab.py) · [R آماده اجرا، هنوز آزمون‌نشده](../scripts/phase10_advanced_lab.R)
+
 </div>

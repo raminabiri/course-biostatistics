@@ -31,4 +31,10 @@
 - [خروجی محاسبه‌شده SIR/CI/EB](data/m71_estimates.csv)
 - [اسکریپت Python اجراشده](../scripts/m71_mapping_lab.py)
 
+
+## تحلیل تکمیلی مدل‌های بیزی و تعمیم مکانی
+- [درس مشترک M72: BYM2 و GWR بلوکی](../M72-spatial-regression-spatiotemporal/lessons/VALIDATION-LAB.md)
+- [کد BYM2 MCMC](../scripts/bym2_mcmc_lab.py) · [posterior summary](data/bym2_posterior_summary.csv)
+- [کد GWR nested-block](../scripts/gwr_blocked_cv.py) · [خروجی پیش‌بینی](data/gwr_blocked_cv.csv)
+
 </div>

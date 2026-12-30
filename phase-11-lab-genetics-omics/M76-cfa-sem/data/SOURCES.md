@@ -4,3 +4,5 @@
 ---|---
 [M76_L1.csv](M76_L1.csv) | ساختگی
 [M76_L2.csv](M76_L2.csv) | ساختگی
+
+[M76_cfa_sim.csv](M76_cfa_sim.csv) | ساختگی؛ ۳۰۰ سطر، شش نشانگر پیوسته، seed 7602، مولد در python/cfa_ml.py

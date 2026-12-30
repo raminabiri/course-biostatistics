@@ -1,0 +1,31 @@
+check,actual,expected
+M09 union,0.19,0.19
+M09 exclusive,0.1,0.1
+M09 sensitivity,0.9,0.9
+M09 specificity,0.9,0.9
+M09 PPV,0.5,0.5
+M09 NPV,0.9878048780487805,0.9878048780487805
+M09 rare PPV,0.08333333333333333,0.08333333333333333
+M09 improved specificity PPV,0.47619047619047616,0.47619047619047616
+M09 conditional independence marginal joint,0.09000000000000002,0.09
+M09 total probability,0.12000000000000002,0.12
+M09 posterior serial positives,0.9,0.9
+M09 without replacement,0.4666666666666667,0.4666666666666667
+M10 binomial mass,0.20479999999999987,0.2048
+M10 binomial CDF,0.94208,0.94208
+M10 binomial tail,0.26272000000000006,0.26272
+M10 binomial quantile,3.0,3.0
+M10 binomial mean,1.0,1.0
+M10 binomial variance,0.7999999999999999,0.8
+M10 Poisson mass,0.2706705664732254,0.2706705664732254
+M10 Poisson tail,0.32332358381693654,0.3233235838169365
+M10 Poisson variance,2.0,2.0
+M10 NB mass,0.2500000000000001,0.25
+M10 NB CDF,0.5,0.5
+M10 NB mean,2.0,2.0
+M10 NB variance,4.0,4.0
+M10 hypergeom mass,0.3,0.3
+M10 hypergeom CDF,0.9666666666666667,0.9666666666666667
+M10 hypergeom tail,0.8333333333333334,0.8333333333333334
+M10 hypergeom mean,1.2,1.2
+M10 hypergeom variance,0.56,0.56

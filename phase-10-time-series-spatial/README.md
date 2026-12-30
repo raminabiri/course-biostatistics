@@ -60,4 +60,12 @@ python3 scripts/validate_phase10.py
 - [فهرست ممیزی ۱۰۲ فایل اصلی](references/ORIGINAL_SOURCE_INVENTORY.tsv) · [گزارش QA به‌روزشده](QUALITY_CONTROL_REPORT.md)
 - [نقشه هشدار ماه ۱۹](M72-spatial-regression-spatiotemporal/figures/prospective_month19.svg)؛ شبکه مصنوعی، نه نقشه جغرافیایی واقعی.
 
+
+## مرحله سوم: اعتبارسنجی پیشرفته و استنباط
+
+- [کارگاه M70: HAC، GLS، Poisson ITS و rolling forecasts](M70-time-series/lessons/RESEARCH-LAB.md) (۱۲ تمرین تکمیلی پاسخ‌دار).
+- [کارگاه M72: BYM2 MCMC، GWR بلوکی و Scan چندسناریویی](M72-spatial-regression-spatiotemporal/lessons/VALIDATION-LAB.md) (۱۰ تمرین تکمیلی پاسخ‌دار).
+- [همراه R پایه؛ هنوز اجرا نشده](scripts/phase10_validation_companion.R).
+- مجموع چهار درس: ۱۲۰ تمرین عمومی اصلی + ۴۰ تمرین عمومی تکمیلی + ۶۰ تمرین نرم‌افزاری = ۲۲۰. گزارش QA وضعیت واقعی بازآزمایی را ثبت می‌کند.
+
 </div>

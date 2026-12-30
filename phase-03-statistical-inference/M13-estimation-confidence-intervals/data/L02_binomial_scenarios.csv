@@ -1,0 +1,5 @@
+scenario,events,n
+small,2,20
+zero,0,20
+all,20,20
+larger,10,100

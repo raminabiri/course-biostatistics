@@ -305,4 +305,9 @@ SE برابر ۲ و ضریب t با ۲۴ درجهٔ آزادی ۲٫۰۶۴ است
 - [STAT 500 · 5  Confidence Intervals](https://online.stat.psu.edu/stat500/Lesson05)
 - [STAT 506 · 2  Confidence Intervals and Sample Size](https://online.stat.psu.edu/stat506/Lesson02)
 
+## بانک‌های پیشرفته تکمیلی
+
+- [13.1 — کارگاه تکمیلی میانگین](L1-advanced-workshop.md) · [۳۰ تمرین](../exercises/L1-advanced.md) · [پاسخ‌ها](../solutions/L1-advanced.md)
+- [13.2 — درس تکمیلی نسبت](L2.md) · [۳۰ تمرین](../exercises/L2-advanced.md) · [پاسخ‌ها](../solutions/L2-advanced.md)
+
 </div>

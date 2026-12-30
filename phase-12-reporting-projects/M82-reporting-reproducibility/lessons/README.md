@@ -131,4 +131,13 @@ CSV اصلی را دست‌نخورده نگه دارید و نسخهٔ پاک�
 - [STAT 509 · 5  Missing Data and Intent-to-Treat](https://online.stat.psu.edu/stat509/Lesson05)
 - [STAT 100 · 11  Significance Testing Caveats & Ethics of Experiments](https://online.stat.psu.edu/stat100/Lesson11)
 
+## مسیر توسعه فارسی — سری اول
+
+- [M82.01 اصول گزارش‌دهی](M82.01-fa.md)
+- [M82.02 CONSORT 2025](M82.02-fa.md)
+- [M82.03 STROBE](M82.03-fa.md)
+- [آزمایشگاه مشترک، داده و Codebook](../practical-batch-01/codebook.md) · [۴۵ تمرین نرم‌افزاری](../practical-batch-01/software.md)
+
+درس قدیمی برای حفظ پیوستگی باقی مانده است. درس‌های M82.04–18 در سری‌های بعدی تکمیل می‌شوند.
+
 </div>

@@ -60,3 +60,8 @@ Additional findings:
 مهم‌ترین نقص عددی جدید: در EB داده ۱۶ناحیه‌ای، shape با بهینه‌سازی چندشروع به کران exp(10) رسید؛ حد همگن NLL اندکی بهتر است. این یافته در درس و QA با تصریح عدم‌قطعیت hyperparameter درج شد. مدل فضایی و scan جدید آموزش‌محورند؛ نتایج دقیق در گزارش QA و CSV خروجی موجود است. کار بازبینی متنی کامل محتوا، بازنویسی جامع تمام راهنماهای نرم‌افزار قدیمی و ارزیابی تجربی R/INLA و GUIs همچنان باز است.
 
 آزمایش تکمیلی CAR–AR1 پواسون با MAP، ۲۴ برازش rolling و دو تمرین جدید نیز اضافه شد؛ مدل full Bayesian posterior همچنان دروازه باز است.
+
+## مرحله سوم — بررسی مسئله‌های باز
+- M70: اثر مطلق ITS و RR شمارشی، covariance OLS/HAC و GLS AR1 و rolling-origin دقیقاً با داده ۷۲ماهه. ۱۲ تمرین تکمیلی (۶ برای هر درس).
+- M72: nested-block CV، MCMC واقعی Poisson BYM2 با hyperparameter sampled، و Scan calibration چندسناریویی با calibration و evaluation جدا. ۱۰ تمرین تکمیلی، بدون افزودن شناسه درس مستقل. نتیجه MCMC از MAP قبلی متمایز است؛ هنوز INLA اجرا نشده و حساسیت prior نیاز به بررسی دارد.
+- ۴ CSV بازتولید byte-for-byte؛ یک نقشه posterior RR و interval width بررسی بصری شد. کد R همراه نوشته شده ولی runtime موجود نبود.

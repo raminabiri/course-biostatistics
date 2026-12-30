@@ -55,7 +55,7 @@ python3 scripts/validate_phase10.py
 ## تکمیل مرحله دوم بازنویسی (۳۰ دسامبر ۲۰۲۶)
 
 - [کارگاه پژوهشی M71](M71-disease-mapping-spatial-clusters/lessons/RESEARCH-LAB.md) · [کارگاه پژوهشی M72](M72-spatial-regression-spatiotemporal/lessons/RESEARCH-LAB.md)
-- ۶۰ پاسخ M71/M72 بازنویسی و گسترش یافتند؛ ۱۶ تمرین پژوهشی اضافه با حل در همین دو درس.
+- ۶۰ پاسخ M71/M72 بازنویسی و گسترش یافتند؛ ۱۸ تمرین پژوهشی اضافه با حل در همین دو درس.
 - [M71 Python](scripts/m71_mapping_lab.py) · [M72 Python](scripts/phase10_advanced_lab.py) · [R (اجرا نشده)](scripts/phase10_advanced_lab.R)
 - [فهرست ممیزی ۱۰۲ فایل اصلی](references/ORIGINAL_SOURCE_INVENTORY.tsv) · [گزارش QA به‌روزشده](QUALITY_CONTROL_REPORT.md)
 - [نقشه هشدار ماه ۱۹](M72-spatial-regression-spatiotemporal/figures/prospective_month19.svg)؛ شبکه مصنوعی، نه نقشه جغرافیایی واقعی.

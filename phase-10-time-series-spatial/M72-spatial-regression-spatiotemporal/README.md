@@ -31,4 +31,6 @@
 - [امتیازهای آزمون آینده‌نگر](data/prospective_scores.csv) · [نقشه مصنوعی ماه ۱۹](figures/prospective_month19.svg)
 - [Python اجراشده](../scripts/phase10_advanced_lab.py) · [R آماده اجرا، هنوز آزمون‌نشده](../scripts/phase10_advanced_lab.R)
 
+- [Poisson CAR–AR1 مد شرطی با ارزیابی متحرک (Python اجراشده)](../scripts/spatiotemporal_map_lab.py)
+
 </div>

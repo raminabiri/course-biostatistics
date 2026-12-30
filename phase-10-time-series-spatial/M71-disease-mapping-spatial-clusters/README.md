@@ -23,4 +23,12 @@
 
 [نمایه کامل فاز ۱۰](../README.md) · [منشأ و Codebook داده‌ها](../DATA_PROVENANCE.md) · [منابع رسمی](../references/VERIFIED_RESOURCES.md)
 
+
+## کارگاه پژوهشی تکمیلی ۳۰ دسامبر
+
+- [عدم‌قطعیت SIR، EB و تحلیل حساسیت Moran/LISA/Gi*](lessons/RESEARCH-LAB.md)
+- [پاسخ‌نامه تشریحی گسترش‌یافته، ۳۰ سؤال](solutions/L1.md)
+- [خروجی محاسبه‌شده SIR/CI/EB](data/m71_estimates.csv)
+- [اسکریپت Python اجراشده](../scripts/m71_mapping_lab.py)
+
 </div>

@@ -1,0 +1,18 @@
+                 n  events  age_mean   age_sd     risk
+mobility_issue                                        
+0               20       3 63.650000 9.103354 0.150000
+1               20       9 66.050000 9.550282 0.450000
+Crude RD=0.300000, RR=3.000000, log-Wald RR CI=[0.94963402 9.47733526], OR=4.636364, Fisher p=0.082359
+                      size  sum      risk
+age65 mobility_issue                     
+18-64 0                 10    2  0.200000
+      1                  8    4  0.500000
+65+   0                 10    1  0.100000
+      1                 12    5  0.416667
+          term      beta       se       OR       lo        hi
+     intercept -1.748223 0.630665 0.174083 0.050575  0.599210
+mobility_issue  1.556258 0.779286 4.741046 1.029305 21.837554
+     age_per10 -0.085873 0.399244 0.917711 0.419632  2.006978
+Model-standardized risks: 0.148710, 0.452547; RD=0.303837; RR=3.043155
+Maximum absolute score: 2.05e-10
+Events per slope parameter: 6.0

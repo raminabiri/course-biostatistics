@@ -37,3 +37,12 @@
 
 ## Software support boundaries
 Research-grade SAR/CAR/GWR/LISA/scan is demonstrated or documented in specialist R/Python packages and SaTScan. Excel, SPSS and GraphPad Prism are useful for appropriate descriptive data handling and visualization but do not automatically provide native parity with these methods. Always verify features against the actual installed version; never infer a proprietary menu or module exists from a screenshot in unrelated material.
+
+## Stage 3 — research validation sources
+- Lopez Bernal J, Cummins S, Gasparrini A. Interrupted time series regression for the evaluation of public health interventions: a tutorial. IJE 2017;46:348–355. https://doi.org/10.1093/ije/dyw098
+- Hyndman & Athanasopoulos. Forecasting: Principles and Practice (3rd ed.), time series cross-validation. https://otexts.com/fpp3/tscv.html
+- Roberts DR et al. Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure. Ecography 2017;40:913–929. https://doi.org/10.1111/ecog.02881
+- Riebler A et al. An intuitive Bayesian spatial model for disease mapping that accounts for scaling. Statistical Methods in Medical Research 2016;25:1145–1165. https://doi.org/10.1177/0962280216660421
+- Murray I, Adams RP, MacKay DJC. Elliptical slice sampling. AISTATS 2010; PMLR 9:541–548. https://proceedings.mlr.press/v9/murray10a.html
+- Vehtari A et al. Rank-normalization, folding, and localization: an improved R-hat for assessing convergence of MCMC. Bayesian Analysis 2021. https://doi.org/10.1214/20-BA1221
+These scholarly records were located via web search. The custom teaching algorithms are not reproductions or validated equivalents of the authors' software; native R/INLA execution remains open.

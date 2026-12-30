@@ -283,4 +283,8 @@ t و df یکسان می‌ماندند. دنبالهٔ آزمون دوطرفه �
 - [STAT 200 · 6  Hypothesis Testing, Part 2](https://online.stat.psu.edu/stat200/Lesson06)
 - [STAT 500 · 6  Hypothesis Testing](https://online.stat.psu.edu/stat500/Lesson06)
 
+## بسته بازنویسی تکمیلی
+
+- [14.1 — فرضیه و جهت](L1.md) · [۳۰ تمرین](../exercises/L1-advanced.md) · [پاسخ‌ها](../solutions/L1-advanced.md)
+
 </div>

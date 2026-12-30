@@ -51,17 +51,9 @@ print(c(lag_AIC=AIC(lagfit),error_AIC=AIC(errfit)))
 ```
 **پاسخ و محدودیت:** ۱۶ میانگین منطقه‌ای داده کوچکی برای SAR است. کم بودن AIC در یکی از دو مدل ثابت نمی‌کند مکانیسم انتقال بیماری همان نوع است؛ اثرهای direct/indirect در SAR lag را با `impacts` و مفروضاتش بررسی کنید. اجرای R در محیط تهیه این فصل انجام نشده است؛ نسخه، همگرایی و warnings هنگام اجرای واقعی باید ثبت شوند.
 
-### R-03 — GLM فضای×زمان با offset
-```r
-p <- read.csv("data/M72_area_month_panel_synthetic.csv")
-p$sin12 <- sin(2*pi*p$month/12)
-p$cos12 <- cos(2*pi*p$month/12)
-fit <- glm(cases ~ factor(area_id)+sin12+cos12+truth_outbreak+
-           offset(log(expected)), data=p, family=poisson())
-print(exp(coef(fit)["truth_outbreak"]))
-print(sum(residuals(fit,type="pearson")^2)/df.residual(fit))
-```
-**پاسخ کنترل Python:** نسبت نرخ event تقریباً 1.819 و CI95% محاسبه‌شده با مدل GLM حدود [1.665,1.988] است؛ داده شبیه‌سازی شده و `truth_outbreak` یک **oracle feature** است که در پیش‌بینی زودهنگام واقعی در دسترس نیست. این GLM دارای area fixed effects و فصل است، اما CAR random effects و AR1 را هنوز شامل نمی‌شود.
+### R-03 — آشکارسازی آینده‌نگر با baseline پواسون
+از پوشه فاز، `Rscript scripts/phase10_advanced_lab.R` را اجرا کنید. در کارگاه R، فقط ماه ۱ تا ۱۲ برای برآورد r منطقه‌ای، سپس ماه ۱۳ تا ۳۶ برای آزمون دُم پواسون استفاده می‌شود. `ppois(cases-1,mu,lower.tail=FALSE)` و آستانه 0.05/16؛ حقیقت فقط پس از تثبیت هشدارها وصل می‌شود.
+**پاسخ عددی (Python اجراشده؛ R هنوز اجرا نشده):** ۸ TP، ۲ FP، ۱۶ FN، ۳۵۸ TN. حساسیت 8/24=.3333 و FPR=2/360=.00556 است. برای مسیر کامل BYM2 با INLA و حساسیت prior به [کارگاه پژوهشی](../lessons/RESEARCH-LAB.md) مراجعه کنید. GLM قبلی با truth_outbreak فقط oracle benchmark بود نه آشکارساز؛ گزارش تاریخی QA آن را حفظ می‌کند.
 
 ## SPSS — ۳ تمرین
 
@@ -113,21 +105,13 @@ print(z, [i+1 for i,v in enumerate(z) if v>13])
 ```
 **پاسخ:** [10,10.5,11.875,13.40625] و هشدار فقط هفته چهارم. آستانه ۱۳ صرفاً آموزشی است، نه نرخ کاذب کنترل‌شده.
 
-### PY-03 — Poisson پنل و برچسب `oracle`
-```python
-import pandas as pd, numpy as np
-import statsmodels.api as sm
-import statsmodels.formula.api as smf
-p=pd.read_csv("data/M72_area_month_panel_synthetic.csv")
-p["sin12"]=np.sin(2*np.pi*p.month/12)
-p["cos12"]=np.cos(2*np.pi*p.month/12)
-fit=smf.glm("cases ~ C(area_id) + sin12 + cos12 + truth_outbreak",
-            data=p,family=sm.families.Poisson(),
-            offset=np.log(p.expected)).fit()
-print(np.exp(fit.params["truth_outbreak"]))
-print(np.exp(fit.conf_int().loc["truth_outbreak"]))
+### PY-03 — Scan آینده‌نگر و مقایسه با آشکارساز تک‌ناحیه
+از پوشه فاز:
+```bash
+python scripts/phase10_advanced_lab.py --output prospective_scores.csv
+python scripts/plot_prospective_scan.py prospective_scores.csv prospective_month19.svg
 ```
-**پاسخ آزموده با statsmodels 0.14.6:** RR=1.8191 و CI95% تقریبی [1.6649,1.9876]. این شبیه‌سازی برچسب `truth_outbreak` را برای کنترل بازیابی اثر در اختیار مدل قرار می‌دهد؛ برای الگوریتم هشدار واقعی باید مدل را **بدون دیدن برچسب دوره آینده** برازش، سپس رویداد را در holdout شناسایی کنید.
+**پاسخ اجراشده:** baseline فقط از ماه‌های ۱ تا ۱۲؛ ۴۱ ناحیه کاندید و پنجره‌های انتهایی ۱ تا ۳ ماه؛ ۱۹۹۹ پنل null در هر زمان. در ماه ۱۹ اولین هشدار scan با p=.0005 است؛ چهار ناحیه A06/A07/A10/A11 برنده‌اند. TP=24، FP=20، FN=0، TN=340. PPV=24/44≈.5455. در مقابل روش تک‌ناحیه حساسیت .3333 و PPV=.8 دارد. Scan یک مدل آموزشی با انتظار ثابت است، نه پیاده‌سازی کامل SaTScan؛ خطای تکرار زمانی و عدم‌قطعیت baseline کنترل کامل نشده است. خروجی [CSV](../data/prospective_scores.csv) و [نقشه](../figures/prospective_month19.svg) قابل بررسی‌اند. ستون truth فقط برای confusion matrix پس از امتیازدهی خوانده می‌شود.
 
 ## تفسیر تخصصی
 **CAR** نیازمند ماتریس مجاورت و prior با قیود/همگرایی قابل بررسی است؛ هیچ یک از کارگاه‌های Excel، SPSS یا Prism در این صفحه برازش CAR انجام نداده‌اند. **GWR** در داده ۱۶ناحیه‌ای با covariate محدود و bandwidth کوچک ممکن است ناپایدار باشد؛ قبل از ادعای برآورد محلی، داده بیشتر و validation مکانی لازم است. برای پیاده‌سازی پژوهشی SAR/GWR/CAR به مستندات `spatialreg`, `GWmodel`, `CARBayesST`, `PySAL` و `PyMC` مراجعه، نسخه‌ها را نصب و آزمون‌های همگرایی و قابلیت بازتولید را گزارش کنید. مقایسه آماری سه نرم‌افزار مالکیتی به‌عنوان پشتیبانی کامل انجام نشده است.

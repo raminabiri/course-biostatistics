@@ -1,0 +1,13 @@
+id,period,kind,lower,upper
+A1,0,left,0,1
+A2,0,interval,1,2
+A3,0,interval,1,2
+A4,0,interval,2,4
+A5,0,interval,2,4
+A6,0,interval,4,8
+B1,1,interval,1,2
+B2,1,interval,2,4
+B3,1,interval,4,8
+B4,1,interval,4,8
+B5,1,interval,8,16
+B6,1,right,16,

@@ -1,0 +1,21 @@
+STARD
+sensitivity: 24/30=0.800000; Wilson [0.626943,0.904949]
+specificity: 40/50=0.800000; Wilson [0.669629,0.887562]
+PPV: 24/34=0.705882; Wilson [0.538311,0.831654]
+NPV: 40/46=0.869565; Wilson [0.743341,0.938822]
+LR+=4.000000; LR-=0.250000; indeterminate=0.047619
+Sensitivity bounds [0.750000,0.812500]; specificity bounds [0.769231,0.807692]
+
+PRISMA illustrative synthesis
+  study   RR  var_logRR    weight
+study_A 0.60   0.113333  8.823529
+study_B 0.75   0.080556 12.413793
+study_C 0.80   0.200000  5.000000
+fixed RR=0.704388, CI=[0.48043479 1.03273709], Q=0.356887, p=0.836571, I2=0.000000%, tau2_DL=0.000000
+DL RR=0.704388, normal CI=[0.48043479 1.03273709]
+
+TRIPOD+AI evaluation
+n=12, events=6, mean predicted=0.495833, observed=0.500000, O/E=1.008403, AUC=0.694444, Brier=0.221875
+TP=4, FP=2, TN=4, FN=2
+low 6 pred=0.283333, obs=0.333333
+high 6 pred=0.708333, obs=0.666667

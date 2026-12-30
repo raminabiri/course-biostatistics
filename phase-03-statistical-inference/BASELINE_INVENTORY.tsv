@@ -1,0 +1,652 @@
+path	blob_sha	bytes	access	first_heading
+phase-03-statistical-inference/M13-estimation-confidence-intervals/data/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	text-retrieved	
+phase-03-statistical-inference/M13-estimation-confidence-intervals/data/events.csv	8b67243db4d59ac0cd4c6e30f8a0d9a4808aabf9	195	text-retrieved	
+phase-03-statistical-inference/M13-estimation-confidence-intervals/data/measurements.csv	f5d2f80b2444c3bf878923f3bfa7b2e4ea12140f	465	text-retrieved	
+phase-03-statistical-inference/M13-estimation-confidence-intervals/data/SOURCES.md	7bb9bfdf35ead7b0128f66572b64f0b04514ee6e	170	text-retrieved	# منشأ داده‌های کارگاه
+phase-03-statistical-inference/M13-estimation-confidence-intervals/excel/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	text-retrieved	
+phase-03-statistical-inference/M13-estimation-confidence-intervals/excel/L01.md	ff5c63546eeb9aec10669cad86f688f298b82810	2038	text-retrieved	# Excel | درس عملی 1 — فاصلهٔ میانگین
+phase-03-statistical-inference/M13-estimation-confidence-intervals/excel/L02.md	3b99de53d1e90b25c94aab2308b2a0fb95e6d141	2695	text-retrieved	# Excel | درس عملی 2 — فاصلهٔ نسبت کوچک
+phase-03-statistical-inference/M13-estimation-confidence-intervals/excel/L03.md	8731fab5eb9b773eaaa26e124e0b268f1e174670	2108	text-retrieved	# Excel | درس عملی 3 — تفاضل و جهت
+phase-03-statistical-inference/M13-estimation-confidence-intervals/excel/M13_module.xlsx	37a486c697f1572da30848dcbe3751d4ffd265c0	5232	binary-openpyxl-formulas-inspected	
+phase-03-statistical-inference/M13-estimation-confidence-intervals/excel/MODULE.md	1b2d50f0ca9be9f2e8a1f627587dcf7f8f8ffa23	1065	text-retrieved	# M13 در Excel
+phase-03-statistical-inference/M13-estimation-confidence-intervals/excel/README.md	dfbf172a552338b6341b62602aef136e0354f549	299	text-retrieved	# درس‌های خودآموز Excel
+phase-03-statistical-inference/M13-estimation-confidence-intervals/exercises/figure.md	e957837bb4b523e4225271969066c6bb64d8fcb9	1277	text-retrieved	# تمرین سه‌مرحله‌ای
+phase-03-statistical-inference/M13-estimation-confidence-intervals/exercises/L1.md	80cd0e000524e96446fab5aab92c0720750101df	5624	text-retrieved	# تمرین‌های درس 13.1
+phase-03-statistical-inference/M13-estimation-confidence-intervals/exercises/L2.md	4ed6e1ef36644f694912216f42fc6d56e57d694e	4521	text-retrieved	# تمرین‌های درس 13.2
+phase-03-statistical-inference/M13-estimation-confidence-intervals/exercises/L3.md	d8f8cd32afc313f33db47ac79b5827cc0e136948	6177	text-retrieved	# تمرین‌های درس 13.3
+phase-03-statistical-inference/M13-estimation-confidence-intervals/exercises/module.md	49cd4c59d3dda04c8f74cd1aded2c76c19b31d79	6221	text-retrieved	# بانک ۳۰ تمرین و مسئلهٔ M13
+phase-03-statistical-inference/M13-estimation-confidence-intervals/figures/coverage.png	b47774310f7775174690bdb9cea4ceb5d4163faf	57433	binary-PIL-verified-visually-inspected	
+phase-03-statistical-inference/M13-estimation-confidence-intervals/figures/coverage.py	778be4ac5d6f89034dc5efee373dcca21a072261	1647	text-retrieved	
+phase-03-statistical-inference/M13-estimation-confidence-intervals/figures/coverage.svg	f4ce30d2544b1599753a44e231d1179843444266	75968	text-retrieved	
+phase-03-statistical-inference/M13-estimation-confidence-intervals/figures/read_data.png	43817561c73bf087147ecc21fcd0fb7e1fbb1697	14278	binary-PIL-verified-visually-inspected	
+phase-03-statistical-inference/M13-estimation-confidence-intervals/figures/read_data.py	06f83ced2c9ae8c6686ffab7ded85097f460e859	848	text-retrieved	
+phase-03-statistical-inference/M13-estimation-confidence-intervals/figures/read_data.svg	613fdac61b9e7f6b0f39e4bb876b3fc32ca970cc	16313	text-retrieved	
+phase-03-statistical-inference/M13-estimation-confidence-intervals/lessons/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	text-retrieved	
+phase-03-statistical-inference/M13-estimation-confidence-intervals/lessons/L1.md	8c23a7de1adcbaeac1c58775e5ec4230c23849b8	12339	text-retrieved	# 13.1 — برآورد میانگین و فاصلهٔ t
+phase-03-statistical-inference/M13-estimation-confidence-intervals/lessons/L2.md	f23d279b2939944cb277b0f2e02e383da235d0d2	13206	text-retrieved	# 13.2 — نسبت، ویلسون و فاصلهٔ دقیق
+phase-03-statistical-inference/M13-estimation-confidence-intervals/lessons/L3.md	1183b3fb9c8fe5d7b12117d2fc2eff0383958954	12539	text-retrieved	# 13.3 — تفاضل دو میانگین یا دو نسبت
+phase-03-statistical-inference/M13-estimation-confidence-intervals/lessons/README.md	e0004a602c5fc91ef38d66459742f9661de7f691	38020	text-retrieved	# M13 — از برآورد نقطه‌ای تا فاصلهٔ اطمینان
+phase-03-statistical-inference/M13-estimation-confidence-intervals/prism/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	text-retrieved	
+phase-03-statistical-inference/M13-estimation-confidence-intervals/prism/L01.md	21175d4d87c706aac09f68aad8ef45bb99d3602b	2100	text-retrieved	# Prism | درس عملی 1 — فاصلهٔ میانگین
+phase-03-statistical-inference/M13-estimation-confidence-intervals/prism/L02.md	15edcbdb3b71424cdca0c81f0393cc96797b66c6	2950	text-retrieved	# Prism | درس عملی 2 — فاصلهٔ نسبت کوچک
+phase-03-statistical-inference/M13-estimation-confidence-intervals/prism/L03.md	db1fc46ff276dfced440dbd8c01822e148b0681d	1998	text-retrieved	# Prism | درس عملی 3 — تفاضل و جهت
+phase-03-statistical-inference/M13-estimation-confidence-intervals/prism/MODULE.md	77e24351200a59199654820236823497592cfd18	1070	text-retrieved	# M13 در GraphPad Prism
+phase-03-statistical-inference/M13-estimation-confidence-intervals/prism/README.md	9f84c6993d2d4a53581d6dd77e11e191ad0cfaff	352	text-retrieved	# درس‌های خودآموز Prism
+phase-03-statistical-inference/M13-estimation-confidence-intervals/python/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	text-retrieved	
+phase-03-statistical-inference/M13-estimation-confidence-intervals/python/hand_check.py	23eccd2243e5669f5e33df1874b1d618a502cd2c	468	text-retrieved	# شمار رخداد در A
+phase-03-statistical-inference/M13-estimation-confidence-intervals/python/L01.md	2f382e58d388562d2bf598252997570c785f1e5e	2432	text-retrieved	# Python | درس عملی 1 — فاصلهٔ میانگین
+phase-03-statistical-inference/M13-estimation-confidence-intervals/python/L02.md	1e5bb7cab36caae90bd67293ce6515c842d82ec1	2849	text-retrieved	# Python | درس عملی 2 — فاصلهٔ نسبت کوچک
+phase-03-statistical-inference/M13-estimation-confidence-intervals/python/L03.md	2547c7f94e22478a5a565738d2a083b15546f39d	2257	text-retrieved	# Python | درس عملی 3 — تفاضل و جهت
+phase-03-statistical-inference/M13-estimation-confidence-intervals/python/M13_module.py	3b6fde4ac0716db1b4ca690323a4bc0a2384eef5	446	text-retrieved	
+phase-03-statistical-inference/M13-estimation-confidence-intervals/python/M13_workshop.py	7e3938596a9213dc03276470bc2532cda12a1c34	1146	text-retrieved	
+phase-03-statistical-inference/M13-estimation-confidence-intervals/python/MODULE.md	03e81f4524a1e3c71b57684d1c6183960317b34e	908	text-retrieved	# M13 در Python
+phase-03-statistical-inference/M13-estimation-confidence-intervals/python/README.md	2e48f1bc7fdae103129708e8004206a06899709d	300	text-retrieved	# درس‌های خودآموز Python
+phase-03-statistical-inference/M13-estimation-confidence-intervals/r/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	text-retrieved	
+phase-03-statistical-inference/M13-estimation-confidence-intervals/r/interval_check.R	40f516092a6b88423d8f663d1bf4fd1903d830ab	1532	text-retrieved	
+phase-03-statistical-inference/M13-estimation-confidence-intervals/r/L01.md	8d750197774b0fc9e87d59955f8ecd0d1b65c81c	2115	text-retrieved	# R | درس عملی 1 — فاصلهٔ میانگین
+phase-03-statistical-inference/M13-estimation-confidence-intervals/r/L02.md	c2ae2428509a24902c3e2680e264caf5c2776ca3	2716	text-retrieved	# R | درس عملی 2 — فاصلهٔ نسبت کوچک
+phase-03-statistical-inference/M13-estimation-confidence-intervals/r/L03.md	703fd98be7a13926629e89af2a3b3a6d74cbab14	2139	text-retrieved	# R | درس عملی 3 — تفاضل و جهت
+phase-03-statistical-inference/M13-estimation-confidence-intervals/r/M13_module.R	1b410795549a65c2baca6acda4f0fb0b61e8212f	338	text-retrieved	
+phase-03-statistical-inference/M13-estimation-confidence-intervals/r/M13_workshop.R	5035be30bdb5d479c4525bd65479fa681ed2a00c	583	text-retrieved	
+phase-03-statistical-inference/M13-estimation-confidence-intervals/r/MODULE.md	3432e4909ca66a40a3c44a0fdb2af434ef95042b	917	text-retrieved	# M13 در R
+phase-03-statistical-inference/M13-estimation-confidence-intervals/r/README.md	60939d2c72296144db045f558086bdd54cf9e568	295	text-retrieved	# درس‌های خودآموز R
+phase-03-statistical-inference/M13-estimation-confidence-intervals/README.md	8061bab3d21b64bd2ea700086ca72faaa6f58f15	1235	text-retrieved	# M13 — برآورد و فاصلهٔ اطمینان
+phase-03-statistical-inference/M13-estimation-confidence-intervals/references.md	6d35e1da91086b699e8d706c17390637a0f44055	3898	text-retrieved	# منابع M13
+phase-03-statistical-inference/M13-estimation-confidence-intervals/references/software-videos.json	066fa7fa8fe92ded02aa685bbc7fcfada1d089fc	659	text-retrieved	
+phase-03-statistical-inference/M13-estimation-confidence-intervals/RUNS.md	5e346710f5872462cf525cb7334520ca58c122de	8777	text-retrieved	# M13 | از فایل تمرین تا خروجی
+phase-03-statistical-inference/M13-estimation-confidence-intervals/software-workshop.md	91e71f022183fa2b0291ad6591ec415aa3baa0a7	8795	text-retrieved	# کارگاه گام‌به‌گام M13
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/figure.md	d2eb3f05695d8b7ad06ed55fb8053c0938347b00	1194	text-retrieved	# پاسخ‌های کارگاه
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-1-01.md	501a62419d554c18d9afaee9c1273c5a94e8cacd	147	text-retrieved	# حل M13-L1-1-01
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-1-02.md	363b3ca8a190ee0f449bb81fe949a27e10076f0e	147	text-retrieved	# حل M13-L1-1-02
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-1-03.md	2abdc7f771b9ce9bac58e027c36444df1c8d8bec	147	text-retrieved	# حل M13-L1-1-03
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-1-04.md	29dccefe6515773f7b26bf781cdc19c38ddc2914	148	text-retrieved	# حل M13-L1-1-04
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-1-05.md	d1d5ef3bebe94533f862883b9efe4cafd449b867	148	text-retrieved	# حل M13-L1-1-05
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-2-01.md	bcefa58963c6f54276c6d6882841d0c4b334e290	287	text-retrieved	# حل M13-L1-2-01
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-2-02.md	8774856afbeba9de1d550f4ac1350ec551d2a3a2	287	text-retrieved	# حل M13-L1-2-02
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-2-03.md	3fef0f7ad402efb9201843553fde0d0d97f30e46	287	text-retrieved	# حل M13-L1-2-03
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-2-04.md	96f7eb45c834f7330b7371d8db32d0245b807edf	287	text-retrieved	# حل M13-L1-2-04
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-2-05.md	403b8aad62aba52e8a914b3fe2e778cf96780e3b	287	text-retrieved	# حل M13-L1-2-05
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-2-06.md	3cecb70ecfebf5f3b1a6f138600ff1469fb90722	287	text-retrieved	# حل M13-L1-2-06
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-2-07.md	3a9a4d2a49745b0698b759bd2973bf1528c09ac0	287	text-retrieved	# حل M13-L1-2-07
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-2-08.md	76139042e7095098313730b24c42c5bd626468d2	287	text-retrieved	# حل M13-L1-2-08
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-2-09.md	368de715c9e7029ce4b6eebebe6aa0bddf784622	287	text-retrieved	# حل M13-L1-2-09
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-2-10.md	2eacc54ba70055b69ccac2a600caba16b118ad3c	287	text-retrieved	# حل M13-L1-2-10
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-3-01.md	ff1eddd92d25afc1831d8c0711809fee01c6d7f9	287	text-retrieved	# حل M13-L1-3-01
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-3-02.md	714d10c5ecb686ccf8ce9f62c456a5b34823dfc6	287	text-retrieved	# حل M13-L1-3-02
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-3-03.md	4fa9dd88decfe133b599e6b119f4b2bb076ce879	287	text-retrieved	# حل M13-L1-3-03
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-3-04.md	2af9cded531077fae09712601c101b69090c72c6	287	text-retrieved	# حل M13-L1-3-04
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-3-05.md	acdc5ef2cd7713c295efc0003223ae257f1245f6	287	text-retrieved	# حل M13-L1-3-05
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-3-06.md	82cc66098598afd76c79987a570689531500b9bc	287	text-retrieved	# حل M13-L1-3-06
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-3-07.md	b9b7f3dd740290ff2d05a2371c1f03530b4c2d03	287	text-retrieved	# حل M13-L1-3-07
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-3-08.md	54d89759b8511ef01de3c213a7e4f05a60507556	287	text-retrieved	# حل M13-L1-3-08
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-3-09.md	f434a3604570dcde36ecd2ea7a55f1dada37bfd9	287	text-retrieved	# حل M13-L1-3-09
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-3-10.md	e3db8509bee066d249b6a1f22c0eb94b4167b591	287	text-retrieved	# حل M13-L1-3-10
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-3-11.md	91e9dc83abde3eb178ed58660eb3b022c6879f88	287	text-retrieved	# حل M13-L1-3-11
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-3-12.md	ca8ae60e9d8b6154441e09c7062af9f13426b4bf	287	text-retrieved	# حل M13-L1-3-12
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-3-13.md	a805a8ba11a6c4e57f410adb66699b85436d9b26	287	text-retrieved	# حل M13-L1-3-13
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-3-14.md	1b46cf42b5b934f4df71b847e8ecb1c56a054a3e	287	text-retrieved	# حل M13-L1-3-14
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L1/M13-L1-3-15.md	fbe8a141dd298a3e79b23098d5cf49fd1fbb7b83	287	text-retrieved	# حل M13-L1-3-15
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-1-01.md	fc0fe3143a03e7a7bf4d241bd08c68e7dacb8f49	141	text-retrieved	# حل M13-L2-1-01
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-1-02.md	27d18c4a95a0adf2889b3a6bf458ec418506be2f	141	text-retrieved	# حل M13-L2-1-02
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-1-03.md	f6664b8c111bf1f84ca7f5d2d015ddecaf3d1d1b	141	text-retrieved	# حل M13-L2-1-03
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-1-04.md	bd800153bf3f44509ba08776bfb41d03d6feea79	141	text-retrieved	# حل M13-L2-1-04
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-1-05.md	881143c78b35716326c0635b1e1820fc1991f610	141	text-retrieved	# حل M13-L2-1-05
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-2-01.md	563593d3a267a80be2409ff164a5a2edda700530	179	text-retrieved	# حل M13-L2-2-01
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-2-02.md	a59e99ab94b15eb4b7ff0fcf93d9404a7682c37b	179	text-retrieved	# حل M13-L2-2-02
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-2-03.md	6814d12dc4f92f398dc46d7459ec216e1b2ddbe5	179	text-retrieved	# حل M13-L2-2-03
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-2-04.md	13ff1d60b266a55df31079f356794f1a7ae043ef	179	text-retrieved	# حل M13-L2-2-04
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-2-05.md	7a4338ea6e9bb072787459385d8bec655f4b6885	179	text-retrieved	# حل M13-L2-2-05
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-2-06.md	991f8180cdd3064c6c71b843b718207bac765ceb	179	text-retrieved	# حل M13-L2-2-06
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-2-07.md	9d2617ed44970491c7aaee53d838029a6e118014	179	text-retrieved	# حل M13-L2-2-07
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-2-08.md	4a75d6a780eb7c81bac1bb1fa6a82d77ce1e8440	179	text-retrieved	# حل M13-L2-2-08
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-2-09.md	676f93de0ffdd82b76da3cba4640bdad60752de0	179	text-retrieved	# حل M13-L2-2-09
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-2-10.md	6257dda0ac9bfeb2ff99fc672f66282bfc789ff3	179	text-retrieved	# حل M13-L2-2-10
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-3-01.md	c0b41740afe44d5dcc6d1f961db220a3f7ab8940	219	text-retrieved	# حل M13-L2-3-01
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-3-02.md	e679921fecc33a9926871d6e37f855ec7aee9a33	219	text-retrieved	# حل M13-L2-3-02
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-3-03.md	58e9c6f739ad7b8370a2e44dcf0fc4055c8a2f70	219	text-retrieved	# حل M13-L2-3-03
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-3-04.md	5f4862dafd209bf830d2ff467913e6e6d8b85bbd	219	text-retrieved	# حل M13-L2-3-04
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-3-05.md	f071e0fd61e671d4243dc8dfa11108e745bebe4b	219	text-retrieved	# حل M13-L2-3-05
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-3-06.md	a76113a9dfec6a7faaaf87d8336e5be9ddc9e2cb	219	text-retrieved	# حل M13-L2-3-06
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-3-07.md	081d553ab63503f7775e493df0a4f08ec389680a	219	text-retrieved	# حل M13-L2-3-07
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-3-08.md	af373f2f7babdebb8801617721113f320f9b1896	220	text-retrieved	# حل M13-L2-3-08
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-3-09.md	452782deaa1e4284e794c5762e17df3a10ff5109	221	text-retrieved	# حل M13-L2-3-09
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-3-10.md	91686ce015ce9738ed93cfd599a860aee9b36abe	221	text-retrieved	# حل M13-L2-3-10
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-3-11.md	7c6bec187fbdc811499b52725b4325d61c115c4f	221	text-retrieved	# حل M13-L2-3-11
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-3-12.md	5b1a1108bd9d1fc64147017fd35507b145dce568	221	text-retrieved	# حل M13-L2-3-12
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-3-13.md	feb1640f62be1d48876eb74a75a9850be21a2dd0	221	text-retrieved	# حل M13-L2-3-13
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-3-14.md	0f4a4dd6ee4368c4f79fbbf3fa8bd86c4ae682e7	221	text-retrieved	# حل M13-L2-3-14
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L2/M13-L2-3-15.md	5f972d1315ab50c70f34f70d530890a36cdcf2d1	221	text-retrieved	# حل M13-L2-3-15
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-1-01.md	e03604a692ed1e9b00c37a2eb598369f4574ad52	189	text-retrieved	# حل M13-L3-1-01
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-1-02.md	daf0d27dee16de8bf258b3aad450cecac1edcfd7	189	text-retrieved	# حل M13-L3-1-02
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-1-03.md	98014c766e78011ffab95455600f4d432bd28d76	189	text-retrieved	# حل M13-L3-1-03
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-1-04.md	4c0f0d6ee3a49fdc9e7c45d9a542b5be2673d55a	189	text-retrieved	# حل M13-L3-1-04
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-1-05.md	b7f7bcd7486b28ecae40cd0869d5211c687f844e	189	text-retrieved	# حل M13-L3-1-05
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-2-01.md	c2db9d97e6425c465a2afebc9020bf82aee70071	206	text-retrieved	# حل M13-L3-2-01
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-2-02.md	12db08257590caa89de04108848b18744a250601	206	text-retrieved	# حل M13-L3-2-02
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-2-03.md	23f572008ab85b9eff8979d53e81b106178ecfd6	206	text-retrieved	# حل M13-L3-2-03
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-2-04.md	d2f59ab56f75c4e8e67cd676ca80c8cb4e7ec154	206	text-retrieved	# حل M13-L3-2-04
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-2-05.md	af78033292b5b2a8ba16dd970291407e314ced5a	206	text-retrieved	# حل M13-L3-2-05
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-2-06.md	84862f35dd60d4ac6b943637c13be013e1a044b8	206	text-retrieved	# حل M13-L3-2-06
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-2-07.md	527b7a34ee723b620200ac2b2b6990aa25f62ecd	206	text-retrieved	# حل M13-L3-2-07
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-2-08.md	bfeae29f4492ccbd34596fbb23eb017ac91acffb	206	text-retrieved	# حل M13-L3-2-08
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-2-09.md	8dbc0ae3c15067922aeab7b5d1b617d4ff815f67	206	text-retrieved	# حل M13-L3-2-09
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-2-10.md	8cc6f673e8031f37b2173f959a7493357db5765d	206	text-retrieved	# حل M13-L3-2-10
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-3-01.md	8bf8e66ffe89c6c35ed955e7f56d70cfe5be46a5	256	text-retrieved	# حل M13-L3-3-01
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-3-02.md	3820283326c69b9ffb38b48a128b0a6e93e7d111	256	text-retrieved	# حل M13-L3-3-02
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-3-03.md	dc4070bdc8eb12a9ea5d0953e9968baba1cfced3	256	text-retrieved	# حل M13-L3-3-03
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-3-04.md	b627782e7165bf0ae91a46063b5d532fb07a7920	256	text-retrieved	# حل M13-L3-3-04
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-3-05.md	46e6e9e03d116625be4b136f21840f6e7ea99f40	256	text-retrieved	# حل M13-L3-3-05
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-3-06.md	f0615e908c9cb7eb63f6fed824a5f00f134edd7b	256	text-retrieved	# حل M13-L3-3-06
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-3-07.md	d9a221e9de2d229d165c459898c73b298009b0ff	256	text-retrieved	# حل M13-L3-3-07
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-3-08.md	744bfa9fcf9d736aa8e12317d6432172798cf76f	256	text-retrieved	# حل M13-L3-3-08
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-3-09.md	8edb5347a6ff75dda725a29b7053e3a9a21ddef7	256	text-retrieved	# حل M13-L3-3-09
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-3-10.md	23cd3f2e58546a5cc8b2d13caa4b1eaf18b2c4c2	256	text-retrieved	# حل M13-L3-3-10
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-3-11.md	08c562dbb5282bb01c7546f092cc1e6a4384736d	256	text-retrieved	# حل M13-L3-3-11
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-3-12.md	ba45f2b8d37ec8d9a25ea31dc4892aa61f624d8c	256	text-retrieved	# حل M13-L3-3-12
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-3-13.md	bcc09c67de6f68c8f5c690ca01ded72823cb397a	256	text-retrieved	# حل M13-L3-3-13
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-3-14.md	5b3c1c157004695b6a3e4ec832e61b11bd98b4fb	256	text-retrieved	# حل M13-L3-3-14
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/L3/M13-L3-3-15.md	ddd0bbfaa9908c76f3f716bd0b9e0ef7ff8a8656	256	text-retrieved	# حل M13-L3-3-15
+phase-03-statistical-inference/M13-estimation-confidence-intervals/solutions/module.md	5b9b439caed156a18e5806d2584af8f94b674aaf	7232	text-retrieved	# پاسخ گام‌به‌گام ۳۰ تمرین و مسئلهٔ M13
+phase-03-statistical-inference/M13-estimation-confidence-intervals/spss/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	text-retrieved	
+phase-03-statistical-inference/M13-estimation-confidence-intervals/spss/L01.md	d1e12804bf8c66ab67d0bea21a6c30139a6e5dfe	2188	text-retrieved	# SPSS | درس عملی 1 — فاصلهٔ میانگین
+phase-03-statistical-inference/M13-estimation-confidence-intervals/spss/L02.md	5183ac1866ce7f3ce68445b6eaaf962099c0691b	2752	text-retrieved	# SPSS | درس عملی 2 — فاصلهٔ نسبت کوچک
+phase-03-statistical-inference/M13-estimation-confidence-intervals/spss/L03.md	2ecee17d739c28670ef867a751e787b79bbea7c3	2098	text-retrieved	# SPSS | درس عملی 3 — تفاضل و جهت
+phase-03-statistical-inference/M13-estimation-confidence-intervals/spss/M13_module.sps	3ecbe267e8aa95c112bf9b8c69007a66e2187eac	560	text-retrieved	
+phase-03-statistical-inference/M13-estimation-confidence-intervals/spss/MODULE.md	1a48b6d49ca2202fb3410386cafc947d1cd6567a	970	text-retrieved	# M13 در SPSS
+phase-03-statistical-inference/M13-estimation-confidence-intervals/spss/README.md	b98bc9320d761c45869c5649f12473b4ef733715	351	text-retrieved	# درس‌های خودآموز SPSS
+phase-03-statistical-inference/M13-estimation-confidence-intervals/VALIDATION.md	975bb9747ba3e80fe30f5f9890d609086d3d4f6a	1661	text-retrieved	# وارسی درس یکپارچهٔ M13
+phase-03-statistical-inference/M14-hypothesis-testing/data/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	text-retrieved	
+phase-03-statistical-inference/M14-hypothesis-testing/data/measurements.csv	3534e7cb5945162dc58496c6f535dd0f8f58e258	265	text-retrieved	
+phase-03-statistical-inference/M14-hypothesis-testing/data/SOURCES.md	66f2699d6100022e311b91177f8b057f8a843d77	130	text-retrieved	# منشأ داده‌های کارگاه
+phase-03-statistical-inference/M14-hypothesis-testing/excel/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	text-retrieved	
+phase-03-statistical-inference/M14-hypothesis-testing/excel/L01.md	52d3e2075b6943d189d00b3e66e4b6fada2f2873	2034	text-retrieved	# Excel | درس عملی 1 — فرضیه، جهت و آماره
+phase-03-statistical-inference/M14-hypothesis-testing/excel/L02.md	a624dbac8dd0e08192c034924b0a020ce453da16	2617	text-retrieved	# Excel | درس عملی 2 — P، تصمیم و دو نوع خطا
+phase-03-statistical-inference/M14-hypothesis-testing/excel/L03.md	db037642407a9f52ce9f1a3121b67c913dfa4516	1988	text-retrieved	# Excel | درس عملی 3 — فاصله و آزمون
+phase-03-statistical-inference/M14-hypothesis-testing/excel/M14_module.xlsx	8be857fcc285639eb3d6a845a677de5b0310ae1e	5159	binary-openpyxl-formulas-inspected	
+phase-03-statistical-inference/M14-hypothesis-testing/excel/MODULE.md	545db458f4c895889bd38f3d3ce352b6e2098202	967	text-retrieved	# M14 در Excel
+phase-03-statistical-inference/M14-hypothesis-testing/excel/README.md	7d34e31811da174165150e3da3935fc8810df44d	315	text-retrieved	# درس‌های خودآموز Excel
+phase-03-statistical-inference/M14-hypothesis-testing/exercises/figure.md	e564231ccda18b86a4c662653e0379a46758c933	1355	text-retrieved	# تمرین سه‌مرحله‌ای
+phase-03-statistical-inference/M14-hypothesis-testing/exercises/L1.md	f1a5bdc198cc4b167a7657de5faf971f444beed0	5770	text-retrieved	# تمرین‌های درس 14.1
+phase-03-statistical-inference/M14-hypothesis-testing/exercises/L2.md	db4932a7c73270f67bd0d43e61fc692269821ddc	5449	text-retrieved	# تمرین‌های درس 14.2
+phase-03-statistical-inference/M14-hypothesis-testing/exercises/L3.md	3ff563c93aab926496739ca134e2b108564932dd	5095	text-retrieved	# تمرین‌های درس 14.3
+phase-03-statistical-inference/M14-hypothesis-testing/exercises/module.md	5d972f266120d4981712ba3ef1acbbdae56aca18	6195	text-retrieved	# بانک ۳۰ تمرین و مسئلهٔ M14
+phase-03-statistical-inference/M14-hypothesis-testing/figures/interval.png	6a3d7770526d1b4f03c2194ea9a652bc53bbfedb	52623	binary-PIL-verified-visually-inspected	
+phase-03-statistical-inference/M14-hypothesis-testing/figures/interval.py	fb8f9778ee9c14eb2ffddc3d925046b27fde7e99	1456	text-retrieved	
+phase-03-statistical-inference/M14-hypothesis-testing/figures/interval.svg	654bfabb8e62503b099059a8ac7793aa37128680	36639	text-retrieved	
+phase-03-statistical-inference/M14-hypothesis-testing/figures/read_data.png	fdd7be0159bcc39c93b41c501bb679f5c13b0ad2	60233	binary-PIL-verified-visually-inspected	
+phase-03-statistical-inference/M14-hypothesis-testing/figures/read_data.py	271616d12f7c738da9e9c86d258174b7a6fa4f7f	1540	text-retrieved	
+phase-03-statistical-inference/M14-hypothesis-testing/figures/read_data.svg	090ba8c1f0dd0b0e459709a4bb4813145a30ea03	106318	text-retrieved	
+phase-03-statistical-inference/M14-hypothesis-testing/lessons/L1.md	a7dbcb92ee508ede740f1c14be83a0f95d5c6dca	11314	text-retrieved	# 14.1 — فرضیه و جهت آزمون
+phase-03-statistical-inference/M14-hypothesis-testing/lessons/L2.md	e60c834cf95283fa2e7cfed0dbec5ee05db33d15	11051	text-retrieved	# 14.2 — مقدار P و خطاهای تصمیم
+phase-03-statistical-inference/M14-hypothesis-testing/lessons/L3.md	79072939dee7316534addeb992bd4c54515df7cd	11404	text-retrieved	# 14.3 — رابطهٔ فاصلهٔ اطمینان و آزمون
+phase-03-statistical-inference/M14-hypothesis-testing/lessons/README.md	78052ae84d6699cfda716f554130577091164a98	34657	text-retrieved	# M14 — فرضیه، مقدار P و بازخوانی فاصلهٔ اطمینان
+phase-03-statistical-inference/M14-hypothesis-testing/prism/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	text-retrieved	
+phase-03-statistical-inference/M14-hypothesis-testing/prism/L01.md	3286c3572aed2d9ec13602ca502a285aaf128c99	2019	text-retrieved	# Prism | درس عملی 1 — فرضیه، جهت و آماره
+phase-03-statistical-inference/M14-hypothesis-testing/prism/L02.md	769cf3bdd2d9a1b70ea12f692e572a0c3044c3b0	2667	text-retrieved	# Prism | درس عملی 2 — P، تصمیم و دو نوع خطا
+phase-03-statistical-inference/M14-hypothesis-testing/prism/L03.md	f82f967fa1830edac836feafbdd21180df960659	1990	text-retrieved	# Prism | درس عملی 3 — فاصله و آزمون
+phase-03-statistical-inference/M14-hypothesis-testing/prism/MODULE.md	7656474db96cc3da2fd5bcc758537333619e3117	1019	text-retrieved	# M14 در GraphPad Prism
+phase-03-statistical-inference/M14-hypothesis-testing/prism/README.md	d49a50c009230cc378636bdc08da1e5c019cac4e	368	text-retrieved	# درس‌های خودآموز Prism
+phase-03-statistical-inference/M14-hypothesis-testing/python/hand_check.py	c385cd5bdb6360080bf92dcfbdb9d8befc44f99e	457	text-retrieved	# میانگین سنجه در فایل
+phase-03-statistical-inference/M14-hypothesis-testing/python/L01.md	75a98b4842c7ba5aa4a4e7572bda5b706223ef62	2364	text-retrieved	# Python | درس عملی 1 — فرضیه، جهت و آماره
+phase-03-statistical-inference/M14-hypothesis-testing/python/L02.md	fd541b761870ada701824d2f9ba474cdaea9ec40	2871	text-retrieved	# Python | درس عملی 2 — P، تصمیم و دو نوع خطا
+phase-03-statistical-inference/M14-hypothesis-testing/python/L03.md	9b5f06b60bec8c1815412508cb83069ec74ef968	2255	text-retrieved	# Python | درس عملی 3 — فاصله و آزمون
+phase-03-statistical-inference/M14-hypothesis-testing/python/M14_module.py	5e64b7c9bf4a02484f4540f333dd2fc960b325bc	326	text-retrieved	
+phase-03-statistical-inference/M14-hypothesis-testing/python/M14_workshop.py	c586d579125c69b6b4faccbf46e5d2d6822f2fef	863	text-retrieved	
+phase-03-statistical-inference/M14-hypothesis-testing/python/MODULE.md	c06be0f7a7fadc9f35f3c1334222fa5535b54b8a	863	text-retrieved	# M14 در Python
+phase-03-statistical-inference/M14-hypothesis-testing/python/README.md	8b6ab18a6c5d8ade88f5558e23aa51bf7cb73b3f	316	text-retrieved	# درس‌های خودآموز Python
+phase-03-statistical-inference/M14-hypothesis-testing/r/decision_check.R	52d2de1ed21ef55fece9847ccf5005ad5b08af2e	1104	text-retrieved	
+phase-03-statistical-inference/M14-hypothesis-testing/r/L01.md	d80815360c35ce38a574018142bb8796e3a68059	2111	text-retrieved	# R | درس عملی 1 — فرضیه، جهت و آماره
+phase-03-statistical-inference/M14-hypothesis-testing/r/L02.md	faade9d8668d5d20a63a83c9245cbb828846ee54	2628	text-retrieved	# R | درس عملی 2 — P، تصمیم و دو نوع خطا
+phase-03-statistical-inference/M14-hypothesis-testing/r/L03.md	f8fd6c0a6e9088f3617f82c1a5bfccf98237a739	2014	text-retrieved	# R | درس عملی 3 — فاصله و آزمون
+phase-03-statistical-inference/M14-hypothesis-testing/r/M14_module.R	8b4f8f78be80e216cf3d28d25c57187990377d69	215	text-retrieved	
+phase-03-statistical-inference/M14-hypothesis-testing/r/M14_workshop.R	1fae810d352865052064e0eeeb873b9c358bbadf	466	text-retrieved	
+phase-03-statistical-inference/M14-hypothesis-testing/r/MODULE.md	f3855f7d06eeecfe31ec07bdbc720a28902b354e	824	text-retrieved	# M14 در R
+phase-03-statistical-inference/M14-hypothesis-testing/r/README.md	fb48e85ea6301807ab0d9676d790433082bf2cc6	311	text-retrieved	# درس‌های خودآموز R
+phase-03-statistical-inference/M14-hypothesis-testing/README.md	9d81f8e18edc16899aa424b9429c450b0b99cf88	1156	text-retrieved	# M14 — آزمون فرضیه و تفسیر مقدار P
+phase-03-statistical-inference/M14-hypothesis-testing/references.md	c3e28d1639c70ef3bbc141953b379711198b30c5	3593	text-retrieved	# منابع M14
+phase-03-statistical-inference/M14-hypothesis-testing/references/software-videos.json	474358a0844cfe52268edb4505cca3fc984aac76	696	text-retrieved	
+phase-03-statistical-inference/M14-hypothesis-testing/RUNS.md	77c649dbaac1ce00b855acdcd51ee40df277369b	7504	text-retrieved	# M14 | از فایل تمرین تا خروجی
+phase-03-statistical-inference/M14-hypothesis-testing/software-workshop.md	5868f9816fb3181aacfcd9d93c36a0905afcd718	8198	text-retrieved	# کارگاه گام‌به‌گام M14
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/figure.md	515863a3e85004137928becff1cfadb9e1c42f96	1370	text-retrieved	# پاسخ‌های کارگاه
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-1-01.md	0d6b71bb75bf40c22817d3df035103debdeea84f	159	text-retrieved	# حل M14-L1-1-01
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-1-02.md	7adbaf36d746a9f23cdf24d16655c08cc1a60234	159	text-retrieved	# حل M14-L1-1-02
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-1-03.md	130595a64b1b907f30289d5e61c7f1fad924416c	161	text-retrieved	# حل M14-L1-1-03
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-1-04.md	60074e86d8d7d9767ef6544420337048143913a6	159	text-retrieved	# حل M14-L1-1-04
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-1-05.md	0e87b72d0f5c5577fd3fa34d467bcf99398f6605	159	text-retrieved	# حل M14-L1-1-05
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-2-01.md	c5c893d0e37e4fb3401253ddfabe23aaad1658c3	152	text-retrieved	# حل M14-L1-2-01
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-2-02.md	5ce3d3efd9292143505fa06e91b474e277d16070	152	text-retrieved	# حل M14-L1-2-02
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-2-03.md	dbf3fb98665600b35421ecf28dcb75a14be128f7	153	text-retrieved	# حل M14-L1-2-03
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-2-04.md	4e017f51f32f7d6eb5762506e44d62686f2ae55b	152	text-retrieved	# حل M14-L1-2-04
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-2-05.md	a232220526b3088f1e402142078b5eabbf806283	152	text-retrieved	# حل M14-L1-2-05
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-2-06.md	9efa76690a710c960ce32d23a4eb08803c0eb1aa	151	text-retrieved	# حل M14-L1-2-06
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-2-07.md	e17ff68c2c418ddc39b87148f7d8496b759ad3ea	151	text-retrieved	# حل M14-L1-2-07
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-2-08.md	c73ac6a7a10af54d687db327a30fd30659576918	153	text-retrieved	# حل M14-L1-2-08
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-2-09.md	528f5cf2a8a96dd1e32c5cf0b7fc3d499416c9fc	153	text-retrieved	# حل M14-L1-2-09
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-2-10.md	44608fbc516ee7a339508eb7d45dbb805e9a2891	153	text-retrieved	# حل M14-L1-2-10
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-3-01.md	82db2e689089f9d4e8c737311539badc117bdd2d	195	text-retrieved	# حل M14-L1-3-01
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-3-02.md	782157b388d3e4159525cdf4a1c75f2f645b8b1c	193	text-retrieved	# حل M14-L1-3-02
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-3-03.md	a735849c26ca174b01bfb71a58fa152ed7e731b2	197	text-retrieved	# حل M14-L1-3-03
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-3-04.md	e6a0beaf59771b09fc48fbf1856f91b74b46cdd3	194	text-retrieved	# حل M14-L1-3-04
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-3-05.md	16ed05c85fa7a7f0b520ff6011ecfe220609915c	192	text-retrieved	# حل M14-L1-3-05
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-3-06.md	aa11f194fd5a4c7f7d166f3c5ed1bf01547c4dfa	196	text-retrieved	# حل M14-L1-3-06
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-3-07.md	e92f2493c8491a2ef13b8ebc67a8c7644543a522	194	text-retrieved	# حل M14-L1-3-07
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-3-08.md	7c544a187ebe76f2b4bb0d524a54f913695cf8a6	193	text-retrieved	# حل M14-L1-3-08
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-3-09.md	fa19e30d3fd5a0c2d70751e690c23c3d934ed41e	197	text-retrieved	# حل M14-L1-3-09
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-3-10.md	7be11dfa3a198d9394d4dde04a25933910a5312d	195	text-retrieved	# حل M14-L1-3-10
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-3-11.md	c9773f76e1ceeb168ae5035ccd9480ab5f624f49	192	text-retrieved	# حل M14-L1-3-11
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-3-12.md	582bf065c63920b92e2a8859fc8d805b2972002d	196	text-retrieved	# حل M14-L1-3-12
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-3-13.md	38ab2ae96ba573398444b9b5e378c24ea750f2ca	194	text-retrieved	# حل M14-L1-3-13
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-3-14.md	ebfbe635bc4a29c2b00015e57ebece8326a8e71c	192	text-retrieved	# حل M14-L1-3-14
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L1/M14-L1-3-15.md	59805f7fbc6b6d5734ca8923cb9cdb377bcb7b29	197	text-retrieved	# حل M14-L1-3-15
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-1-01.md	36a5302a21c31f531af7c1755b852e9c9da5ef89	246	text-retrieved	# حل M14-L2-1-01
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-1-02.md	7a03b75c87afcf356adf7ac5ea796cc76e1a4e85	246	text-retrieved	# حل M14-L2-1-02
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-1-03.md	8c481bb460542b2ffce1328adb3efd1fdf7545c5	247	text-retrieved	# حل M14-L2-1-03
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-1-04.md	b707d742a75440ecf8aa852839423dbca978c3d0	246	text-retrieved	# حل M14-L2-1-04
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-1-05.md	efa769c7079de90ca811d5b72f635ce2c1949d6e	246	text-retrieved	# حل M14-L2-1-05
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-2-01.md	8f877b9277e164f5a1764e9502e697139c0b2a7f	165	text-retrieved	# حل M14-L2-2-01
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-2-02.md	866b7222cffce83b44768958af87161c687448ea	165	text-retrieved	# حل M14-L2-2-02
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-2-03.md	e894ceccf36702a99760c9799dbd6ae1d3d0a7d3	165	text-retrieved	# حل M14-L2-2-03
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-2-04.md	9bb840a3bd8d4e28bd64302a1226ebe3eafe44fb	165	text-retrieved	# حل M14-L2-2-04
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-2-05.md	8dbf647d4e117beb711f01822222a1f75de2a762	165	text-retrieved	# حل M14-L2-2-05
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-2-06.md	7a2eff5ab9feaee952e36524bad85addc5a972c1	165	text-retrieved	# حل M14-L2-2-06
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-2-07.md	ca6a31edf7f45b05016c4bba053eb59130079bd5	165	text-retrieved	# حل M14-L2-2-07
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-2-08.md	1d1bb7c1ea9470c5127e50f9b5a8b44308035365	165	text-retrieved	# حل M14-L2-2-08
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-2-09.md	d59cf529c0021c74dc81a7577fb2de524cd40c10	165	text-retrieved	# حل M14-L2-2-09
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-2-10.md	e65ed259039f30ecad3bc8051096ccd6173b680b	165	text-retrieved	# حل M14-L2-2-10
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-3-01.md	4a6c58c26bd38c6e8a70e8810622ba3471a19370	246	text-retrieved	# حل M14-L2-3-01
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-3-02.md	0b097d56292995830e5b1a788705b0661a3aeeb7	246	text-retrieved	# حل M14-L2-3-02
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-3-03.md	3df435f18db1b3f2100d517da1141c7d03595895	246	text-retrieved	# حل M14-L2-3-03
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-3-04.md	1a43d42e394983780d43d97fe6d4c840958438b9	246	text-retrieved	# حل M14-L2-3-04
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-3-05.md	b5fd86a28db1ae6d322f96a1482a6b679c04784a	246	text-retrieved	# حل M14-L2-3-05
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-3-06.md	6c2d356b5153a8104f7b6dffe1151689910c1e12	246	text-retrieved	# حل M14-L2-3-06
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-3-07.md	5848bf2e7fa39237906f5f3986a7985678cb9587	246	text-retrieved	# حل M14-L2-3-07
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-3-08.md	4539f4cfeafec54a538825ef7e76ef1d2254334a	246	text-retrieved	# حل M14-L2-3-08
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-3-09.md	b0ca75caedf1a645c792f365e095346f9e993349	246	text-retrieved	# حل M14-L2-3-09
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-3-10.md	a25f98121a00356a4eaf4405f28da946f4354a45	246	text-retrieved	# حل M14-L2-3-10
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-3-11.md	412c92a679cd458079b7aaa95643ba24a86ade7a	246	text-retrieved	# حل M14-L2-3-11
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-3-12.md	57b33e4979e47bef85ac16369dcf3b3f5e731283	246	text-retrieved	# حل M14-L2-3-12
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-3-13.md	beda21e8ae2bd16042a60b37c56a0cd08c12e9b2	246	text-retrieved	# حل M14-L2-3-13
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-3-14.md	c6dc4332537269affe455e5d2063e3d3bfe96d62	246	text-retrieved	# حل M14-L2-3-14
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L2/M14-L2-3-15.md	c8458b20ddc26f015e593799b0f3f0e01ed24758	246	text-retrieved	# حل M14-L2-3-15
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-1-01.md	32d39eeed95970cb7d34f2d87786f128dca171ff	147	text-retrieved	# حل M14-L3-1-01
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-1-02.md	35b2aa323739bf3bae2eea19e36f86c12980a84b	147	text-retrieved	# حل M14-L3-1-02
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-1-03.md	0febfa2efff06f8d839a745e0e9e06691ed8ecd6	147	text-retrieved	# حل M14-L3-1-03
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-1-04.md	900308e9dbc91e0872372f51c3074104601fe0d5	147	text-retrieved	# حل M14-L3-1-04
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-1-05.md	ce1eedc3aa3ef63aa7dc98b2faf9a0a8e8846127	147	text-retrieved	# حل M14-L3-1-05
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-2-01.md	0c4387734b0818074b3364fbb2b0ffc6a91b8607	189	text-retrieved	# حل M14-L3-2-01
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-2-02.md	c6f0101b0a5f2b79a231148ec708cf2c1b9346a4	189	text-retrieved	# حل M14-L3-2-02
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-2-03.md	40b1f949991eb682280eb55088c141fa3600711e	189	text-retrieved	# حل M14-L3-2-03
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-2-04.md	97e49aa583000f2200b848ee5b8bdd64c0d68b04	189	text-retrieved	# حل M14-L3-2-04
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-2-05.md	9387b5731cfaa2d25187af36ddaad866f8e88d25	189	text-retrieved	# حل M14-L3-2-05
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-2-06.md	cc45787e1905bf659c13f9a5ffe1153b62bd8321	189	text-retrieved	# حل M14-L3-2-06
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-2-07.md	c6cd46b13632ad2e49433576bcb7d15bd2312bc6	189	text-retrieved	# حل M14-L3-2-07
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-2-08.md	f6a5ed827361e215acbb86f4ebcdc8b893dae0a7	189	text-retrieved	# حل M14-L3-2-08
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-2-09.md	bb7d4f32f171969b55e5a06bd96bc743bde2e3e4	189	text-retrieved	# حل M14-L3-2-09
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-2-10.md	980eb75e50879ab8317e93c8c82c27a07fec7658	189	text-retrieved	# حل M14-L3-2-10
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-3-01.md	9f4eb549d23aa22ee8c6ce45bcf7a7501ee0d28c	295	text-retrieved	# حل M14-L3-3-01
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-3-02.md	c2a0656db45fcdc83a18f58da220154fba642eea	295	text-retrieved	# حل M14-L3-3-02
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-3-03.md	af64453c65926cb38bc4fc275375a505c60eb199	295	text-retrieved	# حل M14-L3-3-03
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-3-04.md	a1375705533f154c43402409f7e43aa7b5289801	295	text-retrieved	# حل M14-L3-3-04
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-3-05.md	6a7411b601880bcc5b3088cc7a754757b421d0a1	295	text-retrieved	# حل M14-L3-3-05
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-3-06.md	862dd0063664ba6bad9a75117fa19a43050aeacc	295	text-retrieved	# حل M14-L3-3-06
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-3-07.md	d558bdda380890e4f6d699d5d32284382f80b79d	284	text-retrieved	# حل M14-L3-3-07
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-3-08.md	3adec63e3f366039c5ed47cfc304eb4faa92a43a	295	text-retrieved	# حل M14-L3-3-08
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-3-09.md	0c2eb582dd37fc74aa91d015d0bf47b4cb3b85f7	295	text-retrieved	# حل M14-L3-3-09
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-3-10.md	0252ac6b648935e6430dd35eb856b1b057fd51e0	295	text-retrieved	# حل M14-L3-3-10
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-3-11.md	51774a970412177ea5f7e00b6f90f0d933ad0f74	295	text-retrieved	# حل M14-L3-3-11
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-3-12.md	51f858cc7a078eac8095572d51637b81bb158192	295	text-retrieved	# حل M14-L3-3-12
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-3-13.md	09397beb159bdcd645f593a08e91c8b1512b46de	295	text-retrieved	# حل M14-L3-3-13
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-3-14.md	a92ee2ce50db0ee58e4d04999e23611da5136ea4	295	text-retrieved	# حل M14-L3-3-14
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/L3/M14-L3-3-15.md	674ffd52144f69ea7227d4927e594defc8462308	295	text-retrieved	# حل M14-L3-3-15
+phase-03-statistical-inference/M14-hypothesis-testing/solutions/module.md	4ab8a64f1e9835ba66942025d8fb13b227d33477	6626	text-retrieved	# پاسخ گام‌به‌گام ۳۰ تمرین و مسئلهٔ M14
+phase-03-statistical-inference/M14-hypothesis-testing/spss/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	text-retrieved	
+phase-03-statistical-inference/M14-hypothesis-testing/spss/L01.md	294ec3d2ebc9baf63c07a12c122d7ba96867e92f	2202	text-retrieved	# SPSS | درس عملی 1 — فرضیه، جهت و آماره
+phase-03-statistical-inference/M14-hypothesis-testing/spss/L02.md	5bc0bb180fe0beb83eba1e652f63353b04d78aa7	2680	text-retrieved	# SPSS | درس عملی 2 — P، تصمیم و دو نوع خطا
+phase-03-statistical-inference/M14-hypothesis-testing/spss/L03.md	b3fa74c9524beb13e8b154b6445a20d5b22287d5	2085	text-retrieved	# SPSS | درس عملی 3 — فاصله و آزمون
+phase-03-statistical-inference/M14-hypothesis-testing/spss/M14_module.sps	db43aa43510fcb90372c9239dea34ef1465cb350	338	text-retrieved	
+phase-03-statistical-inference/M14-hypothesis-testing/spss/MODULE.md	465fced7b4c2211c14034f6004b9255cb62830d7	920	text-retrieved	# M14 در SPSS
+phase-03-statistical-inference/M14-hypothesis-testing/spss/README.md	db604da40b0c03a6fde8c1b2822ceabd69eab541	367	text-retrieved	# درس‌های خودآموز SPSS
+phase-03-statistical-inference/M14-hypothesis-testing/VALIDATION.md	e93e785f769fa5d8626eaf3546f3cb1be6caf86a	1661	text-retrieved	# وارسی درس یکپارچهٔ M14
+phase-03-statistical-inference/M15-effect-size-power/data/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	text-retrieved	
+phase-03-statistical-inference/M15-effect-size-power/data/events.csv	faaf28aa23b4ca5b7c83c7daf42faffeb0b82f49	1815	text-retrieved	
+phase-03-statistical-inference/M15-effect-size-power/data/measurements.csv	3caefadfedcb2e70ed4b0494b66b6131c057f3ca	415	text-retrieved	
+phase-03-statistical-inference/M15-effect-size-power/data/SOURCES.md	7bb9bfdf35ead7b0128f66572b64f0b04514ee6e	170	text-retrieved	# منشأ داده‌های کارگاه
+phase-03-statistical-inference/M15-effect-size-power/excel/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	text-retrieved	
+phase-03-statistical-inference/M15-effect-size-power/excel/L01.md	ae837a6033278ebd228cdf759e34fcfbf25e13ce	2015	text-retrieved	# Excel | درس عملی 1 — اثر خام و استاندارد
+phase-03-statistical-inference/M15-effect-size-power/excel/L02.md	59eb56bf8dbd2b3d5ec63f5feea802bfdb9ed2c0	2744	text-retrieved	# Excel | درس عملی 2 — ریسک و شانس
+phase-03-statistical-inference/M15-effect-size-power/excel/L03.md	830ff01051b5f1a04dea95ae7a2329c207d76cdc	2106	text-retrieved	# Excel | درس عملی 3 — توان و اهمیت
+phase-03-statistical-inference/M15-effect-size-power/excel/M15_module.xlsx	8aa6caebe1e8e9715b9e58dd1e38256039581c26	5178	binary-openpyxl-formulas-inspected	
+phase-03-statistical-inference/M15-effect-size-power/excel/MODULE.md	973f3abd64c3c7bd4c324faed48e35106056dabe	929	text-retrieved	# M15 در Excel
+phase-03-statistical-inference/M15-effect-size-power/excel/README.md	a2e8bf82b28f06274e3853d5457f01545ed7b12f	299	text-retrieved	# درس‌های خودآموز Excel
+phase-03-statistical-inference/M15-effect-size-power/exercises/figure.md	de5257dc1cc4db18e4545e16d7a1f422048020f8	1350	text-retrieved	# تمرین سه‌مرحله‌ای
+phase-03-statistical-inference/M15-effect-size-power/exercises/L1.md	a70329060e1ca3baf34e9731f196b72c03766697	4937	text-retrieved	# تمرین‌های درس 15.1
+phase-03-statistical-inference/M15-effect-size-power/exercises/L2.md	d76ab4a705a80b34729e5bddbf42d784d75cb7cf	4985	text-retrieved	# تمرین‌های درس 15.2
+phase-03-statistical-inference/M15-effect-size-power/exercises/L3.md	6c669941659f0158880930d6a77173983e2bc373	6442	text-retrieved	# تمرین‌های درس 15.3
+phase-03-statistical-inference/M15-effect-size-power/exercises/module.md	e31b93d1f0574d1b087731327009a0d074328874	6248	text-retrieved	# بانک ۳۰ تمرین و مسئلهٔ M15
+phase-03-statistical-inference/M15-effect-size-power/figures/read_data.png	fad4aaa82c4aa24379ee5971a7420a56edcf7e77	14653	binary-PIL-verified-visually-inspected	
+phase-03-statistical-inference/M15-effect-size-power/figures/read_data.py	dccce6030d063b344fb7179a09cd2a4da407e4e4	848	text-retrieved	
+phase-03-statistical-inference/M15-effect-size-power/figures/read_data.svg	f649d1880e892369ab6df8245fa9f1bdd3233cb3	17500	text-retrieved	
+phase-03-statistical-inference/M15-effect-size-power/lessons/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	text-retrieved	
+phase-03-statistical-inference/M15-effect-size-power/lessons/L1.md	61e7d030e91c8dcb31c1b3d928c5aa03c4fb3e23	11560	text-retrieved	# 15.1 — اندازهٔ اثر برای متغیرهای عددی
+phase-03-statistical-inference/M15-effect-size-power/lessons/L2.md	dacae08b50a61b4caf6540d7395504e660b6bf02	11017	text-retrieved	# 15.2 — اثر در جدول دو در دو
+phase-03-statistical-inference/M15-effect-size-power/lessons/L3.md	d6557fb8e7e170625c5f3a45ec96d96091fd9cfb	12109	text-retrieved	# 15.3 — توان و اهمیت بالینی
+phase-03-statistical-inference/M15-effect-size-power/lessons/README.md	56913a9c42a43404d264d0925eed30e4b9c2599c	34705	text-retrieved	# M15 — اندازهٔ اثر، اهمیت عملی و توان
+phase-03-statistical-inference/M15-effect-size-power/prism/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	text-retrieved	
+phase-03-statistical-inference/M15-effect-size-power/prism/L01.md	30bdff9719bdf61c86430fa3ee99e2e7dc73ea34	1933	text-retrieved	# Prism | درس عملی 1 — اثر خام و استاندارد
+phase-03-statistical-inference/M15-effect-size-power/prism/L02.md	3950959cb0409cc8339d512bc0c454be383db1d2	2890	text-retrieved	# Prism | درس عملی 2 — ریسک و شانس
+phase-03-statistical-inference/M15-effect-size-power/prism/L03.md	8600ec0bfc52fc4f9cf90c74ae49b54c5a1d7e13	2403	text-retrieved	# Prism | درس عملی 3 — توان و اهمیت
+phase-03-statistical-inference/M15-effect-size-power/prism/MODULE.md	407ecb89fa040a92a75675ecbd2aa74243f93209	1035	text-retrieved	# M15 در GraphPad Prism
+phase-03-statistical-inference/M15-effect-size-power/prism/README.md	3976dac3d71e616d37e1bb985fcb7d98e5560f74	352	text-retrieved	# درس‌های خودآموز Prism
+phase-03-statistical-inference/M15-effect-size-power/python/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	text-retrieved	
+phase-03-statistical-inference/M15-effect-size-power/python/hand_check.py	df9457ada538b760d43f86b1f151ddb28978186f	482	text-retrieved	# سهم رخداد در A
+phase-03-statistical-inference/M15-effect-size-power/python/L01.md	cbaf48a6007e4dd8a73c8dd589f2b88ec4c1a702	2190	text-retrieved	# Python | درس عملی 1 — اثر خام و استاندارد
+phase-03-statistical-inference/M15-effect-size-power/python/L02.md	38d2cf2360fb25287c51b0d99fcee2b3f61fc188	2934	text-retrieved	# Python | درس عملی 2 — ریسک و شانس
+phase-03-statistical-inference/M15-effect-size-power/python/L03.md	0413a09a507bbf385178d59072087a40d736160a	2343	text-retrieved	# Python | درس عملی 3 — توان و اهمیت
+phase-03-statistical-inference/M15-effect-size-power/python/M15_module.py	305af70a970d07167af3b66538a5539dd68bd0fd	247	text-retrieved	
+phase-03-statistical-inference/M15-effect-size-power/python/M15_workshop.py	525514d4854bef6adef5bbba1dae55684c0bfcbb	1220	text-retrieved	
+phase-03-statistical-inference/M15-effect-size-power/python/MODULE.md	1a584c358b3703f26ecb2482a1c9d14ab951072a	870	text-retrieved	# M15 در Python
+phase-03-statistical-inference/M15-effect-size-power/python/README.md	a1f7b1109804eed9f968552d51a784a0febf9859	300	text-retrieved	# درس‌های خودآموز Python
+phase-03-statistical-inference/M15-effect-size-power/r/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	text-retrieved	
+phase-03-statistical-inference/M15-effect-size-power/r/effect_check.R	39ec895b246910bb5d5d9267a4613429642e4d0d	1203	text-retrieved	
+phase-03-statistical-inference/M15-effect-size-power/r/L01.md	0cca34fae39150f5468673a4ed6cac897f232b6e	1947	text-retrieved	# R | درس عملی 1 — اثر خام و استاندارد
+phase-03-statistical-inference/M15-effect-size-power/r/L02.md	0daf6f852b928bc0fe66bdc585d7a2ca083909dd	2658	text-retrieved	# R | درس عملی 2 — ریسک و شانس
+phase-03-statistical-inference/M15-effect-size-power/r/L03.md	0717def61da49626e59a4e2b93d1b43977e2adb3	2145	text-retrieved	# R | درس عملی 3 — توان و اهمیت
+phase-03-statistical-inference/M15-effect-size-power/r/M15_module.R	2ba873c63e80a4f2dcc3437e6f170e43a2b8ec08	170	text-retrieved	
+phase-03-statistical-inference/M15-effect-size-power/r/M15_workshop.R	836f161948f6d786f82bcc0aa8a75a9c319dd8ed	673	text-retrieved	
+phase-03-statistical-inference/M15-effect-size-power/r/MODULE.md	831e9ab9e51e9a0c201595b31efec27efd662782	825	text-retrieved	# M15 در R
+phase-03-statistical-inference/M15-effect-size-power/r/README.md	7fb9581fe2ab2b1cc37812a645102ee103bb6075	295	text-retrieved	# درس‌های خودآموز R
+phase-03-statistical-inference/M15-effect-size-power/README.md	a4e95701e1a44f178378daada162419d521afdbc	1135	text-retrieved	# M15 — اندازهٔ اثر، توان و اهمیت بالینی
+phase-03-statistical-inference/M15-effect-size-power/references.md	31e82aadc70c5fa4079e1f3420d3bfd9edee5cf1	3645	text-retrieved	# منابع M15
+phase-03-statistical-inference/M15-effect-size-power/references/software-videos.json	825230f9c9d287f47a9007ec6a7a4af904baefec	637	text-retrieved	
+phase-03-statistical-inference/M15-effect-size-power/RUNS.md	da731301e0b2cb668d6ad984643e3478b4cab70e	7037	text-retrieved	# M15 | از فایل تمرین تا خروجی
+phase-03-statistical-inference/M15-effect-size-power/software-workshop.md	61fc42c3bd82521edafde9618c8335997982357d	8962	text-retrieved	# کارگاه گام‌به‌گام M15
+phase-03-statistical-inference/M15-effect-size-power/solutions/figure.md	2e37acc14cd4dd1448dd9046ba070a15a79a85f8	1232	text-retrieved	# پاسخ‌های کارگاه
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-1-01.md	7ef0ce0010e2ba1ead1b7dae554af3a77f960c96	181	text-retrieved	# حل M15-L1-1-01
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-1-02.md	ed2f5b8f5866e832a699bc516db10f990ab26b81	183	text-retrieved	# حل M15-L1-1-02
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-1-03.md	4d9300cc1d35a519fdd5bddd822dd7293c56f81b	181	text-retrieved	# حل M15-L1-1-03
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-1-04.md	61d6dfddcd7ba0c90ee2d7aa6be60712029405e6	183	text-retrieved	# حل M15-L1-1-04
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-1-05.md	666623caedc85582a0bf18ff53d44d532160952c	182	text-retrieved	# حل M15-L1-1-05
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-2-01.md	1c23ffb244f87b6b9cfa30ff29645d32fde0899d	141	text-retrieved	# حل M15-L1-2-01
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-2-02.md	516091f0634e7105dcde032f66558de0d3179b88	141	text-retrieved	# حل M15-L1-2-02
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-2-03.md	c23c986dbe3ca4da06b9f15ff662fc773685b7b5	141	text-retrieved	# حل M15-L1-2-03
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-2-04.md	8c39ba519375f3bdef0edc065538cdb10f721580	141	text-retrieved	# حل M15-L1-2-04
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-2-05.md	c7199594f0bec2e8c60b48719d0621f178f3a9f3	141	text-retrieved	# حل M15-L1-2-05
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-2-06.md	b847608c494af657afdb4902d7d47852e8585650	141	text-retrieved	# حل M15-L1-2-06
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-2-07.md	19e61c6334131dda90e5f55c9dda8958b8e79408	141	text-retrieved	# حل M15-L1-2-07
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-2-08.md	2380a3a096960239a739bd5991a601c776ddd8c3	141	text-retrieved	# حل M15-L1-2-08
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-2-09.md	43a8e267a6d3a512b1ffbbdae3f06f0505af430e	141	text-retrieved	# حل M15-L1-2-09
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-2-10.md	deff5c799d131c3f4af2057c36a90425f8f724b9	141	text-retrieved	# حل M15-L1-2-10
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-3-01.md	253d1196189f6abb2c24261c60de02c889ad831b	198	text-retrieved	# حل M15-L1-3-01
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-3-02.md	2680f5a0485e8b9b0572cb3ef7abf8689d9937c4	198	text-retrieved	# حل M15-L1-3-02
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-3-03.md	50227fe8f3916d0b4dbcc5b51bbcf733b195ee94	198	text-retrieved	# حل M15-L1-3-03
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-3-04.md	84754db4693611a25e7f091b5ce4c9a243fcf5cd	198	text-retrieved	# حل M15-L1-3-04
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-3-05.md	2932f0baf078ae5bcbc84455d0ea7ac86c897794	198	text-retrieved	# حل M15-L1-3-05
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-3-06.md	d5c788e7e3ec9b22c1be5c76afe78faa8f65cfb7	201	text-retrieved	# حل M15-L1-3-06
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-3-07.md	69e61ef4f62b50bc18e541817231bb6b08d00f68	201	text-retrieved	# حل M15-L1-3-07
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-3-08.md	b8563f7595415b95a62d507ab2bf33d7252ee831	201	text-retrieved	# حل M15-L1-3-08
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-3-09.md	83a9181b5856579c47c99b0e23f0563f6450dc5f	201	text-retrieved	# حل M15-L1-3-09
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-3-10.md	c2256c7f41c599bc73beb6cc7cfa0dd844c23d1b	201	text-retrieved	# حل M15-L1-3-10
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-3-11.md	612e08c18e4f7428fbc98f4c8000fe19bea3faef	202	text-retrieved	# حل M15-L1-3-11
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-3-12.md	6e0950bf3203d7213ff46298812e53a5f96cec0a	202	text-retrieved	# حل M15-L1-3-12
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-3-13.md	3ebec69eac0a8921b15f97e93ff2b58e939098e5	202	text-retrieved	# حل M15-L1-3-13
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-3-14.md	c7652d862901c875f5f08631673d1edff6e33a58	202	text-retrieved	# حل M15-L1-3-14
+phase-03-statistical-inference/M15-effect-size-power/solutions/L1/M15-L1-3-15.md	f6f1984a6ebe9c3979d785bd5a83e0ae4e157d89	202	text-retrieved	# حل M15-L1-3-15
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-1-01.md	8141f08feb89576cca8afced1edc266143a4ace8	150	text-retrieved	# حل M15-L2-1-01
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-1-02.md	7a33601747e45462a9f4ac4acaa773de2b3981aa	150	text-retrieved	# حل M15-L2-1-02
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-1-03.md	2780a6762321afc8103eb4a3c7708d7d0fbd37e3	150	text-retrieved	# حل M15-L2-1-03
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-1-04.md	9acdf2b726a7bced114c31013f8b00117702a417	150	text-retrieved	# حل M15-L2-1-04
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-1-05.md	a30224fe113208725414cda54fe59bbc08867dd5	150	text-retrieved	# حل M15-L2-1-05
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-2-01.md	938f3dce1475dbcced0f6f4d3a52911c666f3753	189	text-retrieved	# حل M15-L2-2-01
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-2-02.md	fe92c03db7026cf1e9efb111d9c3b7278f96bd88	189	text-retrieved	# حل M15-L2-2-02
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-2-03.md	22665185bfc44cde5fde5a031107ac7646cdd39b	189	text-retrieved	# حل M15-L2-2-03
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-2-04.md	a1b75cf72e7592396e93cd61ddf22722444a3514	189	text-retrieved	# حل M15-L2-2-04
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-2-05.md	0091734ca9918aa3a672308cce5f203e1d295dc3	190	text-retrieved	# حل M15-L2-2-05
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-2-06.md	b0fc5b8c5ec208b7c568d460cc916d123ce35e66	190	text-retrieved	# حل M15-L2-2-06
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-2-07.md	d7a9dbfc2ba7523b6f0c83e2c90b89923aff15f8	190	text-retrieved	# حل M15-L2-2-07
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-2-08.md	8914ee7c68123cb0f36bba815e7fa84fb1d22634	190	text-retrieved	# حل M15-L2-2-08
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-2-09.md	4daab47a8b89ed17ec60ef634d1eeb0707796e9d	190	text-retrieved	# حل M15-L2-2-09
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-2-10.md	026b04ce053dcbf08545d7e7a6e25c3c0ba6e881	190	text-retrieved	# حل M15-L2-2-10
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-3-01.md	d6d8d28e520e20cef8ada716298bff2aca7eec47	220	text-retrieved	# حل M15-L2-3-01
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-3-02.md	e0538b189827ff0289fc6a1935d0a762a27ae84e	220	text-retrieved	# حل M15-L2-3-02
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-3-03.md	b4ff61a2c5caff0397af2f11c542f0e7cd498209	220	text-retrieved	# حل M15-L2-3-03
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-3-04.md	3b35494b9a0e49c9e44ff0522eb120f2bacea671	220	text-retrieved	# حل M15-L2-3-04
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-3-05.md	cd5dc2af8703c94e71357d6714a236757ec95ddf	221	text-retrieved	# حل M15-L2-3-05
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-3-06.md	7fdf990b732fad02a2ed09e5040cf2112a90761f	221	text-retrieved	# حل M15-L2-3-06
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-3-07.md	f4c445711fb57208705f8b806c6f96be8d1671b7	221	text-retrieved	# حل M15-L2-3-07
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-3-08.md	ebe9cc4f2d086b429bf5ac88633974f15e8cb925	221	text-retrieved	# حل M15-L2-3-08
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-3-09.md	75bf22cad1485f378cf36e79bfd1ea95df68cb37	221	text-retrieved	# حل M15-L2-3-09
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-3-10.md	db40dfacd4b632c805c5fdbf14394b2b5da311dd	221	text-retrieved	# حل M15-L2-3-10
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-3-11.md	66d1839fb26c200ea565bd7e04a9aef88998a93a	221	text-retrieved	# حل M15-L2-3-11
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-3-12.md	2177b190b5c1f11ca87c41ca002181b309847d1b	221	text-retrieved	# حل M15-L2-3-12
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-3-13.md	ae6dddfa8d584e198ae5499a70270851ad50ba01	221	text-retrieved	# حل M15-L2-3-13
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-3-14.md	3c57e7b85b7a1736fb6d8e97d1698109e37d14ff	221	text-retrieved	# حل M15-L2-3-14
+phase-03-statistical-inference/M15-effect-size-power/solutions/L2/M15-L2-3-15.md	5414ff2870c950f8aebfe97f7b4a4ba1eccf8cf2	221	text-retrieved	# حل M15-L2-3-15
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-1-01.md	7302a6dd9a26277f1e72e1c774d5b43f5abad2ce	126	text-retrieved	# حل M15-L3-1-01
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-1-02.md	6cd535dbc50ee84fea3112ca74a4730e5d0a3079	126	text-retrieved	# حل M15-L3-1-02
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-1-03.md	aad9154bc789ed2f85b26798c682dbfcfabec95b	126	text-retrieved	# حل M15-L3-1-03
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-1-04.md	234e884f978576d581efac75babb9cab842ba8d2	126	text-retrieved	# حل M15-L3-1-04
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-1-05.md	6de42a08bfbde6ebeeda06b05daa943fb3e017e2	126	text-retrieved	# حل M15-L3-1-05
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-2-01.md	253bbb72bb4a8582773abbd6972a1d9b06489c53	235	text-retrieved	# حل M15-L3-2-01
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-2-02.md	ddeaa740567c198630c96665d9947fc9b55e4eae	235	text-retrieved	# حل M15-L3-2-02
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-2-03.md	70c9307b943d9049440ecfbd91d6bce3515c9c21	235	text-retrieved	# حل M15-L3-2-03
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-2-04.md	45ee74c491446329b317c407bc7ba8ba998e1400	235	text-retrieved	# حل M15-L3-2-04
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-2-05.md	612e2df95607b3b683f78b852141dc7bae563cd9	235	text-retrieved	# حل M15-L3-2-05
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-2-06.md	51c4a5fd86dbc41debbb1396a78f90dc1f42ff1d	235	text-retrieved	# حل M15-L3-2-06
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-2-07.md	ad94a213a13e7c7cd155b02ce816e24374f16936	235	text-retrieved	# حل M15-L3-2-07
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-2-08.md	37637b4c2b7b912d97c0eaa3ac7f6b787f794906	235	text-retrieved	# حل M15-L3-2-08
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-2-09.md	bf316f7303aa755a9e3f44f65c577e2d22fe792c	235	text-retrieved	# حل M15-L3-2-09
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-2-10.md	9fa7dfe32fe3d35d313ca14619c3081901646efc	235	text-retrieved	# حل M15-L3-2-10
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-3-01.md	8a40bbbb514ca321fdbc6075f310bb700d446b89	233	text-retrieved	# حل M15-L3-3-01
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-3-02.md	b66740aa115fc8dae597ae46335abe8d2cc13ae6	233	text-retrieved	# حل M15-L3-3-02
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-3-03.md	dbe314ab21772d9f09e1e30c4f8ebdd27599a4d7	233	text-retrieved	# حل M15-L3-3-03
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-3-04.md	76df251e23df3385a16fc6e3c6b8abe7886a8f7f	232	text-retrieved	# حل M15-L3-3-04
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-3-05.md	d6d2784918ff47c7f6567c970394eccf0ceda806	232	text-retrieved	# حل M15-L3-3-05
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-3-06.md	89ac01c554424a1996b5e32623f48ee4829392be	232	text-retrieved	# حل M15-L3-3-06
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-3-07.md	2822377885c5f0760d6feda2c46fb72c44571550	231	text-retrieved	# حل M15-L3-3-07
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-3-08.md	a46259614d41caa6672f091e9ea4bb3af09ef9d0	233	text-retrieved	# حل M15-L3-3-08
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-3-09.md	ee4a14b6f78971c9a95fd3e90d2590852f4d2a70	233	text-retrieved	# حل M15-L3-3-09
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-3-10.md	74e7dc6b1b8f095483a30f7cdd65c6932e9e3c9f	233	text-retrieved	# حل M15-L3-3-10
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-3-11.md	c167cc52beef18e9a8c11d75a527db9af4f4d60d	232	text-retrieved	# حل M15-L3-3-11
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-3-12.md	6e6061880c427b50ea8efdfcd2015b40f478aec7	232	text-retrieved	# حل M15-L3-3-12
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-3-13.md	cd4e67337973436c32461b7fd9aca3ab07d10dbf	232	text-retrieved	# حل M15-L3-3-13
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-3-14.md	eeffea4cff5c4e82bc33063b9c26da1abb00a9e0	231	text-retrieved	# حل M15-L3-3-14
+phase-03-statistical-inference/M15-effect-size-power/solutions/L3/M15-L3-3-15.md	a3b01fdd2177341224ae60a482245e1280b9920a	233	text-retrieved	# حل M15-L3-3-15
+phase-03-statistical-inference/M15-effect-size-power/solutions/module.md	045b10794a381d8d45fcf18c17e933b90070d99e	6464	text-retrieved	# پاسخ گام‌به‌گام ۳۰ تمرین و مسئلهٔ M15
+phase-03-statistical-inference/M15-effect-size-power/spss/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	text-retrieved	
+phase-03-statistical-inference/M15-effect-size-power/spss/L01.md	c960ad76d92584ad53e69939f89cf975fdb889db	2120	text-retrieved	# SPSS | درس عملی 1 — اثر خام و استاندارد
+phase-03-statistical-inference/M15-effect-size-power/spss/L02.md	cd5721e48fc7dc275b03afe282f21bea4ebed8e9	2838	text-retrieved	# SPSS | درس عملی 2 — ریسک و شانس
+phase-03-statistical-inference/M15-effect-size-power/spss/L03.md	f87f3fd2ae66ada90c3a35a81d8b8847283dd7a1	2342	text-retrieved	# SPSS | درس عملی 3 — توان و اهمیت
+phase-03-statistical-inference/M15-effect-size-power/spss/M15_module.sps	f6b3886e4b9247d9c7d6ed4a133481e486879154	329	text-retrieved	
+phase-03-statistical-inference/M15-effect-size-power/spss/MODULE.md	123453265299fe42a71ced9748a3cd920476036e	967	text-retrieved	# M15 در SPSS
+phase-03-statistical-inference/M15-effect-size-power/spss/README.md	02c49551d7e5ff9eace1ac94ee67edb51c7f9602	351	text-retrieved	# درس‌های خودآموز SPSS
+phase-03-statistical-inference/M15-effect-size-power/VALIDATION.md	16e93fd6209787031753552b3950f3e23a959d37	1661	text-retrieved	# وارسی درس یکپارچهٔ M15
+phase-03-statistical-inference/M16-assumptions-test-selection/data/M16_groups.csv	13526671a21b32dda291c2ef1fb1d37e0ea8af3a	76	text-retrieved	
+phase-03-statistical-inference/M16-assumptions-test-selection/data/M16_long.csv	5e905a39a2a1b0cad810d8dc49a85b41d26b43de	132	text-retrieved	
+phase-03-statistical-inference/M16-assumptions-test-selection/data/SOURCES.md	5caf16bd8681804c32a6c084c624c9eeae4fbd2d	170	text-retrieved	# منشأ داده‌های کارگاه
+phase-03-statistical-inference/M16-assumptions-test-selection/excel/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	text-retrieved	
+phase-03-statistical-inference/M16-assumptions-test-selection/excel/L01.md	5794ed020c408de329ed045a524aaf25ad994a6a	1337	text-retrieved	# Excel | درس عملی 1 — نرمال‌بودن و نمودار
+phase-03-statistical-inference/M16-assumptions-test-selection/excel/L02.md	9431f3ca8226a66904a567d2d452fbbde5b8e69d	2298	text-retrieved	# Excel | درس عملی 2 — واریانس و مرکز گروه
+phase-03-statistical-inference/M16-assumptions-test-selection/excel/L03.md	e19cd80fa40397d6a7fd7c63d16f56ba13748764	1451	text-retrieved	# Excel | درس عملی 3 — غربال و بررسی نقطهٔ دور
+phase-03-statistical-inference/M16-assumptions-test-selection/excel/L04.md	b472cd6c2924b08184bd902740493d49fea88fe4	1338	text-retrieved	# Excel | درس عملی 4 — نقشهٔ انتخاب آزمون
+phase-03-statistical-inference/M16-assumptions-test-selection/excel/M16_module.xlsx	78f4a068def30c384023a1ae618b8f4285e33fb1	5128	binary-openpyxl-formulas-inspected	
+phase-03-statistical-inference/M16-assumptions-test-selection/excel/MODULE.md	d9675857044dc3e51d343efb20f3011a2c5f1e7a	1022	text-retrieved	# M16 در Excel
+phase-03-statistical-inference/M16-assumptions-test-selection/excel/README.md	31dbd6da02a7193347a1b85168e0ee58838b7fe0	389	text-retrieved	# درس‌های خودآموز Excel
+phase-03-statistical-inference/M16-assumptions-test-selection/exercises/figure.md	b0e1b8aad68b2b507773fe5357dd2c160f26fbfe	1068	text-retrieved	# تمرین سه‌مرحله‌ای
+phase-03-statistical-inference/M16-assumptions-test-selection/exercises/L1.md	baed2cb0343ba2971676e622e0dc675676f70254	6013	text-retrieved	# تمرین‌های درس 16.1
+phase-03-statistical-inference/M16-assumptions-test-selection/exercises/L2.md	380f511e4020fbd767f5826e16489dfcbcd2a3e3	6475	text-retrieved	# تمرین‌های درس 16.2
+phase-03-statistical-inference/M16-assumptions-test-selection/exercises/L3.md	0b1d940a870206d3ba8454f93f5c049f6242361c	5572	text-retrieved	# تمرین‌های درس 16.3
+phase-03-statistical-inference/M16-assumptions-test-selection/exercises/L4.md	5c04c1b1b02987fe3c6f9aed3f21b2ad4733eb1f	8444	text-retrieved	# تمرین‌های درس 16.4
+phase-03-statistical-inference/M16-assumptions-test-selection/exercises/module.md	1c6ecc6a01bcbdc2ec4ed484574615bedb4e858d	7463	text-retrieved	# بانک ۳۰ تمرین و مسئلهٔ M16
+phase-03-statistical-inference/M16-assumptions-test-selection/figures/M16_qq.png	919319b5df39624f1cca1643659ceeff7d113d94	40366	binary-PIL-verified-visually-inspected	
+phase-03-statistical-inference/M16-assumptions-test-selection/figures/workshop.png	aa355cf305d92206c22f69c2b461204f7246ea33	56904	binary-PIL-verified-visually-inspected	
+phase-03-statistical-inference/M16-assumptions-test-selection/figures/workshop.py	7f87c2bdf482bb2525777a84708bfa31913edf9b	890	text-retrieved	
+phase-03-statistical-inference/M16-assumptions-test-selection/figures/workshop.svg	6b4e7400bf4c6f07fb8a2acc82f3b2ba26647d46	42560	text-retrieved	
+phase-03-statistical-inference/M16-assumptions-test-selection/lessons/L1.md	4531cb8d88a5bdb9df5eec7b494ef3df4b5eb0e9	11481	text-retrieved	# 16.1 — نرمال‌بودن، Q-Q و چند آزمون
+phase-03-statistical-inference/M16-assumptions-test-selection/lessons/L2.md	f406aaec13cf0e1269986a26529aaf0106363fa6	11157	text-retrieved	# 16.2 — برابری واریانس‌ها
+phase-03-statistical-inference/M16-assumptions-test-selection/lessons/L3.md	28fd330d8f87b4662bc47c59958d53eafc506f5f	11630	text-retrieved	# 16.3 — دادهٔ پرت و ثبت تصمیم
+phase-03-statistical-inference/M16-assumptions-test-selection/lessons/L4.md	028b4e40289d1df4a07467a04b4c1283b496f703	13983	text-retrieved	# 16.4 — نقشهٔ انتخاب آزمون
+phase-03-statistical-inference/M16-assumptions-test-selection/lessons/README.md	eec96d1c7f6fd0ba75453b35824748363314d646	46051	text-retrieved	# M16 — وارسی داده و انتخاب آزمون بر اساس طراحی
+phase-03-statistical-inference/M16-assumptions-test-selection/prism/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	text-retrieved	
+phase-03-statistical-inference/M16-assumptions-test-selection/prism/L01.md	2f7fc70c60f75cff32655d8bf45cf523f5bbd4c2	1384	text-retrieved	# Prism | درس عملی 1 — نرمال‌بودن و نمودار
+phase-03-statistical-inference/M16-assumptions-test-selection/prism/L02.md	1d714aaf3731c7d01a6ea3bf84f50134ae7040de	2446	text-retrieved	# Prism | درس عملی 2 — واریانس و مرکز گروه
+phase-03-statistical-inference/M16-assumptions-test-selection/prism/L03.md	9a1a4929a5fa029400dc20e74398a95664e66ac9	1461	text-retrieved	# Prism | درس عملی 3 — غربال و بررسی نقطهٔ دور
+phase-03-statistical-inference/M16-assumptions-test-selection/prism/L04.md	a804080668e0baa883eca5544ced358273809204	1427	text-retrieved	# Prism | درس عملی 4 — نقشهٔ انتخاب آزمون
+phase-03-statistical-inference/M16-assumptions-test-selection/prism/MODULE.md	6f604f6b6de289ea3ad3a483448c76c6f42b2ee0	1086	text-retrieved	# M16 در GraphPad Prism
+phase-03-statistical-inference/M16-assumptions-test-selection/prism/README.md	893d8527e5cfb4e91ca40ec50b80a294c08ea6a9	442	text-retrieved	# درس‌های خودآموز Prism
+phase-03-statistical-inference/M16-assumptions-test-selection/python/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	text-retrieved	
+phase-03-statistical-inference/M16-assumptions-test-selection/python/hand_check.py	744c81562f3fd24e997823331f579f0fefce1bd2	446	text-retrieved	# واریانس نمونهٔ A
+phase-03-statistical-inference/M16-assumptions-test-selection/python/L01.md	00ee3f5bb8bf8e2586fcdc7eb5cf87e55096c725	1326	text-retrieved	# Python | درس عملی 1 — نرمال‌بودن و نمودار
+phase-03-statistical-inference/M16-assumptions-test-selection/python/L02.md	627fc6376a14bf8d239cadb98558c22515ae6124	2201	text-retrieved	# Python | درس عملی 2 — واریانس و مرکز گروه
+phase-03-statistical-inference/M16-assumptions-test-selection/python/L03.md	85d352527213f627a47b6c34ac0eff007de276e4	1378	text-retrieved	# Python | درس عملی 3 — غربال و بررسی نقطهٔ دور
+phase-03-statistical-inference/M16-assumptions-test-selection/python/L04.md	8190368c3404ba2f14cf65c83375d8e9efab71ee	1385	text-retrieved	# Python | درس عملی 4 — نقشهٔ انتخاب آزمون
+phase-03-statistical-inference/M16-assumptions-test-selection/python/M16_module.py	730e5a5d98044a7c3a78c6ac7787735cc7004ef5	303	text-retrieved	
+phase-03-statistical-inference/M16-assumptions-test-selection/python/M16_workshop.py	92a9c9f1491c977bcfcca27ba8ee7612cc539ce7	691	text-retrieved	
+phase-03-statistical-inference/M16-assumptions-test-selection/python/MODULE.md	93426eea7badc05cb3119d2ba05a88f2ddf3f737	962	text-retrieved	# M16 در Python
+phase-03-statistical-inference/M16-assumptions-test-selection/python/README.md	359313641d986bca698c1178aa6600540e777271	390	text-retrieved	# درس‌های خودآموز Python
+phase-03-statistical-inference/M16-assumptions-test-selection/r/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	text-retrieved	
+phase-03-statistical-inference/M16-assumptions-test-selection/r/decisions.R	3e43e4859af3f49226ace79e4857e5cc11b321a1	866	text-retrieved	
+phase-03-statistical-inference/M16-assumptions-test-selection/r/L01.md	22224dc39a1b70a122f29d6f590f8bafa6a29234	1326	text-retrieved	# R | درس عملی 1 — نرمال‌بودن و نمودار
+phase-03-statistical-inference/M16-assumptions-test-selection/r/L02.md	6b3bb93f01ff7f16407cbedafd194bce3179b11d	2194	text-retrieved	# R | درس عملی 2 — واریانس و مرکز گروه
+phase-03-statistical-inference/M16-assumptions-test-selection/r/L03.md	e617af8ba9fb60323d1decdc78bae48006df47e4	1302	text-retrieved	# R | درس عملی 3 — غربال و بررسی نقطهٔ دور
+phase-03-statistical-inference/M16-assumptions-test-selection/r/L04.md	2b579825285fc2887b34dbd99611d56f9e337869	1344	text-retrieved	# R | درس عملی 4 — نقشهٔ انتخاب آزمون
+phase-03-statistical-inference/M16-assumptions-test-selection/r/M16_module.R	9f1977077d11b3bab929abf36f075da38da81c24	191	text-retrieved	
+phase-03-statistical-inference/M16-assumptions-test-selection/r/M16_workshop.R	ea9dc70ed141a141435589913c6e9e70fbdeaec3	938	text-retrieved	
+phase-03-statistical-inference/M16-assumptions-test-selection/r/MODULE.md	a722b83ecbab3c47cfac61f623e0235ea7a44424	952	text-retrieved	# M16 در R
+phase-03-statistical-inference/M16-assumptions-test-selection/r/README.md	0b408b6df1aff8d3c047f4162718115e16909ee5	385	text-retrieved	# درس‌های خودآموز R
+phase-03-statistical-inference/M16-assumptions-test-selection/README.md	fe657604c893bc77ee82f1c239423d46d987123d	1261	text-retrieved	# M16 — پیش‌فرض‌ها و نقشهٔ انتخاب آزمون
+phase-03-statistical-inference/M16-assumptions-test-selection/references.md	81db17d29c92ee70cc86754551a24f845792c7d9	4092	text-retrieved	# منابع M16
+phase-03-statistical-inference/M16-assumptions-test-selection/references/software-videos.json	f5f9ff1ecd379495cf42282fdb1e5b816d3c05bd	673	text-retrieved	
+phase-03-statistical-inference/M16-assumptions-test-selection/RUNS.md	78e27d8043ef302f44bbf06a8df27dc945371bc1	8224	text-retrieved	# M16 | از فایل تمرین تا خروجی
+phase-03-statistical-inference/M16-assumptions-test-selection/software-workshop.md	dc33bb984c135be06e24c34fde4c1e4578e54954	11682	text-retrieved	# کارگاه گام‌به‌گام M16
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/figure.md	9530427da7f96137ab1c575c15fb566c66ebd99d	937	text-retrieved	# پاسخ‌های کارگاه
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-1-01.md	3ea638548f7c05f655b176320972207db1bb2591	226	text-retrieved	# حل M16-L1-1-01
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-1-02.md	bfcf2c857c2bc13925267dc240786b4a74c2da61	240	text-retrieved	# حل M16-L1-1-02
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-1-03.md	c31431d767f194d732f67ff9d39825b423206950	167	text-retrieved	# حل M16-L1-1-03
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-1-04.md	54997c45639183c78c45aade12c1dd2baee6f8b0	225	text-retrieved	# حل M16-L1-1-04
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-1-05.md	c06226736d164e10ab1b689ab626aac1ed266f5c	256	text-retrieved	# حل M16-L1-1-05
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-2-01.md	30b9954105b07ba59d8ea92fe518be7d027d7921	232	text-retrieved	# حل M16-L1-2-01
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-2-02.md	10a26663aa956376e9b38e8853a997efef29bc5c	232	text-retrieved	# حل M16-L1-2-02
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-2-03.md	6f9b57756fffe9c990b890cd2d070e9c041a74ee	232	text-retrieved	# حل M16-L1-2-03
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-2-04.md	a0aefee63e05f3bd0d2e237157631bfde551481c	232	text-retrieved	# حل M16-L1-2-04
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-2-05.md	840c81888e5b153daa0f35930325aad2bd524e44	232	text-retrieved	# حل M16-L1-2-05
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-2-06.md	2a36cf55487c7b44d2e7944db2c4fa62a0bac655	234	text-retrieved	# حل M16-L1-2-06
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-2-07.md	7e95fc82eea297b075c6d4ebc20ab2c596869873	234	text-retrieved	# حل M16-L1-2-07
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-2-08.md	88be7fa67e847e734dab51383def1317660026d4	234	text-retrieved	# حل M16-L1-2-08
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-2-09.md	dbb0489ad82b153d2d37bf30af34b42a93205609	234	text-retrieved	# حل M16-L1-2-09
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-2-10.md	2ce40a7ccd9ce7f73e19a0ba47baf171e282e846	234	text-retrieved	# حل M16-L1-2-10
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-3-01.md	fbe2f482a35f2adedfd44e0a8e04f25e07981e19	347	text-retrieved	# حل M16-L1-3-01
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-3-02.md	94bd9fd7d211d11254f2c7bb0e65521573d868e6	358	text-retrieved	# حل M16-L1-3-02
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-3-03.md	2aef902fa7270e6aaa893237d94fa66b961470e5	345	text-retrieved	# حل M16-L1-3-03
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-3-04.md	bb606cdff25e127e17745ae1d2c3a7052a5bc358	347	text-retrieved	# حل M16-L1-3-04
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-3-05.md	ecabfb3bb6c9b19f25b45b2a25639b8b3308bfe7	358	text-retrieved	# حل M16-L1-3-05
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-3-06.md	cb5b2955a8c89d952a27cdbb7f4e49dbb220793a	345	text-retrieved	# حل M16-L1-3-06
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-3-07.md	b8b6f4c87dd94df089d4c4ed909a7e240f9360f1	347	text-retrieved	# حل M16-L1-3-07
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-3-08.md	ec306e97d0972e4db1ee8800ab2aa349e4d6d5fb	358	text-retrieved	# حل M16-L1-3-08
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-3-09.md	e009b7485317a5c091418898feb9c1084010e7ba	345	text-retrieved	# حل M16-L1-3-09
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-3-10.md	e99de4879e603c697d0e05608cabc1e9659c0071	347	text-retrieved	# حل M16-L1-3-10
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-3-11.md	77454411ab72e4ebad243e88fff147abaa72416c	358	text-retrieved	# حل M16-L1-3-11
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-3-12.md	7dbbe630c6fb8b452974acc3b674a1d9f529eff1	345	text-retrieved	# حل M16-L1-3-12
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-3-13.md	da0c4a90fb1acf8b294473a872f83ff8403f1dfd	347	text-retrieved	# حل M16-L1-3-13
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-3-14.md	633fee538b34ca50baf135f44242b4d80719202b	358	text-retrieved	# حل M16-L1-3-14
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L1/M16-L1-3-15.md	5d0ab60cbffe0b61be64538a0322d63a92c97cc4	345	text-retrieved	# حل M16-L1-3-15
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-1-01.md	6db3630785e4f7c1116f064598829cac89579abc	126	text-retrieved	# حل M16-L2-1-01
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-1-02.md	f33c243a2cd2238fc252bdd145f05e0d6dcda652	126	text-retrieved	# حل M16-L2-1-02
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-1-03.md	9a90d8a533ebf8cbf04d5d3f827ece354864caf0	126	text-retrieved	# حل M16-L2-1-03
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-1-04.md	614b6fe816d037dfbeb2dabcec985d7a484621df	126	text-retrieved	# حل M16-L2-1-04
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-1-05.md	cf41a449eeea3f75fca98767b742063fe69a03fc	126	text-retrieved	# حل M16-L2-1-05
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-2-01.md	9c8c2e74d8b498fc88ca00010587efb2b7deb643	247	text-retrieved	# حل M16-L2-2-01
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-2-02.md	be222d694fb58ec23ae9f36e14c02c62574e78cb	247	text-retrieved	# حل M16-L2-2-02
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-2-03.md	09e00766befde848688eb77a6fba580835029962	247	text-retrieved	# حل M16-L2-2-03
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-2-04.md	90ab0d5113e12d8fca1afb03561947dee1e6c9a6	247	text-retrieved	# حل M16-L2-2-04
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-2-05.md	96a810fa9f553f2505b5c4ed381a0466f5a3a209	247	text-retrieved	# حل M16-L2-2-05
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-2-06.md	501ee729f2df43716e8ae0db73b933c3cbe9f799	247	text-retrieved	# حل M16-L2-2-06
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-2-07.md	5daeab7959faf0f814530d597649fe146e8ebea3	247	text-retrieved	# حل M16-L2-2-07
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-2-08.md	0b8206b413512976bc207e51769a1858751fc659	247	text-retrieved	# حل M16-L2-2-08
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-2-09.md	bdc57558278e5810c4b3b5ad5c6e820d796f3c4a	247	text-retrieved	# حل M16-L2-2-09
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-2-10.md	c4f8f1343fba0c053ea1a682bc834284a69908ed	247	text-retrieved	# حل M16-L2-2-10
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-3-01.md	7e27a5eedcd9bbc18ab2b1024de5d9f544cb4a4a	326	text-retrieved	# حل M16-L2-3-01
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-3-02.md	ac5516c0b325769acc0eb66d6464a2cf2bd4a043	326	text-retrieved	# حل M16-L2-3-02
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-3-03.md	2a6b73968de9b1b9b70e656f258dd69c1d3b2123	326	text-retrieved	# حل M16-L2-3-03
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-3-04.md	0298455639c76a0231ec39403fbd308231f04989	326	text-retrieved	# حل M16-L2-3-04
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-3-05.md	ff40dca3024b2d10e64f7450222c37bb427f8a91	326	text-retrieved	# حل M16-L2-3-05
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-3-06.md	8bf228e7f3c3a424bc787fd2141f6656340baad5	326	text-retrieved	# حل M16-L2-3-06
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-3-07.md	74d59df90a929891fce1bc7eb3ba77ac5d02b508	326	text-retrieved	# حل M16-L2-3-07
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-3-08.md	99d3349aa1810ad345d2358aaffd682f3d71b44e	326	text-retrieved	# حل M16-L2-3-08
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-3-09.md	9f3ac61ffe8bb4f563e8f2a7ac874f2bbbdb176f	326	text-retrieved	# حل M16-L2-3-09
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-3-10.md	813878cc6b0eff25131a4117c0ef6e8c08f7bd89	326	text-retrieved	# حل M16-L2-3-10
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-3-11.md	e942462bcca78c2df6b171f1ec18697c495d7ddf	326	text-retrieved	# حل M16-L2-3-11
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-3-12.md	ecbdf2a6bacac108edd975525f360707b319880d	326	text-retrieved	# حل M16-L2-3-12
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-3-13.md	de433caa2dc9d64ec2f2019758a5222dbe73a84f	326	text-retrieved	# حل M16-L2-3-13
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-3-14.md	396d9685c7324e58decf3a953827e31118a763ca	326	text-retrieved	# حل M16-L2-3-14
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L2/M16-L2-3-15.md	4b5698d33643b370deae22638d167f74e7062649	326	text-retrieved	# حل M16-L2-3-15
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-1-01.md	24020ce15494633cab4bec631e6b360130fe067e	233	text-retrieved	# حل M16-L3-1-01
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-1-02.md	918869514fd6dd23d3136ea8234eb4eb10357694	233	text-retrieved	# حل M16-L3-1-02
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-1-03.md	ff4485ecfaabb5b7d8d2caec801489e95ca4cc43	233	text-retrieved	# حل M16-L3-1-03
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-1-04.md	94b2df86ae8382ede0bc945d6b658503091e8ce5	233	text-retrieved	# حل M16-L3-1-04
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-1-05.md	58619a0e4f781e922af4676f2c4454dde1d12185	233	text-retrieved	# حل M16-L3-1-05
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-2-01.md	ccb6b1040b75de20190b0a2c28e97e64e28d9697	132	text-retrieved	# حل M16-L3-2-01
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-2-02.md	b3325cde2330847494fece829d73c3b3b27fa385	132	text-retrieved	# حل M16-L3-2-02
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-2-03.md	813a843a351c75b0916ca381cd5e9aa1c2aec0ac	132	text-retrieved	# حل M16-L3-2-03
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-2-04.md	0304863661d8f66bdc2b4a6b716a9faaf501e026	132	text-retrieved	# حل M16-L3-2-04
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-2-05.md	c7ceab5f040fddc50746d136cb6da4a83ed23fd0	132	text-retrieved	# حل M16-L3-2-05
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-2-06.md	37094dda33213b869015cf3355c7e002765d7c4b	132	text-retrieved	# حل M16-L3-2-06
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-2-07.md	06dd1ce81bc1676d256d4ab49c29caab63ab1645	132	text-retrieved	# حل M16-L3-2-07
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-2-08.md	a9f428b1acce547df3c2272d534262efadcd689e	132	text-retrieved	# حل M16-L3-2-08
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-2-09.md	9abdabc53c6001169477efde4428beb8c3a6bf12	132	text-retrieved	# حل M16-L3-2-09
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-2-10.md	476351802c6bb84056a7aed2873f2d8993d2e044	132	text-retrieved	# حل M16-L3-2-10
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-3-01.md	3ed141c934919c1ec9401cb73b565d480bac35e6	303	text-retrieved	# حل M16-L3-3-01
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-3-02.md	894d1b3aa51f607317a44c12e2ff7838f5e63e10	299	text-retrieved	# حل M16-L3-3-02
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-3-03.md	b4659d453323fc6bdeeaa2822c88850b9f96e62c	299	text-retrieved	# حل M16-L3-3-03
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-3-04.md	c3911dfe49020e62591902dea070241936ebbe1e	303	text-retrieved	# حل M16-L3-3-04
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-3-05.md	35e7a3185fe477eeace776b36f0825558fb7d562	299	text-retrieved	# حل M16-L3-3-05
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-3-06.md	f150538f2a259c573565595149d3f0b6b9f954c2	299	text-retrieved	# حل M16-L3-3-06
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-3-07.md	83973714f6d755a0ca0a9e381be204ba5364d34c	303	text-retrieved	# حل M16-L3-3-07
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-3-08.md	815f9d6ee6ef3df3b3793f11b2946181bf7c4f72	299	text-retrieved	# حل M16-L3-3-08
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-3-09.md	5a1bc3c27f8f6f7bfa6b2ad03d0539c9c7f92247	299	text-retrieved	# حل M16-L3-3-09
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-3-10.md	33ec95981d6c88721a762ff0ea65abef8c179819	303	text-retrieved	# حل M16-L3-3-10
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-3-11.md	7d75335eab3163171b858ed931441d40371c3e11	299	text-retrieved	# حل M16-L3-3-11
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-3-12.md	9b336f93e9e46491ea3faf531e76b0a94986fab3	299	text-retrieved	# حل M16-L3-3-12
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-3-13.md	481c05b7c1a82d32196a7055b99a432a53e442d7	299	text-retrieved	# حل M16-L3-3-13
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-3-14.md	32e843ddaaf800ad79e65e90b4b3e2691493ed5c	299	text-retrieved	# حل M16-L3-3-14
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L3/M16-L3-3-15.md	4c7c596685e68ed58ff920af7396788f4ff73501	299	text-retrieved	# حل M16-L3-3-15
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-1-01.md	a3f48ae1a3e1b148c0bb91321fce966c71e2c2d5	154	text-retrieved	# حل M16-L4-1-01
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-1-02.md	d534e6c223d249fc1a8fa6dad77a1120aa555b0d	156	text-retrieved	# حل M16-L4-1-02
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-1-03.md	3f0be231459183e0016578b6adcd46b44afcfb1f	205	text-retrieved	# حل M16-L4-1-03
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-1-04.md	6a41a85dffa417a8ce364fcde8ccc22a18d6b67e	165	text-retrieved	# حل M16-L4-1-04
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-1-05.md	80f14a8b44e7ac92c926766d416c0bed51c28ff8	175	text-retrieved	# حل M16-L4-1-05
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-2-01.md	819b82a437e55f9629fc341ce88f03c1f9edf169	263	text-retrieved	# حل M16-L4-2-01
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-2-02.md	b7a0f2467f4395d080365029eed6a3eb4523173e	265	text-retrieved	# حل M16-L4-2-02
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-2-03.md	ab885f11a8cb2fc336a66f480ec1050baebc57a9	314	text-retrieved	# حل M16-L4-2-03
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-2-04.md	9f387b48d2eb71ffc9beeab9700dbbbf020b783f	274	text-retrieved	# حل M16-L4-2-04
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-2-05.md	86ff49af947acb5eac1a7b6a82af2177bf1dcef4	284	text-retrieved	# حل M16-L4-2-05
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-2-06.md	220d8513e9171ed9ade58fc2c4da9b0116adfd2f	263	text-retrieved	# حل M16-L4-2-06
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-2-07.md	1ac5ad2e32e157e8b49b0335a07117cb72f1b045	265	text-retrieved	# حل M16-L4-2-07
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-2-08.md	f08e39fca290fa61650ea2f3c84d57b648c60a78	314	text-retrieved	# حل M16-L4-2-08
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-2-09.md	ccad7e60e24ebfcd24fe5904095a3a9765e79c5a	274	text-retrieved	# حل M16-L4-2-09
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-2-10.md	3891e5bd2ca3605d5d01b93bb8f5a6de19da5dab	284	text-retrieved	# حل M16-L4-2-10
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-3-01.md	1eed13401c15ebe7e5e0f5afcc422907c1f61705	317	text-retrieved	# حل M16-L4-3-01
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-3-02.md	2e59b40e8809b84053f11d6f187bfd9f3d1bf8c3	319	text-retrieved	# حل M16-L4-3-02
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-3-03.md	b3ac52c22658e913326f93a76478a34cffe17fef	368	text-retrieved	# حل M16-L4-3-03
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-3-04.md	c2d75882a9206ff7313b28de782a9b0467440c42	328	text-retrieved	# حل M16-L4-3-04
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-3-05.md	4dc067e5a6037ad7f17535e9884591acdce1f525	338	text-retrieved	# حل M16-L4-3-05
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-3-06.md	9d7fc2194b7ec161227b18d0a45243c8be2f9899	317	text-retrieved	# حل M16-L4-3-06
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-3-07.md	14fad3310b72c57a3bb0fdcb19d4b76f5ab67efa	319	text-retrieved	# حل M16-L4-3-07
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-3-08.md	6d709d9736ff5744e77dfcd32e20d7cca990e311	368	text-retrieved	# حل M16-L4-3-08
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-3-09.md	c663cd81e518fda16f741a7ae279a6808df8bb8f	328	text-retrieved	# حل M16-L4-3-09
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-3-10.md	f74469c68b20f7fcc1fa2a44f506147825ba8ddf	338	text-retrieved	# حل M16-L4-3-10
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-3-11.md	481ce3bc19ef4a168f66c7f6cbef7a084d74fa47	317	text-retrieved	# حل M16-L4-3-11
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-3-12.md	14a6ccb43e30d7959e7748b14e2c78b2f4aff135	319	text-retrieved	# حل M16-L4-3-12
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-3-13.md	d9ed3bd1c6bfd6e0e34d8b7e61e5e9909b66c92f	368	text-retrieved	# حل M16-L4-3-13
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-3-14.md	e9cab7a081e9de492b2e8988b1c3582ae2ba96a0	328	text-retrieved	# حل M16-L4-3-14
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/L4/M16-L4-3-15.md	69cd5d06d98f47b6ad6e4118d78ae7d1e93c3a66	338	text-retrieved	# حل M16-L4-3-15
+phase-03-statistical-inference/M16-assumptions-test-selection/solutions/module.md	2f5180aefa1f058345e2500ea8f13dc1d4625d6e	8570	text-retrieved	# پاسخ گام‌به‌گام ۳۰ تمرین و مسئلهٔ M16
+phase-03-statistical-inference/M16-assumptions-test-selection/spss/.gitkeep	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	text-retrieved	
+phase-03-statistical-inference/M16-assumptions-test-selection/spss/L01.md	755f3b93385bfaa3cdf1038c03c1da82e0da1281	1480	text-retrieved	# SPSS | درس عملی 1 — نرمال‌بودن و نمودار
+phase-03-statistical-inference/M16-assumptions-test-selection/spss/L02.md	f2fb834ce4fb814c478813c88de729b937da76f5	2743	text-retrieved	# SPSS | درس عملی 2 — واریانس و مرکز گروه
+phase-03-statistical-inference/M16-assumptions-test-selection/spss/L03.md	6aa689b725cbb836961592aaf0da4102d495331e	1461	text-retrieved	# SPSS | درس عملی 3 — غربال و بررسی نقطهٔ دور
+phase-03-statistical-inference/M16-assumptions-test-selection/spss/L04.md	c0b5ea15e0ccb07d3b0352c40c2515a316c00c0d	1450	text-retrieved	# SPSS | درس عملی 4 — نقشهٔ انتخاب آزمون
+phase-03-statistical-inference/M16-assumptions-test-selection/spss/M16_module.sps	f2185d870502e16d556586782e393774a26005dd	322	text-retrieved	
+phase-03-statistical-inference/M16-assumptions-test-selection/spss/MODULE.md	d6525c587a49ee7be5810fd07c90ec521b3c5e37	983	text-retrieved	# M16 در SPSS
+phase-03-statistical-inference/M16-assumptions-test-selection/spss/README.md	bc2c94d4f07680be06f27153941672dc810113a8	441	text-retrieved	# درس‌های خودآموز SPSS
+phase-03-statistical-inference/M16-assumptions-test-selection/VALIDATION.md	1b07fdca3611d54ef356b85f45afc2c78241aece	1406	text-retrieved	# وارسی درس یکپارچهٔ M16
+phase-03-statistical-inference/README.md	ecbfb3bab938e228d751154b37a025f03e2ddffb	676	text-retrieved	# فاز ۳ — استنباط آماری

@@ -1,0 +1,11 @@
+           n  events  py  age_mean    rate100
+exposure                                     
+0         20       3  40      58.9   7.500000
+1         20       5  30      60.8  16.666667
+IRR=2.222222; exact conditional CI [0.432351,14.309984]; p=0.300583
+ time  exposure  at_risk  events  censored  survival  greenwood_se
+    1         0       20       0         0      1.00      0.000000
+    1         1       20       3         7      0.85      0.079844
+    2         0       20       3        17      0.85      0.079844
+    2         1       10       2         8      0.68      0.125060
+logrank chi2=2.013373; p=0.155918; U=1.833333, V=1.669393
